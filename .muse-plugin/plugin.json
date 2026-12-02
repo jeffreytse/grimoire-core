@@ -1126,6 +1126,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-feature-sliced-design",
+        "path": "skills/engineering/frontend/skills/apply-feature-sliced-design/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-feature-toggles",
         "path": "skills/engineering/devops/skills/apply-feature-toggles/SKILL.md",
         "enabledDefault": true
@@ -1433,6 +1438,11 @@
       {
         "id": "apply-help-seeking-de-escalation",
         "path": "skills/language/communication/skills/apply-help-seeking-de-escalation/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-hexagonal-architecture",
+        "path": "skills/engineering/architecture/skills/apply-hexagonal-architecture/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -1951,6 +1961,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-module-boundary-enforcement",
+        "path": "skills/engineering/architecture/skills/apply-module-boundary-enforcement/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-montage-technique",
         "path": "skills/film/editing/skills/apply-montage-technique/SKILL.md",
         "enabledDefault": true
@@ -2083,6 +2098,11 @@
       {
         "id": "apply-opportunity-and-sponsorship-strategy",
         "path": "skills/business/leadership/skills/apply-opportunity-and-sponsorship-strategy/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-package-by-feature",
+        "path": "skills/engineering/architecture/skills/apply-package-by-feature/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -3096,6 +3116,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-vertical-slice-architecture",
+        "path": "skills/engineering/architecture/skills/apply-vertical-slice-architecture/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-via-negativa",
         "path": "skills/business/strategy/skills/apply-via-negativa/SKILL.md",
         "enabledDefault": true
@@ -3971,6 +3996,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-backend-project-structure",
+        "path": "skills/engineering/development/skills/design-backend-project-structure/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-batch-processing-preset",
         "path": "skills/photography/editing/skills/design-batch-processing-preset/SKILL.md",
         "enabledDefault": true
@@ -4386,6 +4416,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-dbt-project-structure",
+        "path": "skills/engineering/data/skills/design-dbt-project-structure/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-debt-payoff-plan",
         "path": "skills/finance/personal-finance/skills/design-debt-payoff-plan/SKILL.md",
         "enabledDefault": true
@@ -4686,6 +4721,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-frontend-project-structure",
+        "path": "skills/engineering/frontend/skills/design-frontend-project-structure/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-fundraising-strategy",
         "path": "skills/finance/corporate/skills/design-fundraising-strategy/SKILL.md",
         "enabledDefault": true
@@ -4936,6 +4976,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-library-project-structure",
+        "path": "skills/engineering/development/skills/design-library-project-structure/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-lighting-scheme",
         "path": "skills/home/interior-design/skills/design-lighting-scheme/SKILL.md",
         "enabledDefault": true
@@ -5036,8 +5081,18 @@
         "enabledDefault": true
       },
       {
+        "id": "design-ml-project-structure",
+        "path": "skills/engineering/ai/skills/design-ml-project-structure/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-mobile-privacy-controls",
         "path": "skills/engineering/mobile/skills/design-mobile-privacy-controls/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-mobile-project-structure",
+        "path": "skills/engineering/mobile/skills/design-mobile-project-structure/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -5048,6 +5103,11 @@
       {
         "id": "design-model-risk-management-framework",
         "path": "skills/finance/corporate/skills/design-model-risk-management-framework/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-monorepo-structure",
+        "path": "skills/engineering/development/skills/design-monorepo-structure/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -5496,6 +5556,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-repository-layout",
+        "path": "skills/engineering/development/skills/design-repository-layout/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-research-methodology",
         "path": "skills/writing/academic/skills/design-research-methodology/SKILL.md",
         "enabledDefault": true
@@ -5838,6 +5903,11 @@
       {
         "id": "design-teen-conflict-resolution",
         "path": "skills/parenting/teen/skills/design-teen-conflict-resolution/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-terraform-project-structure",
+        "path": "skills/engineering/devops/skills/design-terraform-project-structure/SKILL.md",
         "enabledDefault": true
       },
       {
