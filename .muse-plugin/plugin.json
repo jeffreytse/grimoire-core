@@ -71,8 +71,18 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-acknowledge-and-bridge",
+        "path": "skills/language/communication/skills/apply-acknowledge-and-bridge/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-active-bond-total-return-management",
         "path": "skills/finance/investing/skills/apply-active-bond-total-return-management/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-active-constructive-responding",
+        "path": "skills/language/communication/skills/apply-active-constructive-responding/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -176,6 +186,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-assertive-boundary-setting",
+        "path": "skills/language/communication/skills/apply-assertive-boundary-setting/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-asymmetric-matching-strategy",
         "path": "skills/business/strategy/skills/apply-asymmetric-matching-strategy/SKILL.md",
         "enabledDefault": true
@@ -188,6 +203,11 @@
       {
         "id": "apply-attention-restoration-theory",
         "path": "skills/productivity/focus/skills/apply-attention-restoration-theory/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-audience-adapted-workplace-talk",
+        "path": "skills/language/communication/skills/apply-audience-adapted-workplace-talk/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -326,6 +346,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-business-dinner-guest-talk",
+        "path": "skills/language/communication/skills/apply-business-dinner-guest-talk/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-buy-and-hold-strategy",
         "path": "skills/finance/investing/skills/apply-buy-and-hold-strategy/SKILL.md",
         "enabledDefault": true
@@ -408,6 +433,11 @@
       {
         "id": "apply-circular-economy-principles",
         "path": "skills/environment/sustainability/skills/apply-circular-economy-principles/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-clear-articulation-practice",
+        "path": "skills/language/communication/skills/apply-clear-articulation-practice/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -536,6 +566,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-concrete-detail-storytelling",
+        "path": "skills/language/communication/skills/apply-concrete-detail-storytelling/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-confirmation-bias-mitigation",
         "path": "skills/psychology/cognitive/skills/apply-confirmation-bias-mitigation/SKILL.md",
         "enabledDefault": true
@@ -601,6 +636,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-contrast-structure-storytelling",
+        "path": "skills/language/communication/skills/apply-contrast-structure-storytelling/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-controller-pattern",
         "path": "skills/engineering/architecture/skills/apply-controller-pattern/SKILL.md",
         "enabledDefault": true
@@ -613,6 +653,21 @@
       {
         "id": "apply-convention-over-configuration",
         "path": "skills/engineering/development/skills/apply-convention-over-configuration/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-conversational-eye-contact",
+        "path": "skills/language/communication/skills/apply-conversational-eye-contact/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-conversational-receptiveness",
+        "path": "skills/language/communication/skills/apply-conversational-receptiveness/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-conversational-threading",
+        "path": "skills/language/communication/skills/apply-conversational-threading/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -633,6 +688,11 @@
       {
         "id": "apply-counterpoint-principles",
         "path": "skills/music/theory/skills/apply-counterpoint-principles/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-covert-hostility-response",
+        "path": "skills/language/communication/skills/apply-covert-hostility-response/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -688,6 +748,11 @@
       {
         "id": "apply-cryptographic-storage",
         "path": "skills/engineering/security/skills/apply-cryptographic-storage/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-curiosity-hook-opener",
+        "path": "skills/language/communication/skills/apply-curiosity-hook-opener/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -763,6 +828,11 @@
       {
         "id": "apply-deploy-to-strength",
         "path": "skills/business/strategy/skills/apply-deploy-to-strength/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-descriptive-acknowledgment",
+        "path": "skills/language/communication/skills/apply-descriptive-acknowledgment/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -951,8 +1021,23 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-emotion-directed-follow-ups",
+        "path": "skills/language/communication/skills/apply-emotion-directed-follow-ups/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-emotion-first-response",
+        "path": "skills/language/communication/skills/apply-emotion-first-response/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-emotional-regulation-skills",
         "path": "skills/health/mental-health/skills/apply-emotional-regulation-skills/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-emotional-self-disclosure",
+        "path": "skills/language/communication/skills/apply-emotional-self-disclosure/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -1013,6 +1098,11 @@
       {
         "id": "apply-facade-pattern",
         "path": "skills/engineering/architecture/skills/apply-facade-pattern/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-fact-based-accountability-response",
+        "path": "skills/language/communication/skills/apply-fact-based-accountability-response/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -1166,6 +1256,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-gentle-startup",
+        "path": "skills/language/communication/skills/apply-gentle-startup/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-gestalt-principles",
         "path": "skills/design/ui-ux/skills/apply-gestalt-principles/SKILL.md",
         "enabledDefault": true
@@ -1211,8 +1306,18 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-graceful-conversation-exit",
+        "path": "skills/language/communication/skills/apply-graceful-conversation-exit/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-graceful-withdrawal",
         "path": "skills/business/strategy/skills/apply-graceful-withdrawal/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-gracious-acceptance-of-appreciation",
+        "path": "skills/language/communication/skills/apply-gracious-acceptance-of-appreciation/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -1253,6 +1358,11 @@
       {
         "id": "apply-grit-under-volatility",
         "path": "skills/psychology/positive/skills/apply-grit-under-volatility/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-group-conversation-hosting",
+        "path": "skills/language/communication/skills/apply-group-conversation-hosting/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -1301,6 +1411,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-hear-feelings-behind-criticism",
+        "path": "skills/language/communication/skills/apply-hear-feelings-behind-criticism/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-hearts-and-minds",
         "path": "skills/business/strategy/skills/apply-hearts-and-minds/SKILL.md",
         "enabledDefault": true
@@ -1313,6 +1428,11 @@
       {
         "id": "apply-heat-control-principles",
         "path": "skills/cooking/techniques/skills/apply-heat-control-principles/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-help-seeking-de-escalation",
+        "path": "skills/language/communication/skills/apply-help-seeking-de-escalation/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -1408,6 +1528,11 @@
       {
         "id": "apply-implementation-intentions",
         "path": "skills/psychology/behavioral/skills/apply-implementation-intentions/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-impromptu-speaking-practice",
+        "path": "skills/language/communication/skills/apply-impromptu-speaking-practice/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -1588,6 +1713,11 @@
       {
         "id": "apply-kubernetes-security",
         "path": "skills/engineering/devops/skills/apply-kubernetes-security/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-labov-narrative-structure",
+        "path": "skills/language/communication/skills/apply-labov-narrative-structure/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -1871,6 +2001,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-name-recall-and-use",
+        "path": "skills/language/communication/skills/apply-name-recall-and-use/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-narrative-memo-discipline",
         "path": "skills/business/leadership/skills/apply-narrative-memo-discipline/SKILL.md",
         "enabledDefault": true
@@ -2026,6 +2161,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-personal-detail-callbacks",
+        "path": "skills/language/communication/skills/apply-personal-detail-callbacks/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-perspective-drawing",
         "path": "skills/art/drawing/skills/apply-perspective-drawing/SKILL.md",
         "enabledDefault": true
@@ -2101,6 +2241,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-powerful-speech-style",
+        "path": "skills/language/communication/skills/apply-powerful-speech-style/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-pre-performance-routine",
         "path": "skills/sports/coaching/skills/apply-pre-performance-routine/SKILL.md",
         "enabledDefault": true
@@ -2126,8 +2271,18 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-prepared-speech-opener",
+        "path": "skills/language/communication/skills/apply-prepared-speech-opener/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-press-defense-system",
         "path": "skills/sports/tactics/skills/apply-press-defense-system/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-pride-point-questions",
+        "path": "skills/language/communication/skills/apply-pride-point-questions/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -2138,6 +2293,11 @@
       {
         "id": "apply-probe-strategy",
         "path": "skills/business/strategy/skills/apply-probe-strategy/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-probing-question-boundaries",
+        "path": "skills/language/communication/skills/apply-probing-question-boundaries/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -2251,6 +2411,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-reciprocal-self-disclosure",
+        "path": "skills/language/communication/skills/apply-reciprocal-self-disclosure/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-reciprocity-principle",
         "path": "skills/psychology/social/skills/apply-reciprocity-principle/SKILL.md",
         "enabledDefault": true
@@ -2356,6 +2521,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-scene-first-storytelling",
+        "path": "skills/language/communication/skills/apply-scene-first-storytelling/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-scene-structure",
         "path": "skills/writing/creative/skills/apply-scene-structure/SKILL.md",
         "enabledDefault": true
@@ -2423,6 +2593,11 @@
       {
         "id": "apply-shadowing-method",
         "path": "skills/language/learning/skills/apply-shadowing-method/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-share-and-return-response",
+        "path": "skills/language/communication/skills/apply-share-and-return-response/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -2496,6 +2671,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-small-talk-openers",
+        "path": "skills/language/communication/skills/apply-small-talk-openers/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-smart-contract-access-control",
         "path": "skills/engineering/blockchain/skills/apply-smart-contract-access-control/SKILL.md",
         "enabledDefault": true
@@ -2561,6 +2741,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-spoken-retelling-practice",
+        "path": "skills/language/communication/skills/apply-spoken-retelling-practice/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-sport-specific-conditioning",
         "path": "skills/sports/training/skills/apply-sport-specific-conditioning/SKILL.md",
         "enabledDefault": true
@@ -2588,6 +2773,11 @@
       {
         "id": "apply-statistical-process-control",
         "path": "skills/business/operations/skills/apply-statistical-process-control/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-steady-sentence-endings",
+        "path": "skills/language/communication/skills/apply-steady-sentence-endings/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -2626,6 +2816,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-strategic-pausing",
+        "path": "skills/language/communication/skills/apply-strategic-pausing/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-strategic-sacrifice",
         "path": "skills/business/strategy/skills/apply-strategic-sacrifice/SKILL.md",
         "enabledDefault": true
@@ -2633,6 +2828,11 @@
       {
         "id": "apply-strategy-pattern",
         "path": "skills/engineering/architecture/skills/apply-strategy-pattern/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-strengths-reframe-of-traits",
+        "path": "skills/language/communication/skills/apply-strengths-reframe-of-traits/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -2648,6 +2848,11 @@
       {
         "id": "apply-sufficiency-threshold",
         "path": "skills/productivity/goals/skills/apply-sufficiency-threshold/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-summary-at-multiple-lengths",
+        "path": "skills/language/communication/skills/apply-summary-at-multiple-lengths/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -2761,8 +2966,18 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-three-part-impromptu-structure",
+        "path": "skills/language/communication/skills/apply-three-part-impromptu-structure/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-time-blocking",
         "path": "skills/productivity/time-management/skills/apply-time-blocking/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-time-buying-bridge-phrases",
+        "path": "skills/language/communication/skills/apply-time-buying-bridge-phrases/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -2841,6 +3056,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-validation-levels",
+        "path": "skills/language/communication/skills/apply-validation-levels/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-value-first-posting",
         "path": "skills/business/leadership/skills/apply-value-first-posting/SKILL.md",
         "enabledDefault": true
@@ -2853,6 +3073,11 @@
       {
         "id": "apply-variant-perception-strategy",
         "path": "skills/finance/investing/skills/apply-variant-perception-strategy/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-verbal-mirroring",
+        "path": "skills/language/communication/skills/apply-verbal-mirroring/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -3236,6 +3461,21 @@
         "enabledDefault": true
       },
       {
+        "id": "build-conversational-phrase-bank",
+        "path": "skills/language/communication/skills/build-conversational-phrase-bank/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "build-emotion-vocabulary",
+        "path": "skills/language/communication/skills/build-emotion-vocabulary/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "build-expression-material-library",
+        "path": "skills/language/communication/skills/build-expression-material-library/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "build-inclusion-practices",
         "path": "skills/business/leadership/skills/build-inclusion-practices/SKILL.md",
         "enabledDefault": true
@@ -3243,6 +3483,11 @@
       {
         "id": "build-psychological-safety",
         "path": "skills/business/leadership/skills/build-psychological-safety/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "build-shareable-story-bank",
+        "path": "skills/language/communication/skills/build-shareable-story-bank/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -5861,13 +6106,38 @@
         "enabledDefault": true
       },
       {
+        "id": "give-considerate-refusal",
+        "path": "skills/language/communication/skills/give-considerate-refusal/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "give-developmental-feedback",
         "path": "skills/business/leadership/skills/give-developmental-feedback/SKILL.md",
         "enabledDefault": true
       },
       {
+        "id": "give-effective-apology",
+        "path": "skills/language/communication/skills/give-effective-apology/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "give-employee-recognition",
         "path": "skills/business/leadership/skills/give-employee-recognition/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "give-short-toast",
+        "path": "skills/language/communication/skills/give-short-toast/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "give-specific-compliment",
+        "path": "skills/language/communication/skills/give-specific-compliment/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "give-specific-thanks",
+        "path": "skills/language/communication/skills/give-specific-thanks/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -5923,6 +6193,11 @@
       {
         "id": "plan-deload",
         "path": "skills/health/fitness/skills/plan-deload/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "plan-dinner-host-conversation",
+        "path": "skills/language/communication/skills/plan-dinner-host-conversation/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -6151,6 +6426,11 @@
         "enabledDefault": true
       },
       {
+        "id": "review-recorded-speech",
+        "path": "skills/language/communication/skills/review-recorded-speech/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "review-saas-contract",
         "path": "skills/law/contracts/skills/review-saas-contract/SKILL.md",
         "enabledDefault": true
@@ -6181,8 +6461,28 @@
         "enabledDefault": true
       },
       {
+        "id": "run-10-day-retelling-program",
+        "path": "skills/language/communication/skills/run-10-day-retelling-program/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "run-14-day-on-camera-speaking-program",
+        "path": "skills/language/communication/skills/run-14-day-on-camera-speaking-program/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "run-21-day-speaking-program",
+        "path": "skills/language/communication/skills/run-21-day-speaking-program/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "run-ab-test",
         "path": "skills/marketing/growth/skills/run-ab-test/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "run-articulation-drill",
+        "path": "skills/language/communication/skills/run-articulation-drill/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -6193,6 +6493,21 @@
       {
         "id": "run-behavioral-interview",
         "path": "skills/business/leadership/skills/run-behavioral-interview/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "run-blame-free-expression-drill",
+        "path": "skills/language/communication/skills/run-blame-free-expression-drill/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "run-boundary-setting-drill",
+        "path": "skills/language/communication/skills/run-boundary-setting-drill/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "run-called-on-response-drill",
+        "path": "skills/language/communication/skills/run-called-on-response-drill/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -6221,6 +6536,11 @@
         "enabledDefault": true
       },
       {
+        "id": "run-compliment-drill",
+        "path": "skills/language/communication/skills/run-compliment-drill/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "run-contract-due-diligence",
         "path": "skills/law/contracts/skills/run-contract-due-diligence/SKILL.md",
         "enabledDefault": true
@@ -6228,6 +6548,11 @@
       {
         "id": "run-conversation-practice-session",
         "path": "skills/language/learning/skills/run-conversation-practice-session/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "run-conversation-response-drill",
+        "path": "skills/language/communication/skills/run-conversation-response-drill/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -6256,6 +6581,11 @@
         "enabledDefault": true
       },
       {
+        "id": "run-emotional-attunement-drill",
+        "path": "skills/language/communication/skills/run-emotional-attunement-drill/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "run-employee-offboarding",
         "path": "skills/business/leadership/skills/run-employee-offboarding/SKILL.md",
         "enabledDefault": true
@@ -6276,8 +6606,18 @@
         "enabledDefault": true
       },
       {
+        "id": "run-expressive-storytelling-drill",
+        "path": "skills/language/communication/skills/run-expressive-storytelling-drill/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "run-family-meeting",
         "path": "skills/parenting/school-age/skills/run-family-meeting/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "run-five-minute-rapport-drill",
+        "path": "skills/language/communication/skills/run-five-minute-rapport-drill/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -6321,8 +6661,18 @@
         "enabledDefault": true
       },
       {
+        "id": "run-likability-habits-drill",
+        "path": "skills/language/communication/skills/run-likability-habits-drill/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "run-load-test",
         "path": "skills/engineering/performance/skills/run-load-test/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "run-low-pressure-conversation-drill",
+        "path": "skills/language/communication/skills/run-low-pressure-conversation-drill/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -6343,6 +6693,11 @@
       {
         "id": "run-operational-review",
         "path": "skills/business/operations/skills/run-operational-review/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "run-other-focused-speech-drill",
+        "path": "skills/language/communication/skills/run-other-focused-speech-drill/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -6396,6 +6751,16 @@
         "enabledDefault": true
       },
       {
+        "id": "run-scene-storytelling-drill",
+        "path": "skills/language/communication/skills/run-scene-storytelling-drill/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "run-sentence-ending-drill",
+        "path": "skills/language/communication/skills/run-sentence-ending-drill/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "run-six-thinking-hats",
         "path": "skills/business/strategy/skills/run-six-thinking-hats/SKILL.md",
         "enabledDefault": true
@@ -6406,13 +6771,33 @@
         "enabledDefault": true
       },
       {
+        "id": "run-small-talk-drill",
+        "path": "skills/language/communication/skills/run-small-talk-drill/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "run-smoke-test",
         "path": "skills/engineering/testing/skills/run-smoke-test/SKILL.md",
         "enabledDefault": true
       },
       {
+        "id": "run-speaking-fluency-drill",
+        "path": "skills/language/communication/skills/run-speaking-fluency-drill/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "run-speech-opener-drill",
+        "path": "skills/language/communication/skills/run-speech-opener-drill/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "run-stay-interview",
         "path": "skills/business/leadership/skills/run-stay-interview/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "run-stock-phrase-drill",
+        "path": "skills/language/communication/skills/run-stock-phrase-drill/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -6471,13 +6856,28 @@
         "enabledDefault": true
       },
       {
+        "id": "run-verbal-flexibility-drill",
+        "path": "skills/language/communication/skills/run-verbal-flexibility-drill/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "run-video-analysis-session",
         "path": "skills/sports/coaching/skills/run-video-analysis-session/SKILL.md",
         "enabledDefault": true
       },
       {
+        "id": "run-vocal-presence-drill",
+        "path": "skills/language/communication/skills/run-vocal-presence-drill/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "run-wildlife-photography",
         "path": "skills/photography/genres/skills/run-wildlife-photography/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "run-workplace-accountability-drill",
+        "path": "skills/language/communication/skills/run-workplace-accountability-drill/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -6628,6 +7028,11 @@
       {
         "id": "write-financial-model",
         "path": "skills/finance/corporate/skills/write-financial-model/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "write-follow-up-confirmation",
+        "path": "skills/language/communication/skills/write-follow-up-confirmation/SKILL.md",
         "enabledDefault": true
       },
       {

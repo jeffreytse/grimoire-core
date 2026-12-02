@@ -31,6 +31,17 @@ Sources: Arguelles shadowing walking method; Tamai (2002) shadowing effect on pr
 9. **Drill mismatched segments** — slow down and repeat problem phrases 5–10 times before re-shadowing the full clip.
 10. **Cycle new clips weekly** — rotate material every 5–7 days; revisit old clips monthly to confirm retention.
 
+## 7-Day Plan for Expressiveness and Rhythm (Native Speakers Too)
+
+Shadowing also works for building expressive delivery in your own language. Pick a speaker whose delivery is compelling and practice about 20 minutes a day:
+- **Day 1:** choose a 3–5 minute clip and listen to it fully 3 times, focusing on pauses, stress, and shifts in emotion.
+- **Day 2:** turn on subtitles and shadow at 0.8× speed. The goal is to keep up with the scrolling subtitles.
+- **Day 3:** pick the 3 most compelling sentences and imitate their tone, intonation, stretched sounds, and pauses exactly.
+- **Day 4:** record your shadowed version, compare it with the original, find the gaps, and adjust.
+- **Day 5:** with no subtitles or original audio, retell the content in your own words to absorb the rhythm.
+- **Day 6:** switch to a clip in a different style and keep practicing to widen your range.
+- **Day 7:** stop shadowing. Record yourself speaking about your own topic and compare it with a recording from a week ago.
+
 ## Rules
 
 - Shadowing must use native-speaker audio only — non-native models embed the model's errors into the learner's motor memory.
