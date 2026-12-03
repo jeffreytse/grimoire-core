@@ -93,7 +93,8 @@ Extract: full frontmatter, all `##` section headers, full body content.
 ### 7. Check size
 
 - Under 50 lines: too shallow — flag for expansion
-- Over 300 lines: likely two skills — flag for splitting
+- `SKILL.md` over 300 lines: if the parts apply independently, flag for splitting; if the overflow is lookup material (tables, checklists, per-platform detail), flag to move it into linked `references/*.md` files
+- If `references/` exists: each file is lookup-only (no frontmatter, no Steps), linked from a step, ≤300 lines — and `SKILL.md` still works without them
 
 ### 8. Staleness check
 

@@ -39,7 +39,7 @@ The folder name must equal the frontmatter `name`.
 - **`## Why This Is Best Practice`:** **Adopted by** (named companies or institutions), **Impact** (a number or named study), **Why best** (names an alternative and why this wins), and a **Sources** line.
 - **Verify sources:** if you aren't sure a source is current or says what you claim, check it online. Don't rely on memory for numbers, dates, or adoption claims.
 - **Steps:** concrete actions the reader can take right now, including what to do when something fails.
-- **Size:** 50–300 lines. Under 50 is too shallow; over 300, split it.
+- **Size:** `SKILL.md` is 50–300 lines. Under 50 is too shallow. Over 300, split it into two skills if the parts work independently; if the extra is lookup material (tables, checklists, per-platform detail) that belongs to one concept, move it to `references/<name>.md` files linked from the step that needs them. See [Reference files](./STANDARD.md#reference-files-optional).
 - **Skills that load other skills** (meta workflows and routers) must work in both skills mode and MCP mode: include the [Skill Access](./STANDARD.md#skill-access-conditional) section, give install hints for every route, and keep practice pins in `grimoire.toml`.
 
 ### 4. Add the required safety footer
@@ -121,7 +121,7 @@ Run `grimoire:design-best-practice-domain` for guidance on scope and boundaries.
 - [ ] Sources and numbers verified, not quoted from memory
 - [ ] Steps are concrete and immediately executable, including failure cases
 - [ ] One concept only
-- [ ] 50–300 lines
+- [ ] `SKILL.md` is 50–300 lines; any `references/*.md` files are lookup-only, linked from a step, and ≤300 lines each
 - [ ] Required safety footer for health, law, finance, or psychology
 - [ ] Skill Access section, if the skill loads other skills
 

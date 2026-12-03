@@ -55,6 +55,8 @@ Default: `[a] Full project`. Infer from context if user specified a file, direct
 
 For each practice in the resolved spec, check the target artifact against its observable criteria. Each criterion: pass, fail, partial, or suppressed (via inline annotation).
 
+**Reference files:** a practice may keep lookup criteria (checklists, per-language or per-platform rules) in `references/<name>.md` files linked from its steps. Load the ones that apply to the artifact (for example, the Python file for a Python project): in skills mode open the linked file; in MCP mode call `grimoire_get_skill` with `name` and `file`. Their criteria count toward the practice. Skip reference files that don't apply, such as other languages.
+
 **Evaluation criteria:**
 - **PASS** — the artifact satisfies this criterion with direct, observable evidence
 - **PARTIAL** — the artifact partially satisfies it (some indicators present, some absent)

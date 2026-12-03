@@ -63,6 +63,7 @@ by running `review-best-practice-skill` on any meta skill in `meta/`.
 
 ```
 skills/<domain>/<subdomain>/skills/<skill-name>/SKILL.md
+skills/<domain>/<subdomain>/skills/<skill-name>/references/<name>.md   # optional — see Reference files
 ```
 
 Examples:
@@ -718,9 +719,38 @@ Skills in regulated or sensitive domains carry additional obligations.
 
 ## Size
 
-- **Target: 50–300 lines**
+- **Target: 50–300 lines for `SKILL.md`** (enforced by `grimoire validate`)
 - Under 50 lines: probably too shallow — add more concrete steps or examples
-- Over 300 lines: probably two skills — split it
+- Over 300 lines: first ask whether it is two skills — if each part can be applied independently, split it (see [Atomic](#2-atomic))
+- Over 300 lines **and** the extra material is lookup content that cannot stand alone: move it into reference files (below) — never raise the line count or cram
+
+### Reference files (optional)
+
+Some practices carry bulky lookup material that is part of one concept but is not needed on every run: reference tables, compliance checklists, per-platform or per-language detail, large decision trees, extended worked examples. Splitting such material into separate skills fails the atomic test (the parts are not useful independently); cramming it into 300 lines loses precision. Put it in reference files that the agent loads only when a step needs them.
+
+```
+skills/<domain>/<subdomain>/skills/<skill-name>/
+  SKILL.md              # 50–300 lines — trigger, steps, rules, mistakes; usable on its own
+  references/
+    python.md           # loaded only when the step that links it applies
+    checklist.md
+```
+
+**Rules:**
+- `SKILL.md` stays self-contained: frontmatter, `## Why This Is Best Practice`, and every core step live there. A reader who never opens a reference file can still apply the practice.
+- Reference files hold **lookup material only** — tables, checklists, variants, examples. No frontmatter, no `## Steps` / `## Core Pattern` section, no new concepts.
+- Flat folder: `references/<name>.md` only — Markdown, no subfolders, no other file types.
+- Each reference file ≤300 lines; more than 10 files signals the skill should be split.
+- Every reference file is linked from the step that needs it, by its relative path, and every link resolves:
+  ```markdown
+  3. **Apply the layout for your ecosystem.** Load `references/<language>.md` for the
+     exact folders and config (python, typescript, rust, go, java).
+  ```
+- Name files by what they contain (`python.md`, `owasp-asvs-l2.md`, `worked-examples.md`), not `part2.md`.
+
+**How agents load them:** in skills mode the folder is installed with the skill and the agent opens the linked file; in MCP mode `grimoire_get_skill` lists a skill's `references` and returns one when called with `name` and `file` (e.g. `file: references/python.md`).
+
+**`grimoire validate` checks:** links resolve, no orphan files, `.md` only, no subfolders, no frontmatter or Steps section, ≤300 lines per file (warning above 10 files).
 
 ---
 
@@ -873,7 +903,8 @@ Before submitting a skill, verify:
 - [ ] Covers edge cases and failure modes
 - [ ] Safety footer present (health / law / finance / mental-health)
 - [ ] Not superseded by a newer practice with equal or broader top-tier adoption
-- [ ] 50–300 lines
+- [ ] `SKILL.md` is 50–300 lines
+- [ ] If `references/` present: lookup material only, each file linked from a step, ≤300 lines, no frontmatter or Steps; `SKILL.md` still usable without them
 - [ ] Practice is falsifiable — conceivable evidence could disprove it (not a philosophy or belief)
 - [ ] Lifecycle flags consistent — no conflicting combinations (`stable` + `emerging`, `deprecated` + `emerging`, `deprecated` without `deprecated_by`)
 - [ ] If `related:` present, lists genuine sequences only (not domain neighbors)

@@ -134,7 +134,7 @@ Next: apply-solid-principles (FAIL, 40% coverage)
 
 ### 6. Green — implement
 
-Read the `"practice"` field from each failing diagnostic in the JSON report — that value is the grimoire skill to invoke. `"practice": "apply-solid-principles"` → load `apply-solid-principles`; `"practice": "apply-domain-driven-design"` → load `apply-domain-driven-design`; and so on. Re-run `check-best-practice-compliance` for this practice after each change until it passes.
+Read the `"practice"` field from each failing diagnostic in the JSON report — that value is the grimoire skill to invoke. `"practice": "apply-solid-principles"` → load `apply-solid-principles`; `"practice": "apply-domain-driven-design"` → load `apply-domain-driven-design`; and so on. If the failing criterion came from one of the skill's reference files (`references/<name>.md`), load that file too (MCP: `grimoire_get_skill` with `name` and `file`). Re-run `check-best-practice-compliance` for this practice after each change until it passes.
 
 ---
 

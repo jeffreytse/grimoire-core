@@ -152,7 +152,31 @@ Steps must be immediately executable — the reader can follow them right now.
 - **Complete**: includes what to do when something fails or is ambiguous
 - **Specific**: names the actual tool, shows the actual command or output
 
-Size check: 50–300 lines total. Under 50 = too shallow. Over 300 = split into two skills.
+Size check: `SKILL.md` is 50–300 lines. Under 50 = too shallow. Over 300 → go to step 6a.
+
+### 6a. Over 300 lines? Split or move to reference files
+
+Apply the atomic test first: can each part be applied independently?
+
+- **Yes** → it is two skills. Split it, and link them with `related:`.
+- **No, and the overflow is lookup material** (reference tables, compliance checklists, per-language or per-platform detail, large decision trees, extended worked examples) → keep one skill and move that material to reference files:
+  ```
+  <skill-name>/
+    SKILL.md            # 50–300 lines: Why, every core step, Rules, Mistakes
+    references/
+      python.md
+      typescript.md
+  ```
+- **No, and the overflow is core steps or reasoning** → tighten the writing; core steps never move out of `SKILL.md`.
+
+When writing reference files:
+- Link each one from the step that needs it, by relative path: "Load `references/<language>.md` for the exact layout."
+- Plain Markdown only: no frontmatter, no `## Steps` section, no new concepts. Flat `references/` folder, `.md` files only.
+- ≤300 lines each; if you need more than 10 files, the skill is probably two skills.
+- Name files by content (`python.md`, `owasp-asvs-l2.md`), not `part2.md`.
+- Re-read `SKILL.md` alone: someone who never opens a reference file must still be able to apply the practice.
+
+`grimoire validate` fails on broken links, unlinked files, non-Markdown files, subfolders, frontmatter or Steps in a reference file, and reference files over 300 lines.
 
 ### 7. Add domain safety footer (if applicable)
 
@@ -176,6 +200,7 @@ Common first-draft failures:
 - "Impact" says "significantly improves" → cite the study or the number
 - Steps describe concepts instead of actions → rewrite as commands
 - Skill covers two separable concepts → split into two skills
+- `SKILL.md` over 300 lines because of tables or per-platform detail → move them to linked `references/*.md` files (step 6a)
 
 ### 9. Register in `SKILLS.md`
 
@@ -213,6 +238,10 @@ alphabetical order within the domain section before the entry.
 ## Common Mistakes
 
 **Over-scoping**: "nutrition and training program" — two separable concepts, two skills.
+
+**Splitting what should be referenced**: one skill per language for the same practice (`design-python-library-layout`, `design-rust-library-layout`, …) when only the lookup details differ — keep one skill and put the per-language detail in `references/`.
+
+**Hiding steps in references**: moving core steps into `references/` to dodge the 300-line limit — reference files are for lookup material; `SKILL.md` must stand alone.
 
 **Vague adoption**: "Used by top companies and professionals in the field" — this fails
 the Adopted by check. Name Google, Netflix, Mayo Clinic, CFA Institute — specific names.

@@ -88,6 +88,8 @@ Read `"practice"` from the finding — that value is the grimoire skill to invok
 
 The domain skill receives this context and focuses only on the identified violation — not a general application of the practice across the whole artifact.
 
+If the criterion comes from one of the skill's reference files (`references/<name>.md`, such as a per-language rule or a checklist item), load that file along with the skill. In MCP mode, call `grimoire_get_skill` with `name` and `file`.
+
 **Uninstalled skill fallback:** Before invoking, check if the skill named in the `practice` field is installed. If not installed, stop: '[skill-name] is not installed. Install it — Claude Code plugin: `/plugin install grimoire-[domain]@grimoire` · grimoire CLI: `grimoire install --domain [domain]` · MCP mode: add a package that covers it (`grimoire_package_add`, CLI `grimoire package add <repo>`) — then retry this fix.' Do not attempt to apply the practice without the skill.
 
 Example: for `"practice": "apply-solid-principles"` with `"criterion": "srp"` at `src/UserService.ts §12–45`, invoke `apply-solid-principles` with the context: "Fix SRP violation at §12–45: UserService handles auth, email, and billing. Extract concerns into separate services."
