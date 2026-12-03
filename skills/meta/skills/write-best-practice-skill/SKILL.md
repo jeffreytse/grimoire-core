@@ -171,7 +171,8 @@ Apply the atomic test first: can each part be applied independently?
 
 When writing reference files:
 - Link each one from the step that needs it, by relative path: "Load `references/<language>.md` for the exact layout."
-- Plain Markdown only: no frontmatter, no `## Steps` section, no new concepts. Flat `references/` folder, `.md` files only.
+- Plain Markdown only: no frontmatter, no `## Steps` section, no new concepts. Flat `references/` folder of real `.md` files (no symlinks).
+- Every `references/<name>.md` path in `SKILL.md` prose (link or inline code) must exist; paths inside fenced code blocks are examples and don't count, so link each real file from a step's text.
 - ≤300 lines each; if you need more than 10 files, the skill is probably two skills.
 - Name files by content (`python.md`, `owasp-asvs-l2.md`), not `part2.md`.
 - Re-read `SKILL.md` alone: someone who never opens a reference file must still be able to apply the practice.

@@ -739,7 +739,8 @@ skills/<domain>/<subdomain>/skills/<skill-name>/
 **Rules:**
 - `SKILL.md` stays self-contained: frontmatter, `## Why This Is Best Practice`, and every core step live there. A reader who never opens a reference file can still apply the practice.
 - Reference files hold **lookup material only** — tables, checklists, variants, examples. No frontmatter, no `## Steps` / `## Core Pattern` section, no new concepts.
-- Flat folder: `references/<name>.md` only — Markdown, no subfolders, no other file types.
+- Flat folder: `references/<name>.md` only — real Markdown files; no subfolders, symlinks, or other file types.
+- Any `references/<name>.md` path in `SKILL.md` prose (a Markdown link or inline code) counts as a link and must exist. Paths inside fenced code blocks are treated as examples and ignored, so link each real file from a step's prose.
 - Each reference file ≤300 lines; more than 10 files signals the skill should be split.
 - Every reference file is linked from the step that needs it, by its relative path, and every link resolves:
   ```markdown
@@ -748,9 +749,9 @@ skills/<domain>/<subdomain>/skills/<skill-name>/
   ```
 - Name files by what they contain (`python.md`, `owasp-asvs-l2.md`, `worked-examples.md`), not `part2.md`.
 
-**How agents load them:** in skills mode the folder is installed with the skill and the agent opens the linked file; in MCP mode `grimoire_get_skill` lists a skill's `references` and returns one when called with `name` and `file` (e.g. `file: references/python.md`).
+**How agents load them:** in skills mode the folder is installed with the skill and the agent opens the linked file; in MCP mode `grimoire_get_skill` lists a skill's `references` and returns one when called with `name` and `file` (e.g. `file: references/python.md`). Skill search also indexes reference text, so a term that appears only in a reference file still finds the skill.
 
-**`grimoire validate` checks:** links resolve, no orphan files, `.md` only, no subfolders, no frontmatter or Steps section, ≤300 lines per file (warning above 10 files).
+**`grimoire validate` checks:** links resolve, no orphan files, `.md` only, no subfolders or symlinks, no frontmatter or Steps section, ≤300 lines per file (warning above 10 files).
 
 ---
 
