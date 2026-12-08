@@ -1,6 +1,6 @@
 # Skills Directory
 
-1371 skills across 27 domains.
+1372 skills across 27 domains.
 
 [Install](./README.md#%EF%B8%8F-install) · [Contribute](./CONTRIBUTING.md) · [Standard](./STANDARD.md)
 
@@ -34,7 +34,7 @@
 - [Science (52)](#science)
 - [Sports (46)](#sports)
 - [Travel (16)](#travel)
-- [Writing (32)](#writing)
+- [Writing (33)](#writing)
 
 ---
 
@@ -2038,7 +2038,7 @@
 
 ---
 
-## Writing (32) <a name="writing"></a>
+## Writing (33) <a name="writing"></a>
 
 ### academic
 
@@ -2053,6 +2053,7 @@
 ### copywriting
 
 - [`apply-aida`](./skills/writing/copywriting/skills/apply-aida/) — Use when structuring persuasive copy for emails, ads, sales pages, or any communication designed to move a reader to action
+- [`apply-benefit-laddering`](./skills/writing/copywriting/skills/apply-benefit-laddering/) — Use when writing selling points for a product page, live-stream script, ad, or sales pitch and the copy either lists dry specs ("seedless, 12% sugar") or makes empty claims ("the best melon") — and you need to climb from concrete facts to benefits, advantages, proof, and emotional meaning so buyers both believe it and want it.
 - [`apply-needs-hierarchy-diagnostic`](./skills/writing/copywriting/skills/apply-needs-hierarchy-diagnostic/) — Use when crafting a message, product appeal, or pitch aimed at an aspirational need level — esteem, status, self-actualization — to check whether the target audience's more basic needs (financial security, safety, belonging) are actually met in this context right now, since an unmet basic need makes a higher-level appeal underperform regardless of craft quality.
 - [`design-landing-page-copy`](./skills/writing/copywriting/skills/design-landing-page-copy/) — Use when writing or critiquing copy for a marketing landing page, product page, or conversion-focused web page
 - [`write-case-study`](./skills/writing/copywriting/skills/write-case-study/) — Use when writing a B2B case study to demonstrate customer success, build social proof, or support sales enablement with a compelling narrative.

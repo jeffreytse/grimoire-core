@@ -286,6 +286,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-benefit-laddering",
+        "path": "skills/writing/copywriting/skills/apply-benefit-laddering/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-benfen-principle",
         "path": "skills/finance/investing/skills/apply-benfen-principle/SKILL.md",
         "enabledDefault": true
