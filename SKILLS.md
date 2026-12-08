@@ -1,6 +1,6 @@
 # Skills Directory
 
-1367 skills across 27 domains.
+1369 skills across 27 domains.
 
 [Install](./README.md#%EF%B8%8F-install) · [Contribute](./CONTRIBUTING.md) · [Standard](./STANDARD.md)
 
@@ -12,7 +12,7 @@
 - [Automotive (16)](#automotive)
 - [Business (249)](#business)
 - [Cooking (24)](#cooking)
-- [Design (69)](#design)
+- [Design (71)](#design)
 - [Education (29)](#education)
 - [Engineering (307)](#engineering)
 - [Environment (17)](#environment)
@@ -418,10 +418,11 @@
 
 ---
 
-## Design (69) <a name="design"></a>
+## Design (71) <a name="design"></a>
 
 ### branding
 
+- [`audit-brand-equity`](./skills/design/branding/skills/audit-brand-equity/) — Use when analyzing a brand — your own, a competitor's, or an acquisition target — to judge how strong it really is in customers' minds, whether its name, visuals, story, and communication work together, and where to invest, rather than judging it by logo appeal or ad spend.
 - [`design-brand-identity`](./skills/design/branding/skills/design-brand-identity/) — Use when creating or repositioning a brand identity system from strategy through visual execution for a company, product, or organization
 - [`design-brand-voice-guidelines`](./skills/design/branding/skills/design-brand-voice-guidelines/) — Use when defining or documenting a brand's tone, vocabulary, and communication style for use across marketing, product, and customer touchpoints
 - [`design-logo-system`](./skills/design/branding/skills/design-logo-system/) — Use when designing a logo and its variants, usage rules, and application system across print, digital, and environmental contexts
@@ -440,6 +441,7 @@
 ### product
 
 - [`apply-design-thinking`](./skills/design/product/skills/apply-design-thinking/) — Use when solving a complex, human-centered problem where the right solution is unknown — to move through structured phases of deep user empathy, problem reframing, divergent ideation, and rapid prototype testing before committing to a solution.
+- [`apply-user-needs-triangulation`](./skills/design/product/skills/apply-user-needs-triangulation/) — Use when trying to understand what users really need — for content, a product, or a service — and the team relies on a single source (only analytics, only comments, only a survey, or only internal opinion), so conclusions keep proving wrong or explain what users do but not why.
 - [`audit-accessibility`](./skills/design/product/skills/audit-accessibility/) — Use when auditing a product or component for accessibility compliance or when preparing for WCAG 2.1 AA certification
 - [`run-user-interview`](./skills/design/product/skills/run-user-interview/) — Use when conducting one-on-one sessions with users to understand their goals, behaviors, mental models, and pain points — before designing a solution or after encountering an unexplained usage pattern.
 - [`design-user-persona`](./skills/design/product/skills/design-user-persona/) — Use when distilling user research data into 2–4 archetypal user profiles to give the team a shared, evidence-grounded reference for design and product decisions.

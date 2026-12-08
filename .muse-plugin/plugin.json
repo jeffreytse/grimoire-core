@@ -3181,6 +3181,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-user-needs-triangulation",
+        "path": "skills/design/product/skills/apply-user-needs-triangulation/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-validation-levels",
         "path": "skills/language/communication/skills/apply-validation-levels/SKILL.md",
         "enabledDefault": true
@@ -3328,6 +3333,11 @@
       {
         "id": "audit-board-effectiveness",
         "path": "skills/law/corporate/skills/audit-board-effectiveness/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "audit-brand-equity",
+        "path": "skills/design/branding/skills/audit-brand-equity/SKILL.md",
         "enabledDefault": true
       },
       {
