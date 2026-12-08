@@ -381,6 +381,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-calibrated-forecasting",
+        "path": "skills/psychology/cognitive/skills/apply-calibrated-forecasting/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-camera-movement-vocabulary",
         "path": "skills/film/cinematography/skills/apply-camera-movement-vocabulary/SKILL.md",
         "enabledDefault": true
@@ -741,6 +746,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-critical-thinking-review",
+        "path": "skills/psychology/cognitive/skills/apply-critical-thinking-review/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-criticism-intelligence",
         "path": "skills/business/strategy/skills/apply-criticism-intelligence/SKILL.md",
         "enabledDefault": true
@@ -1051,6 +1061,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-emotional-intelligence-checklist",
+        "path": "skills/psychology/social/skills/apply-emotional-intelligence-checklist/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-emotional-regulation-skills",
         "path": "skills/health/mental-health/skills/apply-emotional-regulation-skills/SKILL.md",
         "enabledDefault": true
@@ -1106,6 +1121,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-evidence-hierarchy",
+        "path": "skills/psychology/cognitive/skills/apply-evidence-hierarchy/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-exposure-triangle",
         "path": "skills/photography/composition/skills/apply-exposure-triangle/SKILL.md",
         "enabledDefault": true
@@ -1133,6 +1153,11 @@
       {
         "id": "apply-fail-fast",
         "path": "skills/engineering/development/skills/apply-fail-fast/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-falsifiability-test",
+        "path": "skills/psychology/cognitive/skills/apply-falsifiability-test/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -1763,6 +1788,11 @@
       {
         "id": "apply-laminated-dough-technique",
         "path": "skills/cooking/baking/skills/apply-laminated-dough-technique/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-lateral-reading",
+        "path": "skills/psychology/cognitive/skills/apply-lateral-reading/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -2953,6 +2983,11 @@
       {
         "id": "apply-surplus-reallocation",
         "path": "skills/business/strategy/skills/apply-surplus-reallocation/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-survivorship-bias-check",
+        "path": "skills/psychology/cognitive/skills/apply-survivorship-bias-check/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -6608,6 +6643,11 @@
       {
         "id": "resolve-team-conflict",
         "path": "skills/business/leadership/skills/resolve-team-conflict/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "review-argument-soundness",
+        "path": "skills/psychology/cognitive/skills/review-argument-soundness/SKILL.md",
         "enabledDefault": true
       },
       {
