@@ -1,6 +1,6 @@
 # Skills Directory
 
-1307 skills across 27 domains.
+1308 skills across 27 domains.
 
 [Install](./README.md#%EF%B8%8F-install) · [Contribute](./CONTRIBUTING.md) · [Standard](./STANDARD.md)
 
@@ -21,7 +21,7 @@
 - [Finance (48)](#finance)
 - [Health (52)](#health)
 - [Home (16)](#home)
-- [Language (99)](#language)
+- [Language (100)](#language)
 - [Law (53)](#law)
 - [Marketing (20)](#marketing)
 - [Grimoire (29)](#grimoire)
@@ -1253,7 +1253,7 @@
 
 ---
 
-## Language (99) <a name="language"></a>
+## Language (100) <a name="language"></a>
 
 ### learning
 
@@ -1307,6 +1307,7 @@
 - [`apply-scene-first-storytelling`](./skills/language/communication/skills/apply-scene-first-storytelling/) — Use when someone tells stories as a blow-by-blow chronology ("so first I woke up, then I took the bus, then…") and listeners drift off before the interesting part — and they want to replace the step-by-step recap with one vivid, multi-sensory scene that leads the story, in casual conversation, voice messages, or short talks.
 - [`apply-share-and-return-response`](./skills/language/communication/skills/apply-share-and-return-response/) — Use when someone wants to connect by sharing a similar experience ("me too!") but worries about hijacking the conversation — or notices their "me too" stories tend to take over, leaving the other person quiet — in casual chats, friendships, dating, or team conversations.
 - [`apply-small-talk-openers`](./skills/language/communication/skills/apply-small-talk-openers/) — Use when someone needs to start a conversation with a stranger, new colleague, neighbor, or acquaintance — at a networking event, party, office kitchen, waiting room, or first day somewhere new — and they freeze, avoid it entirely, or default to dead-end questions like "What do you do?" that stall after one answer.
+- [`apply-speech-organizational-pattern`](./skills/language/communication/skills/apply-speech-organizational-pattern/) — Use when about to speak in a meeting, give a status report, brief a manager, assign a task, explain a problem, or pitch an idea out loud — and the points risk coming out in the order they occur to the speaker rather than an order the listener can follow.
 - [`apply-spoken-retelling-practice`](./skills/language/communication/skills/apply-spoken-retelling-practice/) — Use when someone struggles to speak fluently in everyday situations — they hesitate, lose their words, say "um, how do I put it" a lot, or freeze when telling a story — and they want a solo, low-pressure way to get their mouth used to speaking by retelling real events aloud.
 - [`apply-steady-sentence-endings`](./skills/language/communication/skills/apply-steady-sentence-endings/) — Use when someone's statements sound unsure or lacking in presence because the last word of each sentence fades, gets swallowed, or lifts into a question — so "I think we should handle it this way" sounds like they are waiting for approval rather than stating a conclusion — in meetings, phone calls, reports, or introductions.
 - [`apply-strategic-pausing`](./skills/language/communication/skills/apply-strategic-pausing/) — Use when someone speaks so fast their words blur together, rushes to fill every silence, or feels their points "don't land" — in meetings, presentations, family discussions, or explaining something important — and wants to sound calmer and more weighty by controlling pace and using deliberate pauses.

@@ -2756,6 +2756,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-speech-organizational-pattern",
+        "path": "skills/language/communication/skills/apply-speech-organizational-pattern/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-speed-agility-drills",
         "path": "skills/sports/training/skills/apply-speed-agility-drills/SKILL.md",
         "enabledDefault": true
