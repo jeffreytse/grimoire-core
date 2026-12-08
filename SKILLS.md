@@ -1,6 +1,6 @@
 # Skills Directory
 
-1331 skills across 27 domains.
+1353 skills across 27 domains.
 
 [Install](./README.md#%EF%B8%8F-install) · [Contribute](./CONTRIBUTING.md) · [Standard](./STANDARD.md)
 
@@ -23,7 +23,7 @@
 - [Home (16)](#home)
 - [Language (100)](#language)
 - [Law (53)](#law)
-- [Marketing (20)](#marketing)
+- [Marketing (42)](#marketing)
 - [Grimoire (29)](#grimoire)
 - [Music (26)](#music)
 - [Parenting (16)](#parenting)
@@ -1464,25 +1464,42 @@
 
 ---
 
-## Marketing (20) <a name="marketing"></a>
+## Marketing (42) <a name="marketing"></a>
 
 ### analytics
 
 - [`audit-marketing-funnel`](./skills/marketing/analytics/skills/audit-marketing-funnel/) — Use when diagnosing drop-off points, conversion bottlenecks, and performance gaps across marketing and sales funnel stages
 - [`design-marketing-attribution-model`](./skills/marketing/analytics/skills/design-marketing-attribution-model/) — Use when selecting and implementing a marketing attribution model to understand which channels and touchpoints drive conversions
+- [`diagnose-ecommerce-sales-decline`](./skills/marketing/analytics/skills/diagnose-ecommerce-sales-decline/) — Use when online store sales (GMV or revenue) dropped or missed target and the team is about to react — discounting, buying ads, redesigning — before knowing whether the cause is fewer visitors, a lower conversion rate, or smaller orders, and in which channel, device, or category.
 
 ### content
 
 - [`design-content-calendar`](./skills/marketing/content/skills/design-content-calendar/) — Use when planning a content publishing schedule across channels for a quarter or longer
+- [`design-content-marketing-strategy`](./skills/marketing/content/skills/design-content-marketing-strategy/) — Use when a brand publishes content without a clear plan — posts and articles go out but don't build authority, borrowed reach from ads and partners isn't connected to the brand's own content, and customers rarely create or share content about the brand — and the team needs one strategy linking expert, partner, and user content.
 - [`design-email-marketing-campaign`](./skills/marketing/content/skills/design-email-marketing-campaign/) — Use when planning or building an email marketing campaign including segmentation, sequencing, copy strategy, and performance measurement
+- [`review-content-value`](./skills/marketing/content/skills/review-content-value/) — Use when about to publish a post, video, article, or live-stream script — or reviewing content that gets views but no engagement, or engagement but no sales — to check whether it delivers practical value people finish, emotional value people react to, and a clear link to business value.
 - [`write-content-brief`](./skills/marketing/content/skills/write-content-brief/) — Use when briefing a writer or AI to produce a piece of content that must rank and convert
 
 ### growth
 
+- [`apply-account-based-marketing`](./skills/marketing/growth/skills/apply-account-based-marketing/) — Use when selling to businesses with large deals and long buying cycles, where broad lead generation brings many low-fit leads, several people at each company must agree before buying, and sales and marketing disagree on which leads matter.
+- [`apply-stepps-word-of-mouth`](./skills/marketing/growth/skills/apply-stepps-word-of-mouth/) — Use when you want customers to talk about and share a product, campaign, content, or event — word of mouth, social sharing, referrals, buzz — and current efforts rely on ad spend or hoping something "goes viral," without designing the reasons people would actually share.
+- [`apply-stp-segmentation`](./skills/marketing/growth/skills/apply-stp-segmentation/) — Use when a product or campaign is aimed at "everyone," marketing spend is spread thin, or messages fail to land — and the team needs to split the market into meaningful segments, choose which to serve, and position the offer for them before deciding channels, content, or pricing.
 - [`calculate-cac-ltv`](./skills/marketing/growth/skills/calculate-cac-ltv/) — Use when calculating customer acquisition cost and lifetime value to evaluate channel efficiency or business health
+- [`design-customer-lifecycle-segmentation`](./skills/marketing/growth/skills/design-customer-lifecycle-segmentation/) — Use when every user gets the same messages and offers regardless of how new, active, valuable, or close to leaving they are — and retention, reactivation, or repeat purchase needs a plan per user group instead of one blast to everyone.
+- [`design-customer-loyalty-program`](./skills/marketing/growth/skills/design-customer-loyalty-program/) — Use when designing or fixing a membership, points, or rewards program — customers buy once and disappear, repeat purchase and cross-category buying are low, or an existing program costs a lot in discounts without changing behavior — and the business wants members who buy more often, try more categories, and recommend the brand.
+- [`design-customer-success-program`](./skills/marketing/growth/skills/design-customer-success-program/) — Use when customers sign up or buy but then go quiet, renewals and repeat purchases surprise you, and the team only hears from customers when something breaks — and the business needs to proactively help customers reach their goals, spot risk early, and turn the best customers into advocates.
+- [`design-experiential-marketing`](./skills/marketing/growth/skills/design-experiential-marketing/) — Use when a brand competes on features and price alone, campaigns are informative but forgettable, and the team wants customers to feel, sense, and remember the brand — through immersive experiences, emotional campaigns, and moments that connect people — rather than through more product claims.
+- [`design-growth-loop`](./skills/marketing/growth/skills/design-growth-loop/) — Use when user growth depends on ever-rising ad spend or one-off pushes and stalls when they stop — and the team needs a growth engine where each cohort of users brings in the next, instead of a linear acquisition funnel.
+- [`design-marketing-mix`](./skills/marketing/growth/skills/design-marketing-mix/) — Use when turning a chosen target segment and positioning into an actual go-to-market offer — deciding the product, price, distribution, and promotion (plus people, process, and physical evidence for services) — and the current plan treats these decisions separately so they contradict each other.
+- [`design-north-star-metric`](./skills/marketing/growth/skills/design-north-star-metric/) — Use when product, growth, and operations teams chase different numbers — signups, page views, revenue, campaign clicks — and pull in different directions, and the organization needs one metric that captures the value users get and connects strategy to the input metrics each team can move.
+- [`design-owned-paid-earned-channel-mix`](./skills/marketing/growth/skills/design-owned-paid-earned-channel-mix/) — Use when deciding where to reach users — ads, social platforms, search, PR, your own app, website, email, or community — and the plan either depends almost entirely on paid ads or posts everywhere without knowing which channels build lasting reach versus rented attention.
+- [`design-product-portfolio-roles`](./skills/marketing/growth/skills/design-product-portfolio-roles/) — Use when an online or retail product range is a flat list of items all priced and promoted the same way — and the business needs to decide which products attract traffic, which earn the profit, and which lift the brand image, and how they work together in pricing, promotion, and placement.
+- [`design-promotional-campaign`](./skills/marketing/growth/skills/design-promotional-campaign/) — Use when planning a short, time-limited campaign or event — a sale, launch week, holiday promotion, flash deal, or limited drop — and the campaign needs a clear goal, a reason to act now, and a way to tell whether it created extra sales or just moved them earlier.
 - [`design-referral-program`](./skills/marketing/growth/skills/design-referral-program/) — Use when designing a customer referral or word-of-mouth program for a product or service
 - [`run-ab-test`](./skills/marketing/growth/skills/run-ab-test/) — Use when designing and executing an A/B test on a webpage, email, app, or ad to validate a conversion or engagement hypothesis
 - [`run-growth-experiment`](./skills/marketing/growth/skills/run-growth-experiment/) — Use when designing and executing a structured growth experiment to improve a key metric
+- [`write-positioning-statement`](./skills/marketing/growth/skills/write-positioning-statement/) — Use when launching or repositioning a product, brand, service, or content creator account (e.g., on Douyin, Xiaohongshu, YouTube, LinkedIn) and the answer to "who is this for, what does it do for them, and why should they remember you instead of the alternatives?" is vague, too broad, or different every time someone explains it.
 
 ### paid-ads
 
@@ -1496,12 +1513,17 @@
 - [`design-keyword-strategy`](./skills/marketing/seo/skills/design-keyword-strategy/) — Use when building a keyword strategy for a new site, content campaign, or product launch
 - [`design-link-building-strategy`](./skills/marketing/seo/skills/design-link-building-strategy/) — Use when designing a sustainable link acquisition strategy to improve domain authority and organic search rankings through ethical content-driven outreach.
 - [`design-technical-seo-audit`](./skills/marketing/seo/skills/design-technical-seo-audit/) — Use when auditing a website's technical SEO health to identify crawlability, indexation, Core Web Vitals, and structured data problems that suppress organic search rankings.
+- [`optimize-marketplace-listing`](./skills/marketing/seo/skills/optimize-marketplace-listing/) — Use when selling on a platform store such as Amazon, Taobao/Tmall, JD, Shopee, or Etsy, and product pages get impressions but few clicks or sales — or rank poorly in the platform's own search — and the listing itself needs to be improved for findability and conversion.
 - [`write-meta-tags`](./skills/marketing/seo/skills/write-meta-tags/) — Use when writing or auditing title tags and meta descriptions for any webpage
 
 ### social-media
 
 - [`design-community-management-process`](./skills/marketing/social-media/skills/design-community-management-process/) — Use when building or auditing a community management process for online brand communities, social media comments, or user forums
+- [`design-creator-persona`](./skills/marketing/social-media/skills/design-creator-persona/) — Use when building or refreshing a personal or brand creator persona on Xiaohongshu, Douyin, Bilibili, YouTube, TikTok, or LinkedIn — and followers can't say who you are, what you offer, why they like you, or what makes you instantly recognizable among similar accounts.
+- [`design-private-customer-community`](./skills/marketing/social-media/skills/design-private-customer-community/) — Use when building or fixing a private, brand-owned customer community — WeChat/WeCom groups, WhatsApp or Telegram groups, Discord servers, member apps — that new customers join from public channels but that soon goes quiet, turns into an ad feed, or fails to drive repeat purchases and referrals.
+- [`design-social-account-matrix`](./skills/marketing/social-media/skills/design-social-account-matrix/) — Use when a brand runs or plans several social accounts — official, founder, regional, product-line, employee, or partner accounts on Douyin, Xiaohongshu, WeChat Channels, LinkedIn, TikTok, or Instagram — and they post the same content, compete for the same keywords, or have no clear division of roles.
 - [`design-social-media-strategy`](./skills/marketing/social-media/skills/design-social-media-strategy/) — Use when building or auditing a social media strategy including platform selection, content mix, posting cadence, and KPIs
+- [`optimize-social-post-keywords`](./skills/marketing/social-media/skills/optimize-social-post-keywords/) — Use when posting on a platform where users search inside the app — Xiaohongshu, Douyin, TikTok, YouTube, Pinterest, Instagram — and posts get little search traffic because titles, text, covers, and tags don't contain the words your audience actually types.
 - [`run-influencer-campaign`](./skills/marketing/social-media/skills/run-influencer-campaign/) — Use when planning, executing, or evaluating an influencer marketing campaign including creator selection, brief creation, and performance measurement
 
 ---

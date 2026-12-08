@@ -71,6 +71,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-account-based-marketing",
+        "path": "skills/marketing/growth/skills/apply-account-based-marketing/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-ackerman-bargaining",
         "path": "skills/business/strategy/skills/apply-ackerman-bargaining/SKILL.md",
         "enabledDefault": true
@@ -2846,6 +2851,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-stepps-word-of-mouth",
+        "path": "skills/marketing/growth/skills/apply-stepps-word-of-mouth/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-stimulus-control-therapy",
         "path": "skills/health/sleep/skills/apply-stimulus-control-therapy/SKILL.md",
         "enabledDefault": true
@@ -2858,6 +2868,11 @@
       {
         "id": "apply-stock-making-fundamentals",
         "path": "skills/cooking/techniques/skills/apply-stock-making-fundamentals/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-stp-segmentation",
+        "path": "skills/marketing/growth/skills/apply-stp-segmentation/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -4396,6 +4411,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-content-marketing-strategy",
+        "path": "skills/marketing/content/skills/design-content-marketing-strategy/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-contract-negotiation-strategy",
         "path": "skills/law/contracts/skills/design-contract-negotiation-strategy/SKILL.md",
         "enabledDefault": true
@@ -4431,6 +4451,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-creator-persona",
+        "path": "skills/marketing/social-media/skills/design-creator-persona/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-crisis-management-governance-protocol",
         "path": "skills/business/operations/skills/design-crisis-management-governance-protocol/SKILL.md",
         "enabledDefault": true
@@ -4438,6 +4463,21 @@
       {
         "id": "design-culling-workflow",
         "path": "skills/photography/editing/skills/design-culling-workflow/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-customer-lifecycle-segmentation",
+        "path": "skills/marketing/growth/skills/design-customer-lifecycle-segmentation/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-customer-loyalty-program",
+        "path": "skills/marketing/growth/skills/design-customer-loyalty-program/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-customer-success-program",
+        "path": "skills/marketing/growth/skills/design-customer-success-program/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -4691,6 +4731,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-experiential-marketing",
+        "path": "skills/marketing/growth/skills/design-experiential-marketing/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-experiment",
         "path": "skills/engineering/product/skills/design-experiment/SKILL.md",
         "enabledDefault": true
@@ -4873,6 +4918,11 @@
       {
         "id": "design-group-b-strep-protocol",
         "path": "skills/health/pregnancy/skills/design-group-b-strep-protocol/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-growth-loop",
+        "path": "skills/marketing/growth/skills/design-growth-loop/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -5121,6 +5171,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-marketing-mix",
+        "path": "skills/marketing/growth/skills/design-marketing-mix/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-meal-plan",
         "path": "skills/health/nutrition/skills/design-meal-plan/SKILL.md",
         "enabledDefault": true
@@ -5241,6 +5296,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-north-star-metric",
+        "path": "skills/marketing/growth/skills/design-north-star-metric/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-numerical-simulation",
         "path": "skills/science/mathematics/skills/design-numerical-simulation/SKILL.md",
         "enabledDefault": true
@@ -5313,6 +5373,11 @@
       {
         "id": "design-outfit-formula",
         "path": "skills/fashion/styling/skills/design-outfit-formula/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-owned-paid-earned-channel-mix",
+        "path": "skills/marketing/growth/skills/design-owned-paid-earned-channel-mix/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -5506,8 +5571,18 @@
         "enabledDefault": true
       },
       {
+        "id": "design-private-customer-community",
+        "path": "skills/marketing/social-media/skills/design-private-customer-community/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-product-photography",
         "path": "skills/photography/genres/skills/design-product-photography/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-product-portfolio-roles",
+        "path": "skills/marketing/growth/skills/design-product-portfolio-roles/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -5523,6 +5598,11 @@
       {
         "id": "design-professional-dress-code-policy",
         "path": "skills/fashion/styling/skills/design-professional-dress-code-policy/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-promotional-campaign",
+        "path": "skills/marketing/growth/skills/design-promotional-campaign/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -5803,6 +5883,11 @@
       {
         "id": "design-smart-home-automation",
         "path": "skills/home/smart-home/skills/design-smart-home-automation/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-social-account-matrix",
+        "path": "skills/marketing/social-media/skills/design-social-account-matrix/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -6216,6 +6301,11 @@
         "enabledDefault": true
       },
       {
+        "id": "diagnose-ecommerce-sales-decline",
+        "path": "skills/marketing/analytics/skills/diagnose-ecommerce-sales-decline/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "diagnose-electrical-fault",
         "path": "skills/automotive/troubleshooting/skills/diagnose-electrical-fault/SKILL.md",
         "enabledDefault": true
@@ -6348,6 +6438,16 @@
       {
         "id": "optimize-credit-score",
         "path": "skills/finance/personal-finance/skills/optimize-credit-score/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "optimize-marketplace-listing",
+        "path": "skills/marketing/seo/skills/optimize-marketplace-listing/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "optimize-social-post-keywords",
+        "path": "skills/marketing/social-media/skills/optimize-social-post-keywords/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -6538,6 +6638,11 @@
       {
         "id": "review-code-style",
         "path": "skills/engineering/development/skills/review-code-style/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "review-content-value",
+        "path": "skills/marketing/content/skills/review-content-value/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -7293,6 +7398,11 @@
       {
         "id": "write-personal-user-manual",
         "path": "skills/business/leadership/skills/write-personal-user-manual/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "write-positioning-statement",
+        "path": "skills/marketing/growth/skills/write-positioning-statement/SKILL.md",
         "enabledDefault": true
       },
       {
