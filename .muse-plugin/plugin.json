@@ -1741,6 +1741,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-kano-model",
+        "path": "skills/engineering/product/skills/apply-kano-model/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-key-management",
         "path": "skills/engineering/security/skills/apply-key-management/SKILL.md",
         "enabledDefault": true
@@ -6236,6 +6241,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-voice-of-customer-program",
+        "path": "skills/engineering/product/skills/design-voice-of-customer-program/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-wardrobe-transition-plan",
         "path": "skills/fashion/wardrobe/skills/design-wardrobe-transition-plan/SKILL.md",
         "enabledDefault": true
@@ -6518,6 +6528,11 @@
       {
         "id": "plan-manager-transition",
         "path": "skills/business/leadership/skills/plan-manager-transition/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "plan-project-schedule",
+        "path": "skills/engineering/project-management/skills/plan-project-schedule/SKILL.md",
         "enabledDefault": true
       },
       {

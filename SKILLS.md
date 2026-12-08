@@ -1,6 +1,6 @@
 # Skills Directory
 
-1361 skills across 27 domains.
+1364 skills across 27 domains.
 
 [Install](./README.md#%EF%B8%8F-install) · [Contribute](./CONTRIBUTING.md) · [Standard](./STANDARD.md)
 
@@ -14,7 +14,7 @@
 - [Cooking (24)](#cooking)
 - [Design (69)](#design)
 - [Education (29)](#education)
-- [Engineering (304)](#engineering)
+- [Engineering (307)](#engineering)
 - [Environment (17)](#environment)
 - [Fashion (16)](#fashion)
 - [Film (16)](#film)
@@ -555,7 +555,7 @@
 
 ---
 
-## Engineering (304) <a name="engineering"></a>
+## Engineering (307) <a name="engineering"></a>
 
 ### ai
 
@@ -791,7 +791,9 @@
 
 ### product
 
+- [`apply-kano-model`](./skills/engineering/product/skills/apply-kano-model/) — Use when deciding which features, services, or improvements to prioritize and the team can't tell which ones users merely expect, which ones increase satisfaction the more you deliver, and which ones would delight — for example, separating pain points, "nice to have" wishes, and wow moments in a roadmap.
 - [`design-experiment`](./skills/engineering/product/skills/design-experiment/) — Use when designing an A/B test or online controlled experiment to evaluate a product change
+- [`design-voice-of-customer-program`](./skills/engineering/product/skills/design-voice-of-customer-program/) — Use when user feedback is scattered across support tickets, reviews, sales calls, and community posts, the product team hears only the loudest anecdotes, and users never learn whether their feedback changed anything — and feedback needs to flow both ways between users and the product team.
 - [`write-prd`](./skills/engineering/product/skills/write-prd/) — Use when a new feature, product, or significant change needs to be defined before engineering begins — including greenfield features, major redesigns, API changes, or cross-team initiatives. Trigger when a problem or opportunity is validated and stakeholders need alignment before scoping work.
 - [`write-prfaq`](./skills/engineering/product/skills/write-prfaq/) — Use when defining a new product, feature, or service before committing resources to build it — especially for initiatives with unclear customer value, competing solution approaches, or significant investment required. Trigger before writing a PRD or technical spec for any initiative above a certain size threshold.
 - [`write-release-note`](./skills/engineering/product/skills/write-release-note/) — Use when writing user-facing release notes for a software product release
@@ -802,6 +804,7 @@
 
 - [`apply-monte-carlo-risk-simulation`](./skills/engineering/project-management/skills/apply-monte-carlo-risk-simulation/) — Use when a project's cost or schedule depends on multiple uncertain estimates — running a Monte Carlo simulation across many randomized combinations of those estimates to produce a probability distribution of likely outcomes, rather than relying on a single-point estimate that hides how much uncertainty actually surrounds it.
 - [`design-risk-register`](./skills/engineering/project-management/skills/design-risk-register/) — Use when managing a project with meaningful uncertainty — logging identified risks in a structured register, scoring each by probability and impact, assigning an owner and a response, and reviewing the register regularly, rather than tracking risks informally in conversation or memory where they get forgotten or under-prioritized.
+- [`plan-project-schedule`](./skills/engineering/project-management/skills/plan-project-schedule/) — Use when a project or initiative with several workstreams, people, or dependencies needs a realistic timeline — deadlines keep slipping, nobody knows which tasks hold up the end date, or stakeholders need to see milestones and progress on a Gantt chart.
 - [`plan-retrospective`](./skills/engineering/project-management/skills/plan-retrospective/) — Use when running a sprint retrospective — to surface what went well, what didn't, and produce a short list of actionable improvements with owners that the team commits to next sprint.
 - [`plan-sprint`](./skills/engineering/project-management/skills/plan-sprint/) — Use when starting a new sprint — to review the backlog, set the sprint goal, select stories, estimate capacity, and assign work before the team begins execution.
 
