@@ -7371,6 +7371,11 @@
         "enabledDefault": true
       },
       {
+        "id": "write-effective-help-question",
+        "path": "skills/language/communication/skills/write-effective-help-question/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "write-email-subject-line",
         "path": "skills/writing/copywriting/skills/write-email-subject-line/SKILL.md",
         "enabledDefault": true
@@ -7558,6 +7563,11 @@
       {
         "id": "write-screenplay-structure",
         "path": "skills/film/screenwriting/skills/write-screenplay-structure/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "write-self-introduction",
+        "path": "skills/language/communication/skills/write-self-introduction/SKILL.md",
         "enabledDefault": true
       },
       {

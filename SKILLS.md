@@ -1,6 +1,6 @@
 # Skills Directory
 
-1369 skills across 27 domains.
+1371 skills across 27 domains.
 
 [Install](./README.md#%EF%B8%8F-install) · [Contribute](./CONTRIBUTING.md) · [Standard](./STANDARD.md)
 
@@ -21,7 +21,7 @@
 - [Finance (51)](#finance)
 - [Health (52)](#health)
 - [Home (16)](#home)
-- [Language (100)](#language)
+- [Language (102)](#language)
 - [Law (53)](#law)
 - [Marketing (42)](#marketing)
 - [Grimoire (29)](#grimoire)
@@ -1284,7 +1284,7 @@
 
 ---
 
-## Language (100) <a name="language"></a>
+## Language (102) <a name="language"></a>
 
 ### learning
 
@@ -1385,7 +1385,9 @@
 - [`run-verbal-flexibility-drill`](./skills/language/communication/skills/run-verbal-flexibility-drill/) — Use when someone gets into trouble in everyday public situations — travel, shops, offices, dealing with strangers or officials — less because they can't speak than because they don't dare to, and wants a 7-day plan to build the nerve and on-the-spot verbal flexibility to handle awkward questions, unwanted topics, and tense exchanges.
 - [`run-vocal-presence-drill`](./skills/language/communication/skills/run-vocal-presence-drill/) — Use when someone wants a short structured plan (about 9 days, 15 minutes a day or less) to make their speech sound more composed and weighty — slowing a rushed pace, pausing before key words, tolerating silence, cutting fillers, and ending statements cleanly — and to set a baseline for tracking vocal progress over time.
 - [`run-workplace-accountability-drill`](./skills/language/communication/skills/run-workplace-accountability-drill/) — Use when someone often ends up blamed for things at work that weren't (only) their fault — or alternatively gets defensive when questioned — and wants a 7-day plan to own what's theirs, clearly and fairly clarify what isn't, report problems upward well, and prevent blame disputes with advance documentation.
+- [`write-effective-help-question`](./skills/language/communication/skills/write-effective-help-question/) — Use when you need an answer or help from someone else — a manager, expert, colleague, online forum, support team, or AI assistant — and your questions tend to get ignored, misunderstood, or answered with "it depends" or "what do you mean?", because the problem, context, or the kind of answer you want isn't clear.
 - [`write-follow-up-confirmation`](./skills/language/communication/skills/write-follow-up-confirmation/) — Use when a meeting, verbal agreement, hallway decision, or task handoff at work has just happened and responsibilities, deadlines, or decisions were discussed but not written down — so ownership stays clear and disputes about who agreed to what are prevented.
+- [`write-self-introduction`](./skills/language/communication/skills/write-self-introduction/) — Use when about to introduce yourself — at a networking event, job interview ("tell me about yourself"), new team, client meeting, pitch, conference, or online profile — and you tend to list your job history in order, run too long or too short, and leave people unable to remember who you are or why they should talk to you.
 
 ### linguistics
 
