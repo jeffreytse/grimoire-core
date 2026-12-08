@@ -1,6 +1,6 @@
 # Skills Directory
 
-1364 skills across 27 domains.
+1367 skills across 27 domains.
 
 [Install](./README.md#%EF%B8%8F-install) · [Contribute](./CONTRIBUTING.md) · [Standard](./STANDARD.md)
 
@@ -18,7 +18,7 @@
 - [Environment (17)](#environment)
 - [Fashion (16)](#fashion)
 - [Film (16)](#film)
-- [Finance (48)](#finance)
+- [Finance (51)](#finance)
 - [Health (52)](#health)
 - [Home (16)](#home)
 - [Language (100)](#language)
@@ -1020,7 +1020,7 @@
 
 ---
 
-## Finance (131) <a name="finance"></a>
+## Finance (134) <a name="finance"></a>
 
 ### accounting
 
@@ -1041,6 +1041,7 @@
 - [`design-aml-compliance-program`](./skills/finance/corporate/skills/design-aml-compliance-program/) — Use when a financial institution or money-services business needs an anti-money-laundering compliance program — building it around the specific pillars required under the Bank Secrecy Act (written policies, a designated compliance officer, ongoing training, independent testing, and customer due diligence), rather than a generic fraud-prevention policy with no BSA-specific structure.
 - [`design-capital-structure`](./skills/finance/corporate/skills/design-capital-structure/) — Use when advising on or designing the optimal capital structure for a company, including debt-equity mix, financing decisions, and leverage analysis
 - [`design-cash-flow-forecast`](./skills/finance/corporate/skills/design-cash-flow-forecast/) — Use when building a cash flow projection for a business — e.g., "will we run out of cash?", "how much runway do we have?", "13-week cash flow model", "cash flow forecast for fundraising"
+- [`design-cash-reserve-policy`](./skills/finance/corporate/skills/design-cash-reserve-policy/) — Use when a small or mid-sized business has no set cash cushion, would be in trouble if its largest customer paid late or sales dropped for two months, and needs a reserve level, early-warning triggers, and a pre-agreed contingency plan to keep options open in a downturn.
 - [`design-exit-strategy`](./skills/finance/corporate/skills/design-exit-strategy/) — Use when planning or evaluating how to exit a business — e.g., "how do I sell my company?", "M&A vs. IPO?", "what's my business worth?", "how do I prepare for acquisition?", "strategic vs. financial buyer?"
 - [`design-fortress-balance-sheet-strategy`](./skills/finance/corporate/skills/design-fortress-balance-sheet-strategy/) — Use when setting a financial institution's or capital-intensive company's capital and liquidity policy — maintaining capital and liquidity buffers well beyond regulatory minimums specifically so the company can survive a severe crisis and, ideally, capitalize on distressed opportunities while weaker competitors are forced to retrench.
 - [`design-fundraising-strategy`](./skills/finance/corporate/skills/design-fundraising-strategy/) — Use when planning to raise external capital for a business — e.g., "how do I raise a seed round?", "what should my Series A look like?", "how much dilution is acceptable?", "VC vs. angel vs. bootstrap?"
@@ -1048,6 +1049,8 @@
 - [`design-model-risk-management-framework`](./skills/finance/corporate/skills/design-model-risk-management-framework/) — Use when a financial institution or similarly regulated organization relies on quantitative models for decisions with material financial consequences — establishing independent model validation, a model inventory with defined ownership, and ongoing performance monitoring, rather than treating a model as trustworthy simply because it was built by a competent team.
 - [`design-pricing-strategy`](./skills/finance/corporate/skills/design-pricing-strategy/) — Use when setting, revising, or validating the pricing for a product or service
 - [`design-treasury-governance-policy`](./skills/finance/corporate/skills/design-treasury-governance-policy/) — Use when a company's corporate treasury function manages cash, debt, hedging, or counterparty relationships without formal board-level authorization limits — establishing defined authority thresholds for treasury decisions, approved counterparty and instrument lists, and board or committee oversight of treasury risk, rather than leaving treasury decisions to management discretion with no defined governance boundary.
+- [`optimize-cash-conversion-cycle`](./skills/finance/corporate/skills/optimize-cash-conversion-cycle/) — Use when a business is profitable on paper but short of cash — customers pay late, inventory piles up, suppliers are paid early — and cash tied up in working capital needs to be released by shortening the time from paying for inputs to collecting from customers.
+- [`write-business-performance-analysis`](./skills/finance/corporate/skills/write-business-performance-analysis/) — Use when preparing a monthly, quarterly, or annual business review for leadership — covering financial results, sales, costs, the external environment, and key initiatives — and the report risks becoming a pile of numbers without explaining what changed, why, and who will act on it.
 - [`write-financial-model`](./skills/finance/corporate/skills/write-financial-model/) — Use when building a three-statement financial model for a company or business unit
 
 ### investing

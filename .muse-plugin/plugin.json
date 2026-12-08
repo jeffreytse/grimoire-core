@@ -4261,6 +4261,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-cash-reserve-policy",
+        "path": "skills/finance/corporate/skills/design-cash-reserve-policy/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-casting-process",
         "path": "skills/film/directing/skills/design-casting-process/SKILL.md",
         "enabledDefault": true
@@ -6476,6 +6481,11 @@
         "enabledDefault": true
       },
       {
+        "id": "optimize-cash-conversion-cycle",
+        "path": "skills/finance/corporate/skills/optimize-cash-conversion-cycle/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "optimize-cloud-spend",
         "path": "skills/engineering/cloud/skills/optimize-cloud-spend/SKILL.md",
         "enabledDefault": true
@@ -7283,6 +7293,11 @@
       {
         "id": "write-board-resolution",
         "path": "skills/law/corporate/skills/write-board-resolution/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "write-business-performance-analysis",
+        "path": "skills/finance/corporate/skills/write-business-performance-analysis/SKILL.md",
         "enabledDefault": true
       },
       {
