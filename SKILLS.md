@@ -1,6 +1,6 @@
 # Skills Directory
 
-1408 skills across 27 domains.
+1409 skills across 27 domains.
 
 [Install](./README.md#%EF%B8%8F-install) · [Contribute](./CONTRIBUTING.md) · [Standard](./STANDARD.md)
 
@@ -34,7 +34,7 @@
 - [Science (52)](#science)
 - [Sports (46)](#sports)
 - [Travel (16)](#travel)
-- [Writing (33)](#writing)
+- [Writing (34)](#writing)
 
 ---
 
@@ -2074,7 +2074,7 @@
 
 ---
 
-## Writing (33) <a name="writing"></a>
+## Writing (34) <a name="writing"></a>
 
 ### academic
 
@@ -2117,6 +2117,7 @@
 ### technical
 
 - [`apply-pyramid-principle`](./skills/writing/technical/skills/apply-pyramid-principle/) — Use when writing a business document, memo, email, or presentation where the reader needs to understand a recommendation or conclusion quickly.
+- [`apply-technical-writing-style`](./skills/writing/technical/skills/apply-technical-writing-style/) — Use when writing or editing technical documentation, READMEs, how-to guides, error messages, runbooks, or agent-facing docs — and the text is wordy, ambiguous, mixes tutorial with reference, uses inconsistent terms, or is hard for non-native English readers and translation tools to follow.
 - [`design-documentation-architecture`](./skills/writing/technical/skills/design-documentation-architecture/) — Use when planning the overall structure and information architecture of a documentation system for a product, API, or software project
 - [`apply-ai-writing-tell-removal`](./skills/writing/technical/skills/apply-ai-writing-tell-removal/) — Use when editing AI-generated or AI-assisted prose before it's published — check for and remove recurring stylistic tells (false-contrast constructions, compulsive rule-of-three listing, excessive em-dashes, hedge-stacking, unearned grandiosity) that read as generated rather than written.
 - [`design-documentation-structure`](./skills/writing/technical/skills/design-documentation-structure/) — Use when organizing or reorganizing documentation for a project, product, or knowledge base

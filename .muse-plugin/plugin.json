@@ -3106,6 +3106,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-technical-writing-style",
+        "path": "skills/writing/technical/skills/apply-technical-writing-style/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-tempering-chocolate",
         "path": "skills/cooking/baking/skills/apply-tempering-chocolate/SKILL.md",
         "enabledDefault": true
