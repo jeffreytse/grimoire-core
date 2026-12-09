@@ -1,6 +1,6 @@
 # Skills Directory
 
-1407 skills across 27 domains.
+1408 skills across 27 domains.
 
 [Install](./README.md#%EF%B8%8F-install) · [Contribute](./CONTRIBUTING.md) · [Standard](./STANDARD.md)
 
@@ -10,7 +10,7 @@
 
 - [Art (18)](#art)
 - [Automotive (16)](#automotive)
-- [Business (249)](#business)
+- [Business (250)](#business)
 - [Cooking (24)](#cooking)
 - [Design (71)](#design)
 - [Education (29)](#education)
@@ -107,7 +107,7 @@
 
 ---
 
-## Business (249) <a name="business"></a>
+## Business (250) <a name="business"></a>
 
 ### entrepreneurship
 
@@ -297,6 +297,7 @@
 - [`apply-morale-timing`](./skills/business/strategy/skills/apply-morale-timing/) — Use when facing an aggressive opening demand, threat, hostile objection, or competitive move — to determine whether to respond immediately or wait out the initial emotional peak before engaging
 - [`apply-nash-equilibrium`](./skills/business/strategy/skills/apply-nash-equilibrium/) — Use when designing a competitive strategy, pricing policy, auction, contract, or negotiation where multiple rational parties make interdependent decisions — to identify stable strategy combinations, predict where unstable strategies will drift, and design rules that make your desired outcome the equilibrium
 - [`apply-non-transactional-giving`](./skills/business/strategy/skills/apply-non-transactional-giving/) — Use when building long-term relationships, networks, or organizational loyalty — to give help, information, introductions, and resources without explicit expectation of return, because non-transactional generosity creates more durable social capital than tracked exchanges
+- [`apply-one-way-two-way-door-test`](./skills/business/strategy/skills/apply-one-way-two-way-door-test/) — Use when deciding how much analysis, approval, or human sign-off a decision needs — teams or AI agents either stall waiting for permission on easily reversible choices, or rush irreversible ones like deleting data, signing contracts, or public launches with the same casual speed.
 - [`apply-ooda-loop`](./skills/business/strategy/skills/apply-ooda-loop/) — Use when operating in a fast-changing, competitive situation — a market shift, a competitor's move, a crisis, a negotiation, an incident — where seeing clearly, making sense of it, deciding, and acting faster and more accurately than others matters more than having a perfect plan.
 - [`apply-open-close-dialogue`](./skills/business/strategy/skills/apply-open-close-dialogue/) — Use when managing a high-stakes live conversation where you need to control information flow — negotiation, sales, intelligence gathering, or any dialogue where you must draw out the other party's true position without prematurely telegraphing your own
 - [`apply-pareto-prioritization`](./skills/business/strategy/skills/apply-pareto-prioritization/) — Use when facing a long list of causes, customers, defects, tasks, or inputs with unknown relative impact — before allocating effort evenly across all of them, measure which small subset accounts for the majority of the outcome, and concentrate resources on that subset first

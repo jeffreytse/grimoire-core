@@ -2191,6 +2191,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-one-way-two-way-door-test",
+        "path": "skills/business/strategy/skills/apply-one-way-two-way-door-test/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-ooda-loop",
         "path": "skills/business/strategy/skills/apply-ooda-loop/SKILL.md",
         "enabledDefault": true
