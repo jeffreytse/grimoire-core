@@ -596,6 +596,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-concise-agent-output",
+        "path": "skills/engineering/ai/skills/apply-concise-agent-output/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-concrete-detail-storytelling",
         "path": "skills/language/communication/skills/apply-concrete-detail-storytelling/SKILL.md",
         "enabledDefault": true
@@ -2966,6 +2971,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-subagent-driven-development",
+        "path": "skills/engineering/ai/skills/apply-subagent-driven-development/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-sufficiency-threshold",
         "path": "skills/productivity/goals/skills/apply-sufficiency-threshold/SKILL.md",
         "enabledDefault": true
@@ -4058,6 +4068,16 @@
       {
         "id": "design-adventure-trip-risk-assessment",
         "path": "skills/travel/adventure/skills/design-adventure-trip-risk-assessment/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-agent-context",
+        "path": "skills/engineering/ai/skills/design-agent-context/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-agent-memory",
+        "path": "skills/engineering/ai/skills/design-agent-memory/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -5451,6 +5471,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-parallel-agent-fan-out",
+        "path": "skills/engineering/ai/skills/design-parallel-agent-fan-out/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-patent-strategy",
         "path": "skills/law/ip/skills/design-patent-strategy/SKILL.md",
         "enabledDefault": true
@@ -6061,6 +6086,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-subagent-output-contracts",
+        "path": "skills/engineering/ai/skills/design-subagent-output-contracts/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-supply-chain-security",
         "path": "skills/engineering/security/skills/design-supply-chain-security/SKILL.md",
         "enabledDefault": true
@@ -6496,6 +6526,11 @@
         "enabledDefault": true
       },
       {
+        "id": "optimize-agent-instruction-tokens",
+        "path": "skills/engineering/ai/skills/optimize-agent-instruction-tokens/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "optimize-cash-conversion-cycle",
         "path": "skills/finance/corporate/skills/optimize-cash-conversion-cycle/SKILL.md",
         "enabledDefault": true
@@ -6596,6 +6631,11 @@
         "enabledDefault": true
       },
       {
+        "id": "prevent-destructive-agent-commands",
+        "path": "skills/engineering/ai/skills/prevent-destructive-agent-commands/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "prevent-employee-burnout",
         "path": "skills/business/leadership/skills/prevent-employee-burnout/SKILL.md",
         "enabledDefault": true
@@ -6658,6 +6698,11 @@
       {
         "id": "prevent-xxe",
         "path": "skills/engineering/security/skills/prevent-xxe/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "profile-agent-token-usage",
+        "path": "skills/engineering/ai/skills/profile-agent-token-usage/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -7283,6 +7328,16 @@
       {
         "id": "write-adr",
         "path": "skills/engineering/architecture/skills/write-adr/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "write-agent-handoff",
+        "path": "skills/engineering/ai/skills/write-agent-handoff/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "write-agent-instructions",
+        "path": "skills/engineering/ai/skills/write-agent-instructions/SKILL.md",
         "enabledDefault": true
       },
       {

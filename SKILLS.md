@@ -1,6 +1,6 @@
 # Skills Directory
 
-1372 skills across 27 domains.
+1383 skills across 27 domains.
 
 [Install](./README.md#%EF%B8%8F-install) · [Contribute](./CONTRIBUTING.md) · [Standard](./STANDARD.md)
 
@@ -14,7 +14,7 @@
 - [Cooking (24)](#cooking)
 - [Design (71)](#design)
 - [Education (29)](#education)
-- [Engineering (307)](#engineering)
+- [Engineering (318)](#engineering)
 - [Environment (17)](#environment)
 - [Fashion (16)](#fashion)
 - [Film (16)](#film)
@@ -557,19 +557,23 @@
 
 ---
 
-## Engineering (307) <a name="engineering"></a>
+## Engineering (318) <a name="engineering"></a>
 
 ### ai
 
 - [`apply-bm25-ranking`](./skills/engineering/ai/skills/apply-bm25-ranking/) — Use when building or tuning full-text search relevance, scoring documents against a keyword query, or building the sparse/keyword leg of a hybrid RAG retriever — including deciding between BM25, raw TF-IDF, and dense/vector search, or diagnosing why keyword search results feel poorly ranked.
+- [`apply-concise-agent-output`](./skills/engineering/ai/skills/apply-concise-agent-output/) — Use when an AI agent's or LLM's responses are padded with pleasantries, restatements, hedging, and filler — inflating token cost, latency, and reading time — and you want shorter output that keeps every technical fact, while staying fully clear for warnings, irreversible actions, and step-by-step instructions.
 - [`apply-deterministic-verifier-chain`](./skills/engineering/ai/skills/apply-deterministic-verifier-chain/) — Use when deciding whether AI-generated code can be trusted without reading it line by line — instead of reading the target code, build or generate small, deterministic, narrowly-scoped verification tools to check it, and trust those tools because their small scope makes them exhaustively testable
 - [`apply-evaluation-driven-development`](./skills/engineering/ai/skills/apply-evaluation-driven-development/) — Use when building or iterating on an LLM feature, prompt, or agentic system — to measure improvement objectively rather than speculating about what the model needs.
 - [`apply-llm-output-sanitization`](./skills/engineering/ai/skills/apply-llm-output-sanitization/) — Use when rendering LLM-generated text in a browser, executing LLM-generated code, or inserting LLM output into a database or downstream system — any place LLM output leaves the AI layer and enters another execution context.
 - [`apply-llm-resource-limits`](./skills/engineering/ai/skills/apply-llm-resource-limits/) — Use when building applications that make LLM API calls, run inference locally, or build agentic systems — to prevent runaway costs, infinite loops, and denial of service via unrestricted model consumption.
+- [`apply-subagent-driven-development`](./skills/engineering/ai/skills/apply-subagent-driven-development/) — Use when executing a multi-task implementation plan with an AI coding agent that can spawn subagents — and doing every task in one long session degrades quality, mixes contexts, and lets defects pile up unreviewed until the end.
 - [`audit-llm-data-disclosure`](./skills/engineering/ai/skills/audit-llm-data-disclosure/) — Use when deploying an LLM application that may have been trained on or given access to sensitive data — to assess the risk of the model leaking PII, proprietary information, or confidential context through its outputs.
 - [`audit-llm-output`](./skills/engineering/ai/skills/audit-llm-output/) — Use when evaluating, auditing, or improving the quality, factual accuracy, or safety of LLM-generated outputs
 - [`audit-model-fairness`](./skills/engineering/ai/skills/audit-model-fairness/) — Use when deploying ML models that make decisions affecting people (hiring, lending, healthcare, content moderation) or when required by regulation to assess algorithmic bias
 - [`audit-training-data-integrity`](./skills/engineering/ai/skills/audit-training-data-integrity/) — Use when curating, collecting, or managing datasets for training or fine-tuning machine learning models — to detect and mitigate poisoned, biased, mislabeled, or adversarially crafted training data.
+- [`design-agent-context`](./skills/engineering/ai/skills/design-agent-context/) — Use when an AI coding agent's output quality drops during a long session, it forgets project conventions, reads the same large files repeatedly, or gets lost on multi-step tasks — and you need to decide what goes into its context, what stays out, and when to hand bulk work to subagents or a fresh session.
+- [`design-agent-memory`](./skills/engineering/ai/skills/design-agent-memory/) — Use when AI agents repeat the same mistakes across sessions, forget decisions and project facts they learned last week, or rebuild context from scratch every time — and you need a deliberate place and process for what agents should remember, how it's written, and how it stays accurate.
 - [`design-agentic-workflow`](./skills/engineering/ai/skills/design-agentic-workflow/) — Use when building or prompting a multi-step agentic system — to structure execution so the agent plans before acting, creates verifiable checkpoints, and avoids irreversible mistakes.
 - [`design-ai-governance-framework`](./skills/engineering/ai/skills/design-ai-governance-framework/) — Use when an organization is establishing oversight for how it develops, deploys, or uses AI systems — classifying AI use cases by risk level, assigning accountable owners, and applying oversight proportionate to each use case's actual risk, rather than applying either no governance or the same uniform review process to every AI use case regardless of its actual risk level.
 - [`design-llm-action-boundaries`](./skills/engineering/ai/skills/design-llm-action-boundaries/) — Use when building LLM agents that can take actions in the world — sending emails, modifying files, making API calls, or executing code — to prevent the model from taking actions beyond its intended scope.
@@ -577,12 +581,19 @@
 - [`design-ml-pipeline`](./skills/engineering/ai/skills/design-ml-pipeline/) — Use when building or refactoring machine learning systems that need to move from experimentation to reliable production deployment
 - [`design-ml-project-structure`](./skills/engineering/ai/skills/design-ml-project-structure/) — Use when starting a machine-learning or data-science project, or when an existing one is a pile of numbered notebooks, hard-coded paths, untracked datasets, and results nobody can reproduce — and you need a repo layout that separates exploration from reusable code, data, configs, and models.
 - [`design-model-based-reinforcement-learning`](./skills/engineering/ai/skills/design-model-based-reinforcement-learning/) — Use when training a reinforcement-learning agent where real-environment interaction is expensive, slow, or limited — robotics, game-playing agents, or any control task — by training a model of the environment's dynamics from real interaction data, then planning or training the policy against simulated rollouts from that learned model rather than requiring real-environment interaction for every training step.
+- [`design-parallel-agent-fan-out`](./skills/engineering/ai/skills/design-parallel-agent-fan-out/) — Use when a task with AI agents is broad (many files, sources, or test cases to cover) or uncertain (several plausible solutions) — and a single sequential agent is slow, misses coverage, or commits to its first idea — so you're considering running multiple agents in parallel and combining or choosing among their results.
 - [`design-prompt`](./skills/engineering/ai/skills/design-prompt/) — Use when crafting or improving prompts for large language models — including system prompts, user-facing instructions, evaluation prompts, RAG query templates, agent tool descriptions, or any text that instructs an LLM to perform a task. Trigger when prompt outputs are inconsistent, too long, off-format, or incorrect.
 - [`design-prompt-injection-defense`](./skills/engineering/ai/skills/design-prompt-injection-defense/) — Use when building LLM-powered applications that process user input alongside system instructions — chatbots, AI agents, document processors, code assistants, or any system where untrusted text reaches an LLM.
 - [`design-prompt-template`](./skills/engineering/ai/skills/design-prompt-template/) — Use when building LLM-powered features that require consistent, reliable outputs across varied inputs, or when prompt quality is causing inconsistent application behavior
 - [`design-rag-pipeline`](./skills/engineering/ai/skills/design-rag-pipeline/) — Use when designing a retrieval-augmented generation (RAG) pipeline for grounding LLM outputs in external knowledge
 - [`design-rag-system`](./skills/engineering/ai/skills/design-rag-system/) — Use when building LLM applications that need to answer questions about proprietary, recent, or domain-specific knowledge that is not in the model's training data
+- [`design-subagent-output-contracts`](./skills/engineering/ai/skills/design-subagent-output-contracts/) — Use when an AI agent delegates work to subagents — code search, edits, reviews, research — and their results come back as long prose that floods the main context, varies in shape every time, and can't be parsed or checked reliably by the orchestrating agent.
+- [`optimize-agent-instruction-tokens`](./skills/engineering/ai/skills/optimize-agent-instruction-tokens/) — Use when always-loaded agent files — CLAUDE.md, AGENTS.md, rules files, memory notes, system prompts — have grown wordy and consume a large share of the context window on every turn, and you want to cut their input tokens without losing any rule, command, path, or code they contain.
+- [`prevent-destructive-agent-commands`](./skills/engineering/ai/skills/prevent-destructive-agent-commands/) — Use when AI coding agents can run shell commands in a repository or environment — and a mistaken or over-eager action like force-pushing, `git reset --hard`, deleting branches, `rm -rf`, dropping databases, or deploying to production could destroy work or data before a human notices.
+- [`profile-agent-token-usage`](./skills/engineering/ai/skills/profile-agent-token-usage/) — Use when AI agent or LLM costs are rising, sessions hit context limits, or responses slow down — and nobody knows which part of the workload (instructions, tool outputs, conversation history, model choice, output verbosity) consumes the tokens, so optimizations are guesses.
 - [`validate-llm-output`](./skills/engineering/ai/skills/validate-llm-output/) — Use when LLM outputs are used to make decisions, generate content, answer questions, or drive application logic — to detect hallucinations, verify factual grounding, and prevent over-reliance on unverified AI-generated content.
+- [`write-agent-handoff`](./skills/engineering/ai/skills/write-agent-handoff/) — Use when work must continue in another session — a fresh AI agent context, a different agent, a teammate, or yourself tomorrow — and the conversation is too long to pass along, so the next worker needs a compact record of the goal, current state, decisions made, and the exact next step.
+- [`write-agent-instructions`](./skills/engineering/ai/skills/write-agent-instructions/) — Use when writing or editing instructions that AI coding agents load — AGENTS.md, CLAUDE.md, Cursor rules, Copilot instructions, or agent skills — and the file has grown long, vague, or contradictory, so agents ignore parts of it, rush steps, or can't tell when a step is done.
 - [`write-eval-suite`](./skills/engineering/ai/skills/write-eval-suite/) — Use when building a test suite to evaluate LLM model performance, prompt quality, or AI system behavior
 
 ### architecture
