@@ -1191,6 +1191,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-experiential-learning-cycle",
+        "path": "skills/education/learning-science/skills/apply-experiential-learning-cycle/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-exposure-triangle",
         "path": "skills/photography/composition/skills/apply-exposure-triangle/SKILL.md",
         "enabledDefault": true

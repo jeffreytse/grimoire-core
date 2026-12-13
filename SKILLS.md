@@ -1,6 +1,6 @@
 # Skills Directory
 
-1436 skills across 27 domains.
+1437 skills across 27 domains.
 
 [Install](./README.md#%EF%B8%8F-install) · [Contribute](./CONTRIBUTING.md) · [Standard](./STANDARD.md)
 
@@ -13,7 +13,7 @@
 - [Business (266)](#business)
 - [Cooking (24)](#cooking)
 - [Design (71)](#design)
-- [Education (29)](#education)
+- [Education (30)](#education)
 - [Engineering (342)](#engineering)
 - [Environment (17)](#environment)
 - [Fashion (16)](#fashion)
@@ -525,7 +525,7 @@
 
 ---
 
-## Education (29) <a name="education"></a>
+## Education (30) <a name="education"></a>
 
 ### assessment
 
@@ -551,6 +551,7 @@
 
 ### learning-science
 
+- [`apply-experiential-learning-cycle`](./skills/education/learning-science/skills/apply-experiential-learning-cycle/) — Use when someone is learning a new skill, role, or domain mostly by reading or theorizing — or keeps doing work without drawing lessons from it — and needs a deliberate cycle of acting, reflecting, forming ideas, and testing them again so knowledge comes from and returns to practice.
 - [`apply-feynman-technique`](./skills/education/learning-science/skills/apply-feynman-technique/) — Use when learning a new concept, diagnosing why understanding feels shallow, or preparing to explain complex material — to verify genuine comprehension by explaining the topic in plain language, identify exactly where the explanation breaks down, and fill those gaps until the explanation is clear and jargon-free
 - [`apply-cornell-notes`](./skills/education/learning-science/skills/apply-cornell-notes/) — Use when taking notes during a lecture, seminar, class, or while reading a dense text — to capture information in a structured three-section format that builds in review, retrieval practice, and summarization without extra study sessions.
 - [`apply-deliberate-practice`](./skills/education/learning-science/skills/apply-deliberate-practice/) — Use when designing a practice regimen to build expert performance in any skill domain — to structure sessions around specific weaknesses, immediate feedback, and focused repetition at the edge of current ability rather than comfortable repetitive performance.
