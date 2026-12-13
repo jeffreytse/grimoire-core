@@ -5686,6 +5686,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-personal-slack-reserve",
+        "path": "skills/finance/personal-finance/skills/design-personal-slack-reserve/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-personal-style-guide",
         "path": "skills/fashion/styling/skills/design-personal-style-guide/SKILL.md",
         "enabledDefault": true

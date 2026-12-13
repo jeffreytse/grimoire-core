@@ -1,6 +1,6 @@
 # Skills Directory
 
-1437 skills across 27 domains.
+1438 skills across 27 domains.
 
 [Install](./README.md#%EF%B8%8F-install) · [Contribute](./CONTRIBUTING.md) · [Standard](./STANDARD.md)
 
@@ -18,7 +18,7 @@
 - [Environment (17)](#environment)
 - [Fashion (16)](#fashion)
 - [Film (16)](#film)
-- [Finance (50)](#finance)
+- [Finance (51)](#finance)
 - [Health (52)](#health)
 - [Home (16)](#home)
 - [Language (102)](#language)
@@ -1075,7 +1075,7 @@
 
 ---
 
-## Finance (134) <a name="finance"></a>
+## Finance (135) <a name="finance"></a>
 
 ### accounting
 
@@ -1212,6 +1212,7 @@
 - [`design-debt-payoff-plan`](./skills/finance/personal-finance/skills/design-debt-payoff-plan/) — Use when creating a structured debt payoff plan to eliminate consumer debt efficiently using snowball, avalanche, or hybrid methods
 - [`design-estate-plan`](./skills/finance/personal-finance/skills/design-estate-plan/) — Use when designing a comprehensive estate plan to protect assets, minimize taxes, and ensure wealth transfers according to the individual's wishes
 - [`design-insurance-coverage-plan`](./skills/finance/personal-finance/skills/design-insurance-coverage-plan/) — Use when evaluating, choosing, or gaps-checking insurance coverage — life, disability, health, property, liability, or umbrella — e.g., "how much life insurance do I need?", "am I underinsured?", "what disability coverage makes sense?"
+- [`design-personal-slack-reserve`](./skills/finance/personal-finance/skills/design-personal-slack-reserve/) — Use when someone's money and time are fully committed — paycheck to paycheck, calendar full, no buffer — so any shock or opportunity forces a bad choice, and they need to build reserves of free cash and unallocated time that give them room to choose.
 - [`design-tax-optimization-plan`](./skills/finance/personal-finance/skills/design-tax-optimization-plan/) — Use when planning year-round strategies to legally minimise your tax burden — maximising pre-tax accounts, harvesting losses, locating assets correctly, and timing deductions to reduce what you owe without avoiding legal obligations
 - [`negotiate-salary`](./skills/finance/personal-finance/skills/negotiate-salary/) — Use when receiving a job offer or preparing for a compensation review — researching market rate, anchoring high, and negotiating total compensation to avoid leaving money on the table
 - [`optimize-credit-score`](./skills/finance/personal-finance/skills/optimize-credit-score/) — Use when improving, building, or repairing a credit score — e.g., "how do I raise my credit score?", "my score dropped, why?", "I need good credit for a mortgage in 6 months"
