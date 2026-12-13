@@ -736,6 +736,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-cooling-off-decision-rule",
+        "path": "skills/psychology/cognitive/skills/apply-cooling-off-decision-rule/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-cornell-notes",
         "path": "skills/education/learning-science/skills/apply-cornell-notes/SKILL.md",
         "enabledDefault": true
@@ -1721,6 +1726,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-integrative-thinking",
+        "path": "skills/psychology/cognitive/skills/apply-integrative-thinking/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-interest-alignment",
         "path": "skills/business/strategy/skills/apply-interest-alignment/SKILL.md",
         "enabledDefault": true
@@ -1733,6 +1743,11 @@
       {
         "id": "apply-interleaving",
         "path": "skills/education/curriculum/skills/apply-interleaving/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-internal-cause-analysis",
+        "path": "skills/psychology/cognitive/skills/apply-internal-cause-analysis/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -2738,6 +2753,11 @@
       {
         "id": "apply-second-front-strategy",
         "path": "skills/business/strategy/skills/apply-second-front-strategy/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-second-order-thinking",
+        "path": "skills/psychology/cognitive/skills/apply-second-order-thinking/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -7018,6 +7038,11 @@
       {
         "id": "review-open-source-license",
         "path": "skills/law/ip/skills/review-open-source-license/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "review-outcome-attribution",
+        "path": "skills/psychology/cognitive/skills/review-outcome-attribution/SKILL.md",
         "enabledDefault": true
       },
       {

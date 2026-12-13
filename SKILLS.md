@@ -1,6 +1,6 @@
 # Skills Directory
 
-1431 skills across 27 domains.
+1436 skills across 27 domains.
 
 [Install](./README.md#%EF%B8%8F-install) · [Contribute](./CONTRIBUTING.md) · [Standard](./STANDARD.md)
 
@@ -30,7 +30,7 @@
 - [Pets (16)](#pets)
 - [Photography (27)](#photography)
 - [Productivity (33)](#productivity)
-- [Psychology (73)](#psychology)
+- [Psychology (78)](#psychology)
 - [Science (52)](#science)
 - [Sports (46)](#sports)
 - [Travel (16)](#travel)
@@ -1833,7 +1833,7 @@
 
 ---
 
-## Psychology (73) <a name="psychology"></a>
+## Psychology (78) <a name="psychology"></a>
 
 ### behavioral
 
@@ -1867,6 +1867,7 @@
 - [`apply-clinamen-deviation-technique`](./skills/psychology/cognitive/skills/apply-clinamen-deviation-technique/) — Use when someone is stuck in a deterministic rut and needs a deliberate, controlled deviation to surface a genuinely novel option
 - [`apply-cognitive-reframing`](./skills/psychology/cognitive/skills/apply-cognitive-reframing/) — Use when a person holds distorted, unhelpful, or catastrophic thought patterns that fuel emotional distress, anxiety, or depression
 - [`apply-confirmation-bias-mitigation`](./skills/psychology/cognitive/skills/apply-confirmation-bias-mitigation/) — Use when evaluating evidence for a hypothesis, belief, or decision you're already leaning toward — especially during investigations, research literature review, hiring decisions, or any analysis where you've formed an early impression — to actively seek disconfirming evidence and alternative hypotheses rather than only evidence that supports the leading theory.
+- [`apply-cooling-off-decision-rule`](./skills/psychology/cognitive/skills/apply-cooling-off-decision-rule/) — Use when about to make a significant decision, send a message, sign a deal, quit, buy, or respond to someone while angry, euphoric, anxious, hungry, or exhausted — and you need a rule that separates noticing the emotion from acting on it until a calmer state.
 - [`apply-critical-thinking-review`](./skills/psychology/cognitive/skills/apply-critical-thinking-review/) — Use when about to adopt a belief, share a claim, or act on a conclusion — from news, social media, an expert, a colleague, or your own reasoning — and want to think independently instead of following the crowd, by checking whether the input is trustworthy, the reasoning holds, and the conclusion works in reality.
 - [`apply-devils-advocate-technique`](./skills/psychology/cognitive/skills/apply-devils-advocate-technique/) — Use when a group or individual is converging on a conclusion and about to commit to it — before an irreversible decision, a major bet, or locking in a plan — to deliberately construct and test the strongest case against the prevailing consensus view, rather than assuming early agreement means the view is correct.
 - [`apply-dual-process-diagnostic`](./skills/psychology/cognitive/skills/apply-dual-process-diagnostic/) — Use when about to act on a fast, intuitive judgment for a decision that's high-stakes, unfamiliar, made under time pressure, or in a domain that doesn't behave regularly enough for intuition to have learned reliable cues — check the situation against these specific conditions before trusting the intuitive answer, and if any apply, deliberately force a slower, explicit check rather than acting on the first judgment that comes to mind.
@@ -1877,6 +1878,8 @@
 - [`apply-halo-effect-mitigation`](./skills/psychology/cognitive/skills/apply-halo-effect-mitigation/) — Use when evaluating a person, product, brand, or piece of work across multiple distinct dimensions — performance reviews, product testing, grading, judging, or quality assessment — before letting one strong first impression, or a single standout trait, color your rating of the other, unrelated dimensions
 - [`apply-hindsight-bias-correction`](./skills/psychology/cognitive/skills/apply-hindsight-bias-correction/) — Use when reviewing a past decision after its outcome is already known — a postmortem, an investment review, a medical case review, a historical judgment — before judging how foreseeable the outcome was, because knowing the outcome makes it feel like it was more predictable in advance than it actually was
 - [`apply-illusory-correlation-correction`](./skills/psychology/cognitive/skills/apply-illusory-correlation-correction/) — Use when a claimed pattern linking two variables — a minority group and rare bad behavior, a distinctive event and an outcome, a superstition and a result — rests on memorable anecdotes rather than counted base rates; check the actual joint frequency of both variables across all four combinations (present/present, present/absent, absent/present, absent/absent) before accepting the correlation, since distinctive co-occurrences are disproportionately memorable and produce a perceived correlation stronger than, or absent from, the real data.
+- [`apply-integrative-thinking`](./skills/psychology/cognitive/skills/apply-integrative-thinking/) — Use when a decision or disagreement has been framed as either/or — right versus wrong, option A versus option B, my way versus yours — and you need to hold both sides, see what each gets right, accept the gray area, and build a better option or a workable balance.
+- [`apply-internal-cause-analysis`](./skills/psychology/cognitive/skills/apply-internal-cause-analysis/) — Use when a person, team, or organization explains a setback mainly by outside factors — the market, the boss, bad luck, competitors — and needs to separate external conditions from the internal causes it controls, so effort goes into changes it can actually make.
 - [`apply-lateral-reading`](./skills/psychology/cognitive/skills/apply-lateral-reading/) — Use when deciding whether to trust an unfamiliar website, article, social media post, report, or expert — especially one that looks official or confirms what you already think — and you would otherwise judge it by reading the page itself, its design, logo, or "About" section.
 - [`apply-logotherapy`](./skills/psychology/cognitive/skills/apply-logotherapy/) — Use when someone is struggling to find meaning or purpose — especially when facing difficult circumstances, loss, or suffering that can't be removed or fixed directly — to help them identify meaning through one of three routes (work/achievement, love/relationships, or the attitude chosen toward unavoidable suffering) rather than assuming meaning can only come from pleasure or from removing the difficulty itself.
 - [`apply-mental-models-framework`](./skills/psychology/cognitive/skills/apply-mental-models-framework/) — Use when applying mental models (first principles, inversion, second-order thinking, probabilistic thinking) to improve decision-making and avoid cognitive bias
@@ -1885,6 +1888,7 @@
 - [`apply-regret-minimization`](./skills/psychology/cognitive/skills/apply-regret-minimization/) — Use when facing a major irreversible decision — career change, starting a company, relocating, committing to a relationship — to evaluate choices by projecting your future self's retrospective judgment rather than current-moment anxiety.
 - [`apply-rumination-interruption`](./skills/psychology/cognitive/skills/apply-rumination-interruption/) — Use when you notice yourself repeatedly, passively replaying the causes or consequences of a negative event without arriving at any new insight or plan — interrupt the cycle with a concrete behavioral break, shift from abstract self-evaluation to concrete process-focused thinking, and use self-distancing or an absorbing activity
 - [`apply-schema-therapy`](./skills/psychology/cognitive/skills/apply-schema-therapy/) — Use when addressing deep, longstanding emotional and behavioral patterns — particularly personality disorders, chronic depression, relationship dysfunction, or childhood-rooted emotional difficulties that have not responded to standard CBT.
+- [`apply-second-order-thinking`](./skills/psychology/cognitive/skills/apply-second-order-thinking/) — Use when a decision looks good based on its immediate effect — a price cut, a new incentive, a policy, a quick fix — and nobody has traced what happens next, how others will react, and what the consequences of those reactions will be over time.
 - [`apply-slippery-slope-fallacy-check`](./skills/psychology/cognitive/skills/apply-slippery-slope-fallacy-check/) — Use when evaluating an argument that claims a first step will inevitably trigger a chain of increasingly severe consequences — require independent evidence or a stated causal mechanism for each link in the chain before accepting the conclusion, and reject the argument if any link's probability is merely asserted, because an unsupported chain of "this will lead to that" is a fallacy even when the final consequence described is genuinely undesirable.
 - [`apply-spacing-effect`](./skills/psychology/cognitive/skills/apply-spacing-effect/) — Use when designing a study plan, training curriculum, or any program meant to produce durable long-term retention — spread repetitions of the same material across expanding time intervals instead of massing them into one session ("cramming"), since distributed practice produces substantially better long-term recall for the same total study time than massed practice does.
 - [`apply-statistical-prediction-preference`](./skills/psychology/cognitive/skills/apply-statistical-prediction-preference/) — Use when a validated statistical model, checklist, or actuarial formula exists for a prediction task — hiring, credit risk, medical diagnosis, parole/recidivism, quality forecasting — and you are tempted to override it with expert intuition or "holistic" case-by-case judgment
@@ -1892,6 +1896,7 @@
 - [`apply-survivorship-bias-check`](./skills/psychology/cognitive/skills/apply-survivorship-bias-check/) — Use when drawing lessons from success stories, winners, top performers, surviving companies or funds, or "people who did X became rich" — and the failures, dropouts, and cases that never got reported may be missing from what you are looking at.
 - [`design-cognitive-load-reduction`](./skills/psychology/cognitive/skills/design-cognitive-load-reduction/) — Use when designing learning materials, interfaces, or complex work environments — applying cognitive load theory to reduce extraneous load and support germane learning
 - [`review-argument-soundness`](./skills/psychology/cognitive/skills/review-argument-soundness/) — Use when judging whether an argument, proposal, report, or your own reasoning actually holds up — before accepting, approving, or presenting it — by checking that its key terms are clear, its grounds are credible, its inferences are valid, its structure is consistent, and its conclusion stays within its limits.
+- [`review-outcome-attribution`](./skills/psychology/cognitive/skills/review-outcome-attribution/) — Use when reviewing why a project, investment, launch, or career move succeeded or failed — and the explanation credits your own skill for wins and bad luck or others for losses, so you need to separate decision quality, execution, systems, and luck before drawing lessons.
 
 ### positive
 
