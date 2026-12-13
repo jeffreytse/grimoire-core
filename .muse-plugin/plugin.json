@@ -176,6 +176,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-antifragile-design",
+        "path": "skills/business/strategy/skills/apply-antifragile-design/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-api-client-security",
         "path": "skills/engineering/security/skills/apply-api-client-security/SKILL.md",
         "enabledDefault": true
@@ -323,6 +328,11 @@
       {
         "id": "apply-binding-constraint-removal",
         "path": "skills/business/strategy/skills/apply-binding-constraint-removal/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-blue-ocean-strategy",
+        "path": "skills/business/strategy/skills/apply-blue-ocean-strategy/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -768,6 +778,11 @@
       {
         "id": "apply-critical-thinking-review",
         "path": "skills/psychology/cognitive/skills/apply-critical-thinking-review/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-critical-threshold-test",
+        "path": "skills/business/strategy/skills/apply-critical-threshold-test/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -1318,6 +1333,11 @@
       {
         "id": "apply-framing-effect-awareness",
         "path": "skills/psychology/cognitive/skills/apply-framing-effect-awareness/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-frontline-insight-loop",
+        "path": "skills/business/leadership/skills/apply-frontline-insight-loop/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -2211,6 +2231,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-opportunity-cost-analysis",
+        "path": "skills/business/strategy/skills/apply-opportunity-cost-analysis/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-package-by-feature",
         "path": "skills/engineering/architecture/skills/apply-package-by-feature/SKILL.md",
         "enabledDefault": true
@@ -2423,6 +2448,11 @@
       {
         "id": "apply-primacy-effect-mitigation",
         "path": "skills/psychology/cognitive/skills/apply-primacy-effect-mitigation/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-principal-contradiction-analysis",
+        "path": "skills/business/strategy/skills/apply-principal-contradiction-analysis/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -2973,6 +3003,11 @@
       {
         "id": "apply-strangler-fig-pattern",
         "path": "skills/engineering/architecture/skills/apply-strangler-fig-pattern/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-strategic-confidence-tactical-caution",
+        "path": "skills/business/strategy/skills/apply-strategic-confidence-tactical-caution/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -3621,6 +3656,11 @@
         "enabledDefault": true
       },
       {
+        "id": "audit-playbook-fit-to-context",
+        "path": "skills/business/strategy/skills/audit-playbook-fit-to-context/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "audit-portfolio-presentation",
         "path": "skills/art/illustration/skills/audit-portfolio-presentation/SKILL.md",
         "enabledDefault": true
@@ -3643,6 +3683,16 @@
       {
         "id": "audit-related-party-transactions",
         "path": "skills/law/corporate/skills/audit-related-party-transactions/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "audit-single-points-of-failure",
+        "path": "skills/business/operations/skills/audit-single-points-of-failure/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "audit-strategic-dependency",
+        "path": "skills/business/strategy/skills/audit-strategic-dependency/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -3818,6 +3868,11 @@
       {
         "id": "calculate-dcf",
         "path": "skills/finance/investing/skills/calculate-dcf/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "calculate-decision-expected-value",
+        "path": "skills/business/strategy/skills/calculate-decision-expected-value/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -5486,6 +5541,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-operational-checklist",
+        "path": "skills/business/operations/skills/design-operational-checklist/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-operational-risk-framework",
         "path": "skills/business/operations/skills/design-operational-risk-framework/SKILL.md",
         "enabledDefault": true
@@ -6121,6 +6181,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-stakeholder-coalition",
+        "path": "skills/business/leadership/skills/design-stakeholder-coalition/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-stereo-field",
         "path": "skills/music/mixing/skills/design-stereo-field/SKILL.md",
         "enabledDefault": true
@@ -6408,6 +6473,11 @@
       {
         "id": "design-whistleblower-bounty-compliance-program",
         "path": "skills/law/corporate/skills/design-whistleblower-bounty-compliance-program/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-work-breakdown-structure",
+        "path": "skills/business/operations/skills/design-work-breakdown-structure/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -6996,6 +7066,11 @@
         "enabledDefault": true
       },
       {
+        "id": "run-after-action-review",
+        "path": "skills/business/leadership/skills/run-after-action-review/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "run-articulation-drill",
         "path": "skills/language/communication/skills/run-articulation-drill/SKILL.md",
         "enabledDefault": true
@@ -7133,6 +7208,11 @@
       {
         "id": "run-family-meeting",
         "path": "skills/parenting/school-age/skills/run-family-meeting/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "run-field-investigation",
+        "path": "skills/business/operations/skills/run-field-investigation/SKILL.md",
         "enabledDefault": true
       },
       {
