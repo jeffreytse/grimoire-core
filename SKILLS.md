@@ -1,6 +1,6 @@
 # Skills Directory
 
-1425 skills across 27 domains.
+1431 skills across 27 domains.
 
 [Install](./README.md#%EF%B8%8F-install) · [Contribute](./CONTRIBUTING.md) · [Standard](./STANDARD.md)
 
@@ -29,7 +29,7 @@
 - [Parenting (16)](#parenting)
 - [Pets (16)](#pets)
 - [Photography (27)](#photography)
-- [Productivity (27)](#productivity)
+- [Productivity (33)](#productivity)
 - [Psychology (73)](#psychology)
 - [Science (52)](#science)
 - [Sports (46)](#sports)
@@ -1781,7 +1781,7 @@
 
 ---
 
-## Productivity (27) <a name="productivity"></a>
+## Productivity (33) <a name="productivity"></a>
 
 ### focus
 
@@ -1789,6 +1789,7 @@
 - [`apply-deep-work`](./skills/productivity/focus/skills/apply-deep-work/) — Use when planning sessions for cognitively demanding work that requires sustained uninterrupted concentration
 - [`apply-deep-work-principles`](./skills/productivity/focus/skills/apply-deep-work-principles/) — Use when designing a work schedule, environment, or practice to enable sustained, distraction-free, cognitively demanding work
 - [`apply-energy-management`](./skills/productivity/focus/skills/apply-energy-management/) — Use when your time management system is in place but you still feel unproductive, exhausted, or unable to sustain quality work — to shift from managing time to managing physical, emotional, mental, and purpose energy.
+- [`apply-essentialism`](./skills/productivity/focus/skills/apply-essentialism/) — Use when commitments keep growing — projects, meetings, features, side goals — and everything gets partial effort, so you need to decide deliberately what not to do, cut low-value work, and say no so the few things that matter get done well.
 - [`apply-first-principles`](./skills/productivity/focus/skills/apply-first-principles/) — Use when solving a problem that feels constrained by inherited assumptions or industry convention
 - [`apply-pomodoro`](./skills/productivity/focus/skills/apply-pomodoro/) — Use when starting a focused work session to maintain consistent output and prevent cognitive fatigue across a full workday
 - [`apply-single-tasking`](./skills/productivity/focus/skills/apply-single-tasking/) — Use when switching between tasks frequently, when you find yourself doing multiple things simultaneously, or when work quality feels inconsistent — to eliminate context-switching costs and recover the cognitive capacity lost to multitasking.
@@ -1796,8 +1797,11 @@
 
 ### goals
 
+- [`apply-backward-planning`](./skills/productivity/goals/skills/apply-backward-planning/) — Use when starting a project, career move, or long-term goal by doing whatever seems possible next from current conditions — and activity piles up without a clear line to the final result, so you need to define the end state first and work backward to the steps that lead to it.
+- [`apply-compounding-asset-building`](./skills/productivity/goals/skills/apply-compounding-asset-building/) — Use when most of someone's time goes to one-off work that is gone once delivered — selling hours, short-term wins, tasks with immediate payoff — and they want to shift toward long-term activities that accumulate and compound, like skills, reputation, published work, relationships, and reusable systems.
 - [`apply-smart-goals`](./skills/productivity/goals/skills/apply-smart-goals/) — Use when setting any goal — personal, team, or organisational — to ensure it is precise enough to drive execution and measure success
 - [`apply-sufficiency-threshold`](./skills/productivity/goals/skills/apply-sufficiency-threshold/) — Use when deciding whether to continue optimizing, pursuing, or acquiring — to define "enough" as an explicit target before you start, and treat reaching that threshold as success rather than continuing to maximize
+- [`apply-wildly-important-goal`](./skills/productivity/goals/skills/apply-wildly-important-goal/) — Use when a person or team is pursuing many goals at once in the same period, progress on each is slow, and daily urgent work swallows them — so you need to pick one core goal for the period, make everything else secondary, and track progress on it weekly.
 - [`design-okr-framework`](./skills/productivity/goals/skills/design-okr-framework/) — Use when setting up an OKR (Objectives and Key Results) system for a team or organization to align goals and measure progress
 - [`design-weekly-review`](./skills/productivity/goals/skills/design-weekly-review/) — Use when closing out a work week to clear cognitive load, review progress, and prepare the next week for intentional execution
 
@@ -1806,6 +1810,7 @@
 - [`apply-behavior-design`](./skills/productivity/habits/skills/apply-behavior-design/) — Use when designing systems to create new habits, break existing ones, or change behavior using evidence-based behavior design principles
 - [`apply-fear-setting`](./skills/productivity/habits/skills/apply-fear-setting/) — Use when a decision or action feels paralyzed by vague anxiety — to define your fears explicitly in three columns (define / prevent / repair), calculate the cost of inaction, and transform a diffuse fear into a specific, manageable problem.
 - [`apply-marginal-accumulation`](./skills/productivity/habits/skills/apply-marginal-accumulation/) — Use when building a new capability, closing a performance gap, or sustaining long-term improvement — to replace intensity-and-breakthrough thinking with consistent small efforts that compound
+- [`apply-minimum-viable-start`](./skills/productivity/habits/skills/apply-minimum-viable-start/) — Use when someone keeps postponing a task, project, or habit because they don't feel ready — waiting for more research, the perfect plan, better tools, or the right mood — and needs to begin with a tiny first action and improve while moving.
 - [`apply-two-minute-rule`](./skills/productivity/habits/skills/apply-two-minute-rule/) — Use when processing any inbox, task list, or request to decide whether to act immediately or schedule
 - [`design-habit-stack`](./skills/productivity/habits/skills/design-habit-stack/) — Use when introducing a new habit and needing a reliable cue to trigger it consistently
 - [`design-morning-routine`](./skills/productivity/habits/skills/design-morning-routine/) — Use when your mornings feel reactive, rushed, or wasted — to design a consistent pre-work ritual that primes cognitive state, protects focus, and ensures the most important work gets started before the day becomes reactive.
@@ -1814,6 +1819,7 @@
 
 - [`apply-eat-the-frog`](./skills/productivity/time-management/skills/apply-eat-the-frog/) — Use when planning your workday or a work session — to identify the single most important or most dreaded task and complete it before anything else, eliminating the procrastination tax.
 - [`apply-eisenhower-matrix`](./skills/productivity/time-management/skills/apply-eisenhower-matrix/) — Use when your task list feels overwhelming and you need to decide what to do, defer, delegate, or drop
+- [`apply-good-enough-first-version`](./skills/productivity/time-management/skills/apply-good-enough-first-version/) — Use when a document, design, product, or piece of work keeps being polished without being shared — perfectionism delays delivery and feedback — and you need to finish a usable version one, release it to real users or reviewers, and improve it in iterations.
 - [`apply-parkinson-law`](./skills/productivity/time-management/skills/apply-parkinson-law/) — Use when a task is taking longer than expected, a project has slack time that is being absorbed, or you want to compress work into a shorter window to force prioritization and eliminate perfectionism.
 - [`apply-time-blocking`](./skills/productivity/time-management/skills/apply-time-blocking/) — Use when planning your workday to eliminate reactive drift and protect deep work time
 - [`apply-time-log-audit`](./skills/productivity/time-management/skills/apply-time-log-audit/) — Use when you suspect your actual time allocation doesn't match your intended priorities — log where time actually goes in real, granular increments for one to two weeks, then compare the logged reality against what you assumed or planned, since most people's assumption about where their time goes is measurably wrong until they log it directly.

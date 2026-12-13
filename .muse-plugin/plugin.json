@@ -256,6 +256,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-backward-planning",
+        "path": "skills/productivity/goals/skills/apply-backward-planning/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-barbell-strategy",
         "path": "skills/finance/investing/skills/apply-barbell-strategy/SKILL.md",
         "enabledDefault": true
@@ -593,6 +598,11 @@
       {
         "id": "apply-composting-method",
         "path": "skills/home/gardening/skills/apply-composting-method/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-compounding-asset-building",
+        "path": "skills/productivity/goals/skills/apply-compounding-asset-building/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -1151,6 +1161,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-essentialism",
+        "path": "skills/productivity/focus/skills/apply-essentialism/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-evaluation-driven-development",
         "path": "skills/engineering/ai/skills/apply-evaluation-driven-development/SKILL.md",
         "enabledDefault": true
@@ -1408,6 +1423,11 @@
       {
         "id": "apply-golden-circle",
         "path": "skills/business/strategy/skills/apply-golden-circle/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-good-enough-first-version",
+        "path": "skills/productivity/time-management/skills/apply-good-enough-first-version/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -2043,6 +2063,11 @@
       {
         "id": "apply-mindfulness-based-stress-reduction",
         "path": "skills/health/mental-health/skills/apply-mindfulness-based-stress-reduction/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-minimum-viable-start",
+        "path": "skills/productivity/habits/skills/apply-minimum-viable-start/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -3388,6 +3413,11 @@
       {
         "id": "apply-waterproofing-protocol",
         "path": "skills/home/renovation/skills/apply-waterproofing-protocol/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-wildly-important-goal",
+        "path": "skills/productivity/goals/skills/apply-wildly-important-goal/SKILL.md",
         "enabledDefault": true
       },
       {
