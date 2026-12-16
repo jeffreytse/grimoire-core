@@ -1,6 +1,6 @@
 # Skills Directory
 
-1438 skills across 27 domains.
+1450 skills across 27 domains.
 
 [Install](./README.md#%EF%B8%8F-install) · [Contribute](./CONTRIBUTING.md) · [Standard](./STANDARD.md)
 
@@ -12,7 +12,7 @@
 - [Automotive (16)](#automotive)
 - [Business (266)](#business)
 - [Cooking (24)](#cooking)
-- [Design (71)](#design)
+- [Design (83)](#design)
 - [Education (30)](#education)
 - [Engineering (342)](#engineering)
 - [Environment (17)](#environment)
@@ -435,7 +435,7 @@
 
 ---
 
-## Design (71) <a name="design"></a>
+## Design (83) <a name="design"></a>
 
 ### branding
 
@@ -479,20 +479,32 @@
 - [`apply-gestalt-principles`](./skills/design/ui-ux/skills/apply-gestalt-principles/) — Use when arranging UI elements to create visual hierarchy, grouping, and clarity using perceptual psychology principles
 - [`apply-hicks-law`](./skills/design/ui-ux/skills/apply-hicks-law/) — Use when simplifying navigation menus, option lists, decision points, or any interface where too many choices slow users down
 - [`apply-jakobs-law`](./skills/design/ui-ux/skills/apply-jakobs-law/) — Use when designing or reviewing a layout, navigation, or interaction that departs from how comparable products or the platform already work — or when a team proposes a "novel" pattern for a common task like login, cart, search, or settings.
+- [`apply-platform-design-conventions`](./skills/design/ui-ux/skills/apply-platform-design-conventions/) — Use when building an app for iOS, Android, web, or desktop — especially a cross-platform app sharing one design — and controls, navigation, typography, or motion follow one platform's idioms everywhere, so users on the other platforms find it foreign or broken.
 - [`design-accessibility-standards`](./skills/design/ui-ux/skills/design-accessibility-standards/) — Use when auditing or designing UI components to meet WCAG 2.2, Section 508, or ARIA accessibility requirements
+- [`design-app-navigation-behavior`](./skills/design/ui-ux/skills/design-app-navigation-behavior/) — Use when an app's navigation structure exists but its behavior frustrates users — back jumps to the wrong place or home, scroll position and filters are lost, screens can't be linked or shared, the current location isn't shown, or badges and modals hijack the flow.
 - [`design-button-hierarchy`](./skills/design/ui-ux/skills/design-button-hierarchy/) — Use when a screen, form, dialog, or toolbar has more than one action button and it is unclear which action users should take, or when every button looks equally important.
+- [`design-component-state-matrix`](./skills/design/ui-ux/skills/design-component-state-matrix/) — Use when designing or building a UI component — button, input, card, tab, toggle, list row — and only its default look is specified, so hover, focus, pressed, selected, disabled, read-only, loading, and error states are invented inconsistently during implementation or missing in dark mode.
 - [`design-dark-mode-theme`](./skills/design/ui-ux/skills/design-dark-mode-theme/) — Use when adding a dark mode or dark theme to an app or website, or when an existing dark theme has unreadable text, glowing saturated colors, lost elevation, or images that look wrong on dark backgrounds.
 - [`design-data-tables`](./skills/design/ui-ux/skills/design-data-tables/) — Use when displaying tabular data — to make rows scannable, support sorting and filtering, handle bulk actions, and adapt to mobile breakpoints without destroying the data structure.
+- [`design-data-visualization`](./skills/design/ui-ux/skills/design-data-visualization/) — Use when adding charts or graphs to a product, dashboard, report, or slide — and the chart type doesn't match the question, colors carry meaning alone, labels and legends are hard to read, small screens break the chart, or screen-reader and keyboard users can't get the data.
 - [`design-empty-states`](./skills/design/ui-ux/skills/design-empty-states/) — Use when designing screens that appear before content exists — first use, no-results, user-cleared state, or error — to orient users and guide the next action instead of showing a blank screen.
 - [`design-feedback-patterns`](./skills/design/ui-ux/skills/design-feedback-patterns/) — Use when designing system responses to user actions — form submission, data save, deletion, errors, and confirmations — to tell users what happened, what went wrong, and what to do next.
 - [`design-form-layout`](./skills/design/ui-ux/skills/design-form-layout/) — Use when designing data-entry forms — to arrange fields, labels, and actions so users complete them faster and with fewer errors, independent of accessibility requirements.
+- [`design-form-validation`](./skills/design/ui-ux/skills/design-form-validation/) — Use when designing or reviewing how a form checks input and reports problems — when errors appear too early or too late, vanish, clear the user's data, leave the submit button mysteriously disabled, reject harmless formatting, or don't tell users how to fix the problem.
+- [`design-icon-system`](./skills/design/ui-ux/skills/design-icon-system/) — Use when choosing, drawing, or auditing icons for a product — when icons come from mixed sets, emojis stand in for system icons, sizes and stroke widths vary, filled and outline styles mix at the same level, or icon-only controls lack labels and contrast.
 - [`design-information-architecture`](./skills/design/ui-ux/skills/design-information-architecture/) — Use when organizing content, navigation, or features in a product so users can find what they need without confusion
+- [`design-landing-page-structure`](./skills/design/ui-ux/skills/design-landing-page-structure/) — Use when laying out a marketing or product landing page — SaaS, app, event, waitlist, pricing, lead magnet — and sections are stacked without a plan, the call to action is buried or repeated inconsistently, proof is missing, or the page pattern doesn't fit the visitor's intent and traffic source.
 - [`design-loading-states`](./skills/design/ui-ux/skills/design-loading-states/) — Use when a UI action triggers a wait of 0.1 seconds or more — to communicate system progress, prevent duplicate submissions, and maintain perceived performance.
 - [`design-navigation-patterns`](./skills/design/ui-ux/skills/design-navigation-patterns/) — Use when choosing or designing primary navigation for a website or app — to select the right structural pattern for the content depth and device context, and avoid the anti-patterns that account for the majority of navigation usability failures.
 - [`design-onboarding-flow`](./skills/design/ui-ux/skills/design-onboarding-flow/) — Use when designing or redesigning a user onboarding flow for a SaaS or digital product where activation rate, time-to-value, or early churn are problems.
 - [`design-pagination-pattern`](./skills/design/ui-ux/skills/design-pagination-pattern/) — Use when a list, feed, search results page, or product grid has more items than fit on one screen and you must choose between numbered pagination, a "Load more" button, or infinite scrolling.
 - [`design-search-ux`](./skills/design/ui-ux/skills/design-search-ux/) — Use when designing a search feature for a website or application — to structure the input, autocomplete, results list, and zero/no-results states so users find what they need with minimal friction.
+- [`design-spacing-and-layout-scale`](./skills/design/ui-ux/skills/design-spacing-and-layout-scale/) — Use when a UI's spacing, widths, breakpoints, and layering are chosen ad hoc — random padding values, inconsistent max-widths, z-index wars, content hidden behind fixed bars or the notch, 100vh bugs on mobile — and you need systematic scales for spacing, breakpoints, containers, density, and stacking.
+- [`design-text-overflow-behavior`](./skills/design/ui-ux/skills/design-text-overflow-behavior/) — Use when UI text must fit components that can't grow freely — names, titles, URLs, IDs, prices, badges, chips, table cells, translated strings, large accessibility font sizes — and text gets cut off without recovery, overflows the layout, breaks words badly, or makes numbers jump.
+- [`design-touch-interactions`](./skills/design/ui-ux/skills/design-touch-interactions/) — Use when designing or reviewing touch UI for phones and tablets — buttons, list rows, swipe actions, drag, gestures — and taps are missed, gestures conflict with the system or each other, presses give no feedback, or controls sit under the notch or gesture bar.
 - [`design-visual-hierarchy`](./skills/design/ui-ux/skills/design-visual-hierarchy/) — Use when designing any screen layout — to arrange elements so the eye naturally travels from most to least important, reducing the cognitive effort required to parse the page.
+- [`design-visual-style-direction`](./skills/design/ui-ux/skills/design-visual-style-direction/) — Use when starting the visual design of a product, site, or feature — or when an existing UI mixes styles (flat beside skeuomorphic, glass beside brutalist, random shadows and radii) — and you need to choose one style that fits the product type and audience, then apply it consistently through effects, elevation, and density.
+- [`review-ui-before-delivery`](./skills/design/ui-ux/skills/review-ui-before-delivery/) — Use when a UI screen, component, or app — built by a person or an AI coding agent — is about to be handed off, merged, or shipped, and nobody has run a final pass on small screens, dark mode, large text, reduced motion, touch targets, states, and accessibility, so obvious polish and accessibility defects reach users.
 - [`run-usability-test`](./skills/design/ui-ux/skills/run-usability-test/) — Use when validating a UI design, prototype, or live product with real users to find usability problems before or after launch
 - [`write-design-brief`](./skills/design/ui-ux/skills/write-design-brief/) — Use when starting a design project, commissioning design work, or aligning stakeholders before any visual design begins
 - [`write-microcopy`](./skills/design/ui-ux/skills/write-microcopy/) — Use when writing button labels, error messages, placeholder text, helper text, tooltips, and empty state copy — to make UI text specific, actionable, and honest.

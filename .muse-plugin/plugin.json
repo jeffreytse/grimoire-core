@@ -2391,6 +2391,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-platform-design-conventions",
+        "path": "skills/design/ui-ux/skills/apply-platform-design-conventions/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-platform-takeover",
         "path": "skills/business/strategy/skills/apply-platform-takeover/SKILL.md",
         "enabledDefault": true
@@ -4311,6 +4316,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-app-navigation-behavior",
+        "path": "skills/design/ui-ux/skills/design-app-navigation-behavior/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-argument-structure",
         "path": "skills/writing/academic/skills/design-argument-structure/SKILL.md",
         "enabledDefault": true
@@ -4641,6 +4651,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-component-state-matrix",
+        "path": "skills/design/ui-ux/skills/design-component-state-matrix/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-composition",
         "path": "skills/art/painting/skills/design-composition/SKILL.md",
         "enabledDefault": true
@@ -4793,6 +4808,11 @@
       {
         "id": "design-data-tables",
         "path": "skills/design/ui-ux/skills/design-data-tables/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-data-visualization",
+        "path": "skills/design/ui-ux/skills/design-data-visualization/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -5091,6 +5111,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-form-validation",
+        "path": "skills/design/ui-ux/skills/design-form-validation/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-formative-assessment",
         "path": "skills/education/teaching/skills/design-formative-assessment/SKILL.md",
         "enabledDefault": true
@@ -5221,6 +5246,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-icon-system",
+        "path": "skills/design/ui-ux/skills/design-icon-system/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-illustration-style-guide",
         "path": "skills/art/illustration/skills/design-illustration-style-guide/SKILL.md",
         "enabledDefault": true
@@ -5343,6 +5373,11 @@
       {
         "id": "design-landing-page-copy",
         "path": "skills/writing/copywriting/skills/design-landing-page-copy/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-landing-page-structure",
+        "path": "skills/design/ui-ux/skills/design-landing-page-structure/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -6206,6 +6241,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-spacing-and-layout-scale",
+        "path": "skills/design/ui-ux/skills/design-spacing-and-layout-scale/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-speak-up-framework",
         "path": "skills/business/operations/skills/design-speak-up-framework/SKILL.md",
         "enabledDefault": true
@@ -6381,6 +6421,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-text-overflow-behavior",
+        "path": "skills/design/ui-ux/skills/design-text-overflow-behavior/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-threat-model",
         "path": "skills/engineering/security/skills/design-threat-model/SKILL.md",
         "enabledDefault": true
@@ -6398,6 +6443,11 @@
       {
         "id": "design-token-economy-system",
         "path": "skills/psychology/behavioral/skills/design-token-economy-system/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-touch-interactions",
+        "path": "skills/design/ui-ux/skills/design-touch-interactions/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -6473,6 +6523,11 @@
       {
         "id": "design-visual-hierarchy",
         "path": "skills/design/ui-ux/skills/design-visual-hierarchy/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-visual-style-direction",
+        "path": "skills/design/ui-ux/skills/design-visual-style-direction/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -7098,6 +7153,11 @@
       {
         "id": "review-smart-contract-security",
         "path": "skills/engineering/blockchain/skills/review-smart-contract-security/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "review-ui-before-delivery",
+        "path": "skills/design/ui-ux/skills/review-ui-before-delivery/SKILL.md",
         "enabledDefault": true
       },
       {
