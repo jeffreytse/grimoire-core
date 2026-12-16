@@ -266,6 +266,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-automated-accessibility-testing",
+        "path": "skills/engineering/testing/skills/apply-automated-accessibility-testing/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-availability-heuristic-correction",
         "path": "skills/psychology/cognitive/skills/apply-availability-heuristic-correction/SKILL.md",
         "enabledDefault": true
@@ -393,6 +398,11 @@
       {
         "id": "apply-bridge-pattern",
         "path": "skills/engineering/architecture/skills/apply-bridge-pattern/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-browser-reconnaissance-before-action",
+        "path": "skills/engineering/testing/skills/apply-browser-reconnaissance-before-action/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -976,6 +986,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-digital-twin-testing",
+        "path": "skills/engineering/testing/skills/apply-digital-twin-testing/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-dimensional-analysis",
         "path": "skills/science/physics/skills/apply-dimensional-analysis/SKILL.md",
         "enabledDefault": true
@@ -1103,6 +1118,11 @@
       {
         "id": "apply-economy-of-force",
         "path": "skills/business/strategy/skills/apply-economy-of-force/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-edge-function-runtime-patterns",
+        "path": "skills/engineering/cloud/skills/apply-edge-function-runtime-patterns/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -2226,6 +2246,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-mutation-testing",
+        "path": "skills/engineering/testing/skills/apply-mutation-testing/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-name-recall-and-use",
         "path": "skills/language/communication/skills/apply-name-recall-and-use/SKILL.md",
         "enabledDefault": true
@@ -2778,6 +2803,11 @@
       {
         "id": "apply-rumination-interruption",
         "path": "skills/psychology/cognitive/skills/apply-rumination-interruption/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-sanitizer-instrumented-testing",
+        "path": "skills/engineering/testing/skills/apply-sanitizer-instrumented-testing/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -3616,6 +3646,11 @@
         "enabledDefault": true
       },
       {
+        "id": "audit-ci-pipeline-performance",
+        "path": "skills/engineering/devops/skills/audit-ci-pipeline-performance/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "audit-code-health-trend",
         "path": "skills/engineering/development/skills/audit-code-health-trend/SKILL.md",
         "enabledDefault": true
@@ -3918,6 +3953,11 @@
       {
         "id": "audit-test-coverage",
         "path": "skills/engineering/testing/skills/audit-test-coverage/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "audit-test-suite-value",
+        "path": "skills/engineering/testing/skills/audit-test-suite-value/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -4351,8 +4391,28 @@
         "enabledDefault": true
       },
       {
+        "id": "configure-kubernetes-workload-autoscaling",
+        "path": "skills/engineering/devops/skills/configure-kubernetes-workload-autoscaling/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "configure-kubernetes-workload-reliability",
+        "path": "skills/engineering/devops/skills/configure-kubernetes-workload-reliability/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "configure-postgres-production-guardrails",
+        "path": "skills/engineering/reliability/skills/configure-postgres-production-guardrails/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "configure-pre-commit-hooks",
         "path": "skills/engineering/devops/skills/configure-pre-commit-hooks/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "configure-redis-client-connections",
+        "path": "skills/engineering/performance/skills/configure-redis-client-connections/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -4446,6 +4506,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-ai-agent-test-coverage",
+        "path": "skills/engineering/testing/skills/design-ai-agent-test-coverage/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-ai-governance-framework",
         "path": "skills/engineering/ai/skills/design-ai-governance-framework/SKILL.md",
         "enabledDefault": true
@@ -4486,6 +4551,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-api-test-suite",
+        "path": "skills/engineering/testing/skills/design-api-test-suite/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-api-versioning-strategy",
         "path": "skills/engineering/architecture/skills/design-api-versioning-strategy/SKILL.md",
         "enabledDefault": true
@@ -4493,6 +4563,11 @@
       {
         "id": "design-app-navigation-behavior",
         "path": "skills/design/ui-ux/skills/design-app-navigation-behavior/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-application-observability",
+        "path": "skills/engineering/reliability/skills/design-application-observability/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -4738,6 +4813,11 @@
       {
         "id": "design-clinical-trial-protocol",
         "path": "skills/science/biology/skills/design-clinical-trial-protocol/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-cloud-landing-zone",
+        "path": "skills/engineering/cloud/skills/design-cloud-landing-zone/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -5113,6 +5193,11 @@
       {
         "id": "design-durable-agent-execution",
         "path": "skills/engineering/ai/skills/design-durable-agent-execution/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-e2e-test-data-isolation",
+        "path": "skills/engineering/testing/skills/design-e2e-test-data-isolation/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -5578,6 +5663,11 @@
       {
         "id": "design-kpi-dashboard",
         "path": "skills/business/operations/skills/design-kpi-dashboard/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-kubernetes-multi-tenancy",
+        "path": "skills/engineering/devops/skills/design-kubernetes-multi-tenancy/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -6611,6 +6701,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-synthetic-test-data",
+        "path": "skills/engineering/testing/skills/design-synthetic-test-data/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-system-architecture",
         "path": "skills/engineering/architecture/skills/design-system-architecture/SKILL.md",
         "enabledDefault": true
@@ -6801,6 +6896,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-visual-regression-testing",
+        "path": "skills/engineering/testing/skills/design-visual-regression-testing/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-visual-style-direction",
         "path": "skills/design/ui-ux/skills/design-visual-style-direction/SKILL.md",
         "enabledDefault": true
@@ -6926,6 +7026,11 @@
         "enabledDefault": true
       },
       {
+        "id": "diagnose-ci-failure",
+        "path": "skills/engineering/devops/skills/diagnose-ci-failure/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "diagnose-cooling-system-failure",
         "path": "skills/automotive/troubleshooting/skills/diagnose-cooling-system-failure/SKILL.md",
         "enabledDefault": true
@@ -6968,6 +7073,16 @@
       {
         "id": "diagnose-pet-health-symptoms",
         "path": "skills/pets/health/skills/diagnose-pet-health-symptoms/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "diagnose-postgres-vacuum-and-bloat",
+        "path": "skills/engineering/reliability/skills/diagnose-postgres-vacuum-and-bloat/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "diagnose-redis-latency-and-memory",
+        "path": "skills/engineering/reliability/skills/diagnose-redis-latency-and-memory/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -7101,6 +7216,16 @@
         "enabledDefault": true
       },
       {
+        "id": "optimize-cloud-carbon-footprint",
+        "path": "skills/engineering/cloud/skills/optimize-cloud-carbon-footprint/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "optimize-cloud-logging-costs",
+        "path": "skills/engineering/cloud/skills/optimize-cloud-logging-costs/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "optimize-cloud-spend",
         "path": "skills/engineering/cloud/skills/optimize-cloud-spend/SKILL.md",
         "enabledDefault": true
@@ -7116,8 +7241,18 @@
         "enabledDefault": true
       },
       {
+        "id": "optimize-fuzzing-campaign-coverage",
+        "path": "skills/engineering/testing/skills/optimize-fuzzing-campaign-coverage/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "optimize-hybrid-search-fusion",
         "path": "skills/engineering/ai/skills/optimize-hybrid-search-fusion/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "optimize-javascript-hot-paths",
+        "path": "skills/engineering/performance/skills/optimize-javascript-hot-paths/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -7193,6 +7328,11 @@
       {
         "id": "plan-incremental-codebase-port",
         "path": "skills/engineering/architecture/skills/plan-incremental-codebase-port/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "plan-kubernetes-cluster-upgrade",
+        "path": "skills/engineering/devops/skills/plan-kubernetes-cluster-upgrade/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -7931,6 +8071,11 @@
         "enabledDefault": true
       },
       {
+        "id": "run-post-deploy-canary-check",
+        "path": "skills/engineering/devops/skills/run-post-deploy-canary-check/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "run-pre-purchase-inspection",
         "path": "skills/automotive/buying/skills/run-pre-purchase-inspection/SKILL.md",
         "enabledDefault": true
@@ -7943,6 +8088,11 @@
       {
         "id": "run-public-speaking-practice-drill",
         "path": "skills/language/communication/skills/run-public-speaking-practice-drill/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "run-qa-fix-loop",
+        "path": "skills/engineering/testing/skills/run-qa-fix-loop/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -8131,6 +8281,11 @@
         "enabledDefault": true
       },
       {
+        "id": "triage-production-errors",
+        "path": "skills/engineering/reliability/skills/triage-production-errors/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "triage-security-alert",
         "path": "skills/engineering/security/skills/triage-security-alert/SKILL.md",
         "enabledDefault": true
@@ -8163,6 +8318,11 @@
       {
         "id": "validate-llm-output",
         "path": "skills/engineering/ai/skills/validate-llm-output/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "validate-postgres-changes-at-production-scale",
+        "path": "skills/engineering/testing/skills/validate-postgres-changes-at-production-scale/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -8341,6 +8501,16 @@
         "enabledDefault": true
       },
       {
+        "id": "write-fuzz-harness",
+        "path": "skills/engineering/testing/skills/write-fuzz-harness/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "write-gherkin-scenarios",
+        "path": "skills/engineering/testing/skills/write-gherkin-scenarios/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "write-implementation-plan",
         "path": "skills/engineering/development/skills/write-implementation-plan/SKILL.md",
         "enabledDefault": true
@@ -8408,6 +8578,11 @@
       {
         "id": "write-mix-notes",
         "path": "skills/music/mixing/skills/write-mix-notes/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "write-mobile-ui-test",
+        "path": "skills/engineering/testing/skills/write-mobile-ui-test/SKILL.md",
         "enabledDefault": true
       },
       {
