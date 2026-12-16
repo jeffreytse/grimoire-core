@@ -656,6 +656,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-concept-selection-matrix",
+        "path": "skills/design/product/skills/apply-concept-selection-matrix/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-concise-agent-output",
         "path": "skills/engineering/ai/skills/apply-concise-agent-output/SKILL.md",
         "enabledDefault": true
@@ -1626,6 +1631,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-heart-framework",
+        "path": "skills/design/product/skills/apply-heart-framework/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-hearts-and-minds",
         "path": "skills/business/strategy/skills/apply-hearts-and-minds/SKILL.md",
         "enabledDefault": true
@@ -2436,6 +2446,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-parallel-design",
+        "path": "skills/design/product/skills/apply-parallel-design/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-pareto-prioritization",
         "path": "skills/business/strategy/skills/apply-pareto-prioritization/SKILL.md",
         "enabledDefault": true
@@ -2768,6 +2783,11 @@
       {
         "id": "apply-reader-load-reduction",
         "path": "skills/engineering/development/skills/apply-reader-load-reduction/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-realistic-prototype-content",
+        "path": "skills/design/product/skills/apply-realistic-prototype-content/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -3846,6 +3866,16 @@
         "enabledDefault": true
       },
       {
+        "id": "audit-design-debt",
+        "path": "skills/design/product/skills/audit-design-debt/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "audit-design-token-usage",
+        "path": "skills/design/product/skills/audit-design-token-usage/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "audit-developer-experience",
         "path": "skills/engineering/product/skills/audit-developer-experience/SKILL.md",
         "enabledDefault": true
@@ -4176,6 +4206,21 @@
         "enabledDefault": true
       },
       {
+        "id": "build-design-review-gates",
+        "path": "skills/design/product/skills/build-design-review-gates/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "build-design-system-adoption",
+        "path": "skills/design/product/skills/build-design-system-adoption/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "build-design-system-governance",
+        "path": "skills/design/product/skills/build-design-system-governance/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "build-emotion-vocabulary",
         "path": "skills/language/communication/skills/build-emotion-vocabulary/SKILL.md",
         "enabledDefault": true
@@ -4193,6 +4238,11 @@
       {
         "id": "build-psychological-safety",
         "path": "skills/business/leadership/skills/build-psychological-safety/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "build-research-repository",
+        "path": "skills/design/product/skills/build-research-repository/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -5646,6 +5696,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-figma-file-foundations",
+        "path": "skills/design/product/skills/design-figma-file-foundations/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-film-score",
         "path": "skills/music/composition/skills/design-film-score/SKILL.md",
         "enabledDefault": true
@@ -6906,6 +6961,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-service-blueprint",
+        "path": "skills/design/product/skills/design-service-blueprint/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-session-management",
         "path": "skills/engineering/security/skills/design-session-management/SKILL.md",
         "enabledDefault": true
@@ -7686,6 +7746,11 @@
         "enabledDefault": true
       },
       {
+        "id": "negotiate-design-scope",
+        "path": "skills/design/product/skills/negotiate-design-scope/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "negotiate-lease",
         "path": "skills/law/contracts/skills/negotiate-lease/SKILL.md",
         "enabledDefault": true
@@ -7836,6 +7901,11 @@
         "enabledDefault": true
       },
       {
+        "id": "plan-accessibility-usability-test",
+        "path": "skills/design/product/skills/plan-accessibility-usability-test/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "plan-api-deprecation",
         "path": "skills/engineering/architecture/skills/plan-api-deprecation/SKILL.md",
         "enabledDefault": true
@@ -7858,6 +7928,11 @@
       {
         "id": "plan-deload",
         "path": "skills/health/fitness/skills/plan-deload/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "plan-diary-study",
+        "path": "skills/design/product/skills/plan-diary-study/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -7938,6 +8013,11 @@
       {
         "id": "plan-project-schedule",
         "path": "skills/engineering/project-management/skills/plan-project-schedule/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "plan-prototype-fidelity",
+        "path": "skills/design/product/skills/plan-prototype-fidelity/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -8546,6 +8626,11 @@
         "enabledDefault": true
       },
       {
+        "id": "run-design-critique",
+        "path": "skills/design/product/skills/run-design-critique/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "run-design-qa",
         "path": "skills/design/ui-ux/skills/run-design-qa/SKILL.md",
         "enabledDefault": true
@@ -8613,6 +8698,11 @@
       {
         "id": "run-field-investigation",
         "path": "skills/business/operations/skills/run-field-investigation/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "run-first-click-test",
+        "path": "skills/design/product/skills/run-first-click-test/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -9211,6 +9301,26 @@
         "enabledDefault": true
       },
       {
+        "id": "write-design-impact-report",
+        "path": "skills/design/product/skills/write-design-impact-report/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "write-design-principles",
+        "path": "skills/design/product/skills/write-design-principles/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "write-design-rationale",
+        "path": "skills/design/product/skills/write-design-rationale/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "write-design-spec",
+        "path": "skills/design/product/skills/write-design-spec/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "write-design-system-token",
         "path": "skills/design/product/skills/write-design-system-token/SKILL.md",
         "enabledDefault": true
@@ -9223,6 +9333,11 @@
       {
         "id": "write-email-subject-line",
         "path": "skills/writing/copywriting/skills/write-email-subject-line/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "write-empathy-map",
+        "path": "skills/design/product/skills/write-empathy-map/SKILL.md",
         "enabledDefault": true
       },
       {

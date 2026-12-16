@@ -1,6 +1,6 @@
 # Skills Directory
 
-1769 skills across 27 domains.
+1792 skills across 27 domains.
 
 [Install](./README.md#%EF%B8%8F-install) · [Contribute](./CONTRIBUTING.md) · [Standard](./STANDARD.md)
 
@@ -12,7 +12,7 @@
 - [Automotive (16)](#automotive)
 - [Business (286)](#business)
 - [Cooking (24)](#cooking)
-- [Design (114)](#design)
+- [Design (137)](#design)
 - [Education (74)](#education)
 - [Engineering (521)](#engineering)
 - [Environment (17)](#environment)
@@ -456,7 +456,7 @@
 
 ---
 
-## Design (114) <a name="design"></a>
+## Design (137) <a name="design"></a>
 
 ### branding
 
@@ -484,10 +484,28 @@
 
 ### product
 
+- [`apply-concept-selection-matrix`](./skills/design/product/skills/apply-concept-selection-matrix/) — Use when a team must converge on one design direction from several competing concepts and the discussion is circling on taste, seniority, or who argues loudest — or when a past decision keeps getting relitigated because nobody recorded why the alternatives lost.
 - [`apply-design-thinking`](./skills/design/product/skills/apply-design-thinking/) — Use when solving a complex, human-centered problem where the right solution is unknown — to move through structured phases of deep user empathy, problem reframing, divergent ideation, and rapid prototype testing before committing to a solution.
+- [`apply-heart-framework`](./skills/design/product/skills/apply-heart-framework/) — Use when a product team needs to measure user experience — a redesign is shipping and nobody agreed how success will be judged, dashboards track page views and clicks that don't reflect whether users are better off, or design work can't show its effect in numbers.
+- [`apply-parallel-design`](./skills/design/product/skills/apply-parallel-design/) — Use when a team is about to refine the first design idea that came up — one mockup is on the table, critique feels like a verdict on its author, alternatives were never seriously explored, or a high-stakes flow is being designed — and you want several genuinely different concepts before committing.
+- [`apply-realistic-prototype-content`](./skills/design/product/skills/apply-realistic-prototype-content/) — Use when filling a mockup, prototype, landing page, or demo — by hand or with an AI agent — with sample content, and it ends up as lorem ipsum, "Your headline here", John Doe and Acme Inc, round numbers, hype words, or, worse, invented prices, statistics, testimonials, and customer logos presented as facts about a real product.
 - [`apply-user-needs-triangulation`](./skills/design/product/skills/apply-user-needs-triangulation/) — Use when trying to understand what users really need — for content, a product, or a service — and the team relies on a single source (only analytics, only comments, only a survey, or only internal opinion), so conclusions keep proving wrong or explain what users do but not why.
 - [`audit-accessibility`](./skills/design/product/skills/audit-accessibility/) — Use when auditing a product or component for accessibility compliance or when preparing for WCAG 2.1 AA certification
+- [`audit-design-debt`](./skills/design/product/skills/audit-design-debt/) — Use when a product has drifted visually and structurally over years of shipping — three button styles doing the same job, legacy screens that predate the design system, navigation patched with new items, known accessibility failures nobody owns — and the team needs to see the debt, size it, and decide what to pay down first instead of arguing case by case.
+- [`audit-design-token-usage`](./skills/design/product/skills/audit-design-token-usage/) — Use when a product has design tokens but you suspect drift — hard-coded hex values and pixel sizes in code, near-duplicate grays, components that break in dark mode or a rebrand, or tokens defined but never used — and you need an inventory of where the token system is and isn't actually applied.
+- [`build-design-review-gates`](./skills/design/product/skills/build-design-review-gates/) — Use when design work reaches engineering or production with inconsistent quality — missing states, skipped accessibility, unexplored alternatives — because nobody agreed when work gets reviewed, against what criteria, or who signs off, or when reviews exist but stall projects with endless rounds.
+- [`build-design-system-adoption`](./skills/design/product/skills/build-design-system-adoption/) — Use when a design system exists but product teams keep building their own buttons, modals, and colors — usage is low or uneven, teams say the system "doesn't fit" or "slows us down," and leadership asks why the investment isn't paying off.
+- [`build-design-system-governance`](./skills/design/product/skills/build-design-system-governance/) — Use when several teams depend on or contribute to a shared design system and nobody can say who approves a new component, how a breaking change is announced, or when a deprecated pattern is removed — so teams fork components, the library and product drift apart, and upgrades break screens without warning.
+- [`build-research-repository`](./skills/design/product/skills/build-research-repository/) — Use when user research keeps getting repeated because nobody can find past findings, insights live in scattered slide decks and project folders, new team members cannot learn what is already known, or stakeholders cite research without being able to trace it back to evidence.
 - [`design-customer-survey`](./skills/design/product/skills/design-customer-survey/) — Use when someone is about to send a customer or market survey — or has drafted one — and needs to know whether a survey can answer the question at all, who to sample, and how to word and test questions so the results are not biased or unusable.
+- [`design-figma-file-foundations`](./skills/design/product/skills/design-figma-file-foundations/) — Use when creating or taking over a Figma file — by hand or through an AI agent using the Figma MCP or Plugin API — and screens are built with typed hex values, loose font sizes, absolute positioning, unnamed layers, and duplicated elements, so a rebrand, dark mode, or handoff means editing every frame by hand.
+- [`design-service-blueprint`](./skills/design/product/skills/design-service-blueprint/) — Use when an experience depends on people, processes, and systems behind the screen — support, operations, fulfillment, multi-channel handoffs — and failures show up as delays, broken promises, or inconsistent answers that a UI fix alone cannot solve; or when designing a new end-to-end service across teams and channels.
+- [`negotiate-design-scope`](./skills/design/product/skills/negotiate-design-scope/) — Use when design quality is under pressure from a compressed timeline, a scope cut made without design input, a stakeholder overriding a design decision ("make the button red"), engineering building ahead of design, or a resourcing request — and the designer needs to reach an informed trade-off rather than either caving or digging in.
+- [`plan-accessibility-usability-test`](./skills/design/product/skills/plan-accessibility-usability-test/) — Use when a product has passed automated or expert accessibility checks but has never been used by people with disabilities — or when a team wants to know whether screen reader, keyboard, magnification, voice-control, or cognitive-accessibility users can actually complete key tasks, not just whether the code conforms to WCAG.
+- [`plan-diary-study`](./skills/design/product/skills/plan-diary-study/) — Use when the behavior you need to understand unfolds over days or weeks — habit formation, onboarding beyond the first session, recurring tasks, long purchase decisions, multi-device or offline context — and a single interview or lab session would capture only a recalled, tidied-up version of it.
+- [`plan-prototype-fidelity`](./skills/design/product/skills/plan-prototype-fidelity/) — Use when someone is about to build a prototype and nobody has said what question it must answer — a team jumps to a polished clickable mock for an early concept, user feedback fixates on colors instead of flow, or a paper sketch is being used to judge animation or performance.
+- [`run-design-critique`](./skills/design/product/skills/run-design-critique/) — Use when a team reviews in-progress design work and sessions drift into personal taste, design-by-committee, or silent approval; when designers leave a review unsure what to change; or when feedback arrives too late (polish stage) to affect the direction.
+- [`run-first-click-test`](./skills/design/product/skills/run-first-click-test/) — Use when you need to know whether people can find where to start a task — a navigation, homepage, or dashboard redesign is in progress, analytics show users wandering before reaching a feature, or stakeholders argue about labels and placement — and you want evidence before building.
 - [`run-user-interview`](./skills/design/product/skills/run-user-interview/) — Use when conducting one-on-one sessions with users to understand their goals, behaviors, mental models, and pain points — before designing a solution or after encountering an unexplained usage pattern.
 - [`design-user-persona`](./skills/design/product/skills/design-user-persona/) — Use when distilling user research data into 2–4 archetypal user profiles to give the team a shared, evidence-grounded reference for design and product decisions.
 - [`design-information-architecture-product`](./skills/design/product/skills/design-information-architecture-product/) — Use when structuring content, navigation, or feature hierarchies for a product so users can find information predictably and efficiently
@@ -498,6 +516,11 @@
 - [`run-heuristic-evaluation`](./skills/design/product/skills/run-heuristic-evaluation/) — Use when conducting a usability review of an interface to identify usability problems without running user tests, using Nielsen's 10 heuristics as the evaluation framework.
 - [`run-usability-testing`](./skills/design/product/skills/run-usability-testing/) — Use when planning or conducting usability tests to identify UI friction, task completion failures, or navigation problems with real users
 - [`write-concept-storyboard`](./skills/design/product/skills/write-concept-storyboard/) — Use when a product concept needs to be communicated or tested as a user story before anything is built — aligning stakeholders, framing a concept review or pitch, or putting an idea in front of users — and slides of features fail to convey why the user would care.
+- [`write-design-impact-report`](./skills/design/product/skills/write-design-impact-report/) — Use when leadership asks what design actually delivered, when a design team must justify headcount or budget, when a redesign shipped and nobody has connected it to outcomes, or when design reviews keep describing craft ("cleaner, more modern") instead of what changed for users and the business.
+- [`write-design-principles`](./skills/design/product/skills/write-design-principles/) — Use when a product or design team keeps re-arguing the same trade-offs (simple vs powerful, guided vs flexible), when existing principles are platitudes like "simple" or "delightful" that no one can disagree with, or when a growing team needs shared criteria to make consistent decisions without escalating to a lead.
+- [`write-design-rationale`](./skills/design/product/skills/write-design-rationale/) — Use when a design decision will be questioned later — a departure from an established pattern, a contested direction, a trade-off that drops something stakeholders wanted — or when teams keep relitigating past design choices because nobody recorded why they were made.
+- [`write-design-spec`](./skills/design/product/skills/write-design-spec/) — Use when a design is ready for engineering to build and the handoff is just a link to the mockups — so developers guess spacing, states, truncation, motion, keyboard behavior, and edge cases, and the shipped result drifts from the design or ships only the happy path.
+- [`write-empathy-map`](./skills/design/product/skills/write-empathy-map/) — Use when a team has fresh interview, observation, or support data about one user type and needs a fast, shared picture of what that user says, thinks, does, and feels — before ideation, when onboarding people to a project, or when discussions keep projecting the team's own assumptions onto users.
 - [`write-proto-persona`](./skills/design/product/skills/write-proto-persona/) — Use when a team needs a shared picture of its target user to start designing or prioritizing, but has little or no research yet — and wants to write down its current assumptions about that user explicitly so they can be tested, instead of each person designing for a different imagined customer.
 - [`write-research-synthesis`](./skills/design/product/skills/write-research-synthesis/) — Use after completing user research sessions — to organize raw notes, identify behavioral patterns, and extract actionable insight statements the team can act on.
 - [`write-design-system-token`](./skills/design/product/skills/write-design-system-token/) — Use when defining, naming, or documenting design tokens for a design system to ensure consistent visual decisions across platforms
