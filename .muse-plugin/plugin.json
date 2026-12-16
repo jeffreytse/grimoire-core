@@ -951,6 +951,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-design-to-code-fidelity",
+        "path": "skills/engineering/frontend/skills/apply-design-to-code-fidelity/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-deterministic-verifier-chain",
         "path": "skills/engineering/ai/skills/apply-deterministic-verifier-chain/SKILL.md",
         "enabledDefault": true
@@ -2266,6 +2271,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-native-ui-primitives-in-react-native",
+        "path": "skills/engineering/mobile/skills/apply-native-ui-primitives-in-react-native/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-natural-consequences-discipline",
         "path": "skills/parenting/school-age/skills/apply-natural-consequences-discipline/SKILL.md",
         "enabledDefault": true
@@ -2701,6 +2711,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-react-view-transitions",
+        "path": "skills/engineering/frontend/skills/apply-react-view-transitions/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-reader-load-reduction",
         "path": "skills/engineering/development/skills/apply-reader-load-reduction/SKILL.md",
         "enabledDefault": true
@@ -2758,6 +2773,16 @@
       {
         "id": "apply-remote-sensing-analysis",
         "path": "skills/science/earth-science/skills/apply-remote-sensing-analysis/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-reproducible-notebook-practices",
+        "path": "skills/engineering/data/skills/apply-reproducible-notebook-practices/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-responsible-web-scraping",
+        "path": "skills/engineering/data/skills/apply-responsible-web-scraping/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -3576,6 +3601,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-winui-app-best-practices",
+        "path": "skills/engineering/frontend/skills/apply-winui-app-best-practices/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-yagni-principle",
         "path": "skills/engineering/development/skills/apply-yagni-principle/SKILL.md",
         "enabledDefault": true
@@ -3678,6 +3708,11 @@
       {
         "id": "audit-credential-lifecycle-enforcement",
         "path": "skills/engineering/security/skills/audit-credential-lifecycle-enforcement/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "audit-data-lineage-impact",
+        "path": "skills/engineering/data/skills/audit-data-lineage-impact/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -3916,6 +3951,11 @@
         "enabledDefault": true
       },
       {
+        "id": "audit-security-code-maturity",
+        "path": "skills/engineering/blockchain/skills/audit-security-code-maturity/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "audit-single-points-of-failure",
         "path": "skills/business/operations/skills/audit-single-points-of-failure/SKILL.md",
         "enabledDefault": true
@@ -3923,6 +3963,11 @@
       {
         "id": "audit-spec-to-code-compliance",
         "path": "skills/engineering/security/skills/audit-spec-to-code-compliance/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "audit-state-changing-entry-points",
+        "path": "skills/engineering/blockchain/skills/audit-state-changing-entry-points/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -3978,6 +4023,11 @@
       {
         "id": "audit-wardrobe-efficiency",
         "path": "skills/fashion/wardrobe/skills/audit-wardrobe-efficiency/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "audit-web-interface-code",
+        "path": "skills/engineering/frontend/skills/audit-web-interface-code/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -6126,6 +6176,16 @@
         "enabledDefault": true
       },
       {
+        "id": "design-postgres-indexes",
+        "path": "skills/engineering/data/skills/design-postgres-indexes/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-postgres-schema",
+        "path": "skills/engineering/data/skills/design-postgres-schema/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-postpartum-recovery-plan",
         "path": "skills/health/pregnancy/skills/design-postpartum-recovery-plan/SKILL.md",
         "enabledDefault": true
@@ -6338,6 +6398,11 @@
       {
         "id": "design-recovery-protocol",
         "path": "skills/health/fitness/skills/design-recovery-protocol/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-redis-key-schema",
+        "path": "skills/engineering/data/skills/design-redis-key-schema/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -6941,6 +7006,16 @@
         "enabledDefault": true
       },
       {
+        "id": "design-web-change-monitoring",
+        "path": "skills/engineering/data/skills/design-web-change-monitoring/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-web-structured-extraction",
+        "path": "skills/engineering/data/skills/design-web-structured-extraction/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-weekly-review",
         "path": "skills/productivity/goals/skills/design-weekly-review/SKILL.md",
         "enabledDefault": true
@@ -7216,6 +7291,11 @@
         "enabledDefault": true
       },
       {
+        "id": "optimize-client-bundle-imports",
+        "path": "skills/engineering/frontend/skills/optimize-client-bundle-imports/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "optimize-cloud-carbon-footprint",
         "path": "skills/engineering/cloud/skills/optimize-cloud-carbon-footprint/SKILL.md",
         "enabledDefault": true
@@ -7266,8 +7346,33 @@
         "enabledDefault": true
       },
       {
+        "id": "optimize-postgres-slow-query",
+        "path": "skills/engineering/data/skills/optimize-postgres-slow-query/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "optimize-react-native-animations",
+        "path": "skills/engineering/mobile/skills/optimize-react-native-animations/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "optimize-react-native-list-performance",
+        "path": "skills/engineering/mobile/skills/optimize-react-native-list-performance/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "optimize-react-performance",
         "path": "skills/engineering/frontend/skills/optimize-react-performance/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "optimize-react-rendering-and-hydration",
+        "path": "skills/engineering/frontend/skills/optimize-react-rendering-and-hydration/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "optimize-react-server-components",
+        "path": "skills/engineering/frontend/skills/optimize-react-server-components/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -7283,6 +7388,11 @@
       {
         "id": "optimize-vector-memory-with-quantization",
         "path": "skills/engineering/ai/skills/optimize-vector-memory-with-quantization/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "optimize-warehouse-query-cost",
+        "path": "skills/engineering/data/skills/optimize-warehouse-query-cost/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -7421,6 +7531,16 @@
         "enabledDefault": true
       },
       {
+        "id": "plan-zero-downtime-postgres-migration",
+        "path": "skills/engineering/data/skills/plan-zero-downtime-postgres-migration/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "prevent-async-request-waterfalls",
+        "path": "skills/engineering/frontend/skills/prevent-async-request-waterfalls/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "prevent-clickjacking",
         "path": "skills/engineering/security/skills/prevent-clickjacking/SKILL.md",
         "enabledDefault": true
@@ -7516,6 +7636,11 @@
         "enabledDefault": true
       },
       {
+        "id": "prevent-unnecessary-react-rerenders",
+        "path": "skills/engineering/frontend/skills/prevent-unnecessary-react-rerenders/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "prevent-xss",
         "path": "skills/engineering/security/skills/prevent-xss/SKILL.md",
         "enabledDefault": true
@@ -7543,6 +7668,11 @@
       {
         "id": "refactor-ai-generated-code",
         "path": "skills/engineering/development/skills/refactor-ai-generated-code/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "refactor-boolean-prop-components-to-composition",
+        "path": "skills/engineering/frontend/skills/refactor-boolean-prop-components-to-composition/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -7733,6 +7863,11 @@
       {
         "id": "review-stale-pull-request",
         "path": "skills/engineering/development/skills/review-stale-pull-request/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "review-token-integration",
+        "path": "skills/engineering/blockchain/skills/review-token-integration/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -8308,6 +8443,11 @@
       {
         "id": "validate-cryptographic-implementation",
         "path": "skills/engineering/security/skills/validate-cryptographic-implementation/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "validate-data-migration-parity",
+        "path": "skills/engineering/data/skills/validate-data-migration-parity/SKILL.md",
         "enabledDefault": true
       },
       {
