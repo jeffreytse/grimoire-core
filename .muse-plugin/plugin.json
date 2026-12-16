@@ -131,6 +131,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-aesthetic-usability-effect",
+        "path": "skills/design/ui-ux/skills/apply-aesthetic-usability-effect/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-affordances",
         "path": "skills/design/ui-ux/skills/apply-affordances/SKILL.md",
         "enabledDefault": true
@@ -1028,6 +1033,11 @@
       {
         "id": "apply-docker-security",
         "path": "skills/engineering/devops/skills/apply-docker-security/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-doherty-threshold",
+        "path": "skills/design/ui-ux/skills/apply-doherty-threshold/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -2166,6 +2176,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-millers-law",
+        "path": "skills/design/ui-ux/skills/apply-millers-law/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-mind-mapping",
         "path": "skills/education/learning-science/skills/apply-mind-mapping/SKILL.md",
         "enabledDefault": true
@@ -2311,6 +2326,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-nested-corner-radius",
+        "path": "skills/design/ui-ux/skills/apply-nested-corner-radius/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-network-behavior-correlation",
         "path": "skills/engineering/security/skills/apply-network-behavior-correlation/SKILL.md",
         "enabledDefault": true
@@ -2383,6 +2403,11 @@
       {
         "id": "apply-opportunity-solution-tree",
         "path": "skills/engineering/product/skills/apply-opportunity-solution-tree/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-optical-alignment",
+        "path": "skills/design/ui-ux/skills/apply-optical-alignment/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -2946,6 +2971,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-serial-position-effect",
+        "path": "skills/design/ui-ux/skills/apply-serial-position-effect/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-serverless-function-security",
         "path": "skills/engineering/cloud/skills/apply-serverless-function-security/SKILL.md",
         "enabledDefault": true
@@ -3386,6 +3416,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-teslers-law",
+        "path": "skills/design/ui-ux/skills/apply-teslers-law/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-test-behavior-not-implementation",
         "path": "skills/engineering/testing/skills/apply-test-behavior-not-implementation/SKILL.md",
         "enabledDefault": true
@@ -3498,6 +3533,11 @@
       {
         "id": "apply-typescript-best-practices",
         "path": "skills/engineering/development/skills/apply-typescript-best-practices/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-typographic-line-breaking",
+        "path": "skills/design/ui-ux/skills/apply-typographic-line-breaking/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -3621,6 +3661,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-von-restorff-effect",
+        "path": "skills/design/ui-ux/skills/apply-von-restorff-effect/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-vrio",
         "path": "skills/business/strategy/skills/apply-vrio/SKILL.md",
         "enabledDefault": true
@@ -3658,6 +3703,11 @@
       {
         "id": "apply-yagni-principle",
         "path": "skills/engineering/development/skills/apply-yagni-principle/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-zeigarnik-effect",
+        "path": "skills/design/ui-ux/skills/apply-zeigarnik-effect/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -4671,6 +4721,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-aligned-card-rows",
+        "path": "skills/design/ui-ux/skills/design-aligned-card-rows/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-alliance-strategy",
         "path": "skills/business/strategy/skills/design-alliance-strategy/SKILL.md",
         "enabledDefault": true
@@ -5156,6 +5211,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-conversational-interface",
+        "path": "skills/design/ui-ux/skills/design-conversational-interface/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-corporate-governance-structure",
         "path": "skills/law/corporate/skills/design-corporate-governance-structure/SKILL.md",
         "enabledDefault": true
@@ -5413,6 +5473,11 @@
       {
         "id": "design-editing-workflow",
         "path": "skills/photography/editing/skills/design-editing-workflow/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-elevation-and-shadow-system",
+        "path": "skills/design/ui-ux/skills/design-elevation-and-shadow-system/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -6021,6 +6086,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-localization-ready-ui",
+        "path": "skills/design/ui-ux/skills/design-localization-ready-ui/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-logo-system",
         "path": "skills/design/branding/skills/design-logo-system/SKILL.md",
         "enabledDefault": true
@@ -6073,6 +6143,11 @@
       {
         "id": "design-mfa-system",
         "path": "skills/engineering/security/skills/design-mfa-system/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-micro-interaction",
+        "path": "skills/design/ui-ux/skills/design-micro-interaction/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -7136,6 +7211,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-theming-architecture",
+        "path": "skills/design/ui-ux/skills/design-theming-architecture/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-threat-model",
         "path": "skills/engineering/security/skills/design-threat-model/SKILL.md",
         "enabledDefault": true
@@ -7213,6 +7293,11 @@
       {
         "id": "design-trip-itinerary",
         "path": "skills/travel/planning/skills/design-trip-itinerary/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-user-flow",
+        "path": "skills/design/ui-ux/skills/design-user-flow/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -7796,6 +7881,11 @@
         "enabledDefault": true
       },
       {
+        "id": "plan-incremental-ui-redesign",
+        "path": "skills/design/ui-ux/skills/plan-incremental-ui-redesign/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "plan-kubernetes-cluster-upgrade",
         "path": "skills/engineering/devops/skills/plan-kubernetes-cluster-upgrade/SKILL.md",
         "enabledDefault": true
@@ -8296,6 +8386,11 @@
         "enabledDefault": true
       },
       {
+        "id": "review-website-launch-readiness",
+        "path": "skills/design/ui-ux/skills/review-website-launch-readiness/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "revise-best-practice-skill",
         "path": "skills/meta/skills/revise-best-practice-skill/SKILL.md",
         "enabledDefault": true
@@ -8448,6 +8543,11 @@
       {
         "id": "run-design-brainstorm",
         "path": "skills/engineering/product/skills/run-design-brainstorm/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "run-design-qa",
+        "path": "skills/design/ui-ux/skills/run-design-qa/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -8983,6 +9083,11 @@
       {
         "id": "write-agent-tool-evaluation",
         "path": "skills/engineering/ai/skills/write-agent-tool-evaluation/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "write-annotated-wireframe",
+        "path": "skills/design/ui-ux/skills/write-annotated-wireframe/SKILL.md",
         "enabledDefault": true
       },
       {
