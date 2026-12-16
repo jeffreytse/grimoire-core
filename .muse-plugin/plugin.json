@@ -1976,6 +1976,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-lean-canvas",
+        "path": "skills/business/entrepreneurship/skills/apply-lean-canvas/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-lean-startup-methodology",
         "path": "skills/business/entrepreneurship/skills/apply-lean-startup-methodology/SKILL.md",
         "enabledDefault": true
@@ -2523,6 +2528,11 @@
       {
         "id": "apply-pomodoro",
         "path": "skills/productivity/focus/skills/apply-pomodoro/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-porters-five-forces",
+        "path": "skills/business/strategy/skills/apply-porters-five-forces/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -3991,6 +4001,11 @@
         "enabledDefault": true
       },
       {
+        "id": "audit-say-versus-do-claims",
+        "path": "skills/business/strategy/skills/audit-say-versus-do-claims/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "audit-secret-zeroization",
         "path": "skills/engineering/security/skills/audit-secret-zeroization/SKILL.md",
         "enabledDefault": true
@@ -4383,6 +4398,16 @@
       {
         "id": "calculate-roas-target",
         "path": "skills/marketing/paid-ads/skills/calculate-roas-target/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "calculate-saas-capital-efficiency",
+        "path": "skills/business/strategy/skills/calculate-saas-capital-efficiency/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "calculate-saas-retention-metrics",
+        "path": "skills/business/strategy/skills/calculate-saas-retention-metrics/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -5028,6 +5053,11 @@
       {
         "id": "design-competitive-analysis",
         "path": "skills/business/strategy/skills/design-competitive-analysis/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-competitor-change-tracking",
+        "path": "skills/business/strategy/skills/design-competitor-change-tracking/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -8141,6 +8171,11 @@
         "enabledDefault": true
       },
       {
+        "id": "review-pricing-change",
+        "path": "skills/business/strategy/skills/review-pricing-change/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "review-pull-request",
         "path": "skills/engineering/development/skills/review-pull-request/SKILL.md",
         "enabledDefault": true
@@ -8148,6 +8183,11 @@
       {
         "id": "review-recorded-speech",
         "path": "skills/language/communication/skills/review-recorded-speech/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "review-resume",
+        "path": "skills/business/hr/skills/review-resume/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -8251,6 +8291,11 @@
         "enabledDefault": true
       },
       {
+        "id": "run-audience-qa-session",
+        "path": "skills/business/operations/skills/run-audience-qa-session/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "run-backlog-refinement",
         "path": "skills/engineering/product/skills/run-backlog-refinement/SKILL.md",
         "enabledDefault": true
@@ -8298,6 +8343,11 @@
       {
         "id": "run-chaos-engineering",
         "path": "skills/engineering/reliability/skills/run-chaos-engineering/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "run-cited-desk-research",
+        "path": "skills/business/strategy/skills/run-cited-desk-research/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -8476,6 +8526,11 @@
         "enabledDefault": true
       },
       {
+        "id": "run-live-audience-poll",
+        "path": "skills/business/operations/skills/run-live-audience-poll/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "run-load-test",
         "path": "skills/engineering/performance/skills/run-load-test/SKILL.md",
         "enabledDefault": true
@@ -8553,6 +8608,11 @@
       {
         "id": "run-product-analytics-investigation",
         "path": "skills/engineering/product/skills/run-product-analytics-investigation/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "run-public-records-due-diligence",
+        "path": "skills/business/operations/skills/run-public-records-due-diligence/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -8638,6 +8698,11 @@
       {
         "id": "run-stock-phrase-drill",
         "path": "skills/language/communication/skills/run-stock-phrase-drill/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "run-strategy-red-team",
+        "path": "skills/business/strategy/skills/run-strategy-red-team/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -8936,6 +9001,11 @@
         "enabledDefault": true
       },
       {
+        "id": "write-competitive-battle-card",
+        "path": "skills/business/strategy/skills/write-competitive-battle-card/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "write-competitor-comparison-page",
         "path": "skills/marketing/content/skills/write-competitor-comparison-page/SKILL.md",
         "enabledDefault": true
@@ -9016,6 +9086,11 @@
         "enabledDefault": true
       },
       {
+        "id": "write-go-no-go-screening-memo",
+        "path": "skills/business/strategy/skills/write-go-no-go-screening-memo/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "write-implementation-plan",
         "path": "skills/engineering/development/skills/write-implementation-plan/SKILL.md",
         "enabledDefault": true
@@ -9023,6 +9098,16 @@
       {
         "id": "write-integration-test",
         "path": "skills/engineering/testing/skills/write-integration-test/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "write-internal-faq",
+        "path": "skills/business/operations/skills/write-internal-faq/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "write-internal-newsletter",
+        "path": "skills/business/operations/skills/write-internal-newsletter/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -9073,6 +9158,11 @@
       {
         "id": "write-media-pitch",
         "path": "skills/marketing/content/skills/write-media-pitch/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "write-meeting-agenda",
+        "path": "skills/business/operations/skills/write-meeting-agenda/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -9171,6 +9261,11 @@
         "enabledDefault": true
       },
       {
+        "id": "write-progress-plans-problems-update",
+        "path": "skills/business/operations/skills/write-progress-plans-problems-update/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "write-public-tender-response",
         "path": "skills/business/operations/skills/write-public-tender-response/SKILL.md",
         "enabledDefault": true
@@ -9218,6 +9313,11 @@
       {
         "id": "write-review-comments",
         "path": "skills/engineering/development/skills/write-review-comments/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "write-role-charter",
+        "path": "skills/business/leadership/skills/write-role-charter/SKILL.md",
         "enabledDefault": true
       },
       {
