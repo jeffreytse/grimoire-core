@@ -971,6 +971,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-discernment-follow-up-prompts",
+        "path": "skills/engineering/ai/skills/apply-discernment-follow-up-prompts/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-distress-tolerance-skills",
         "path": "skills/psychology/clinical/skills/apply-distress-tolerance-skills/SKILL.md",
         "enabledDefault": true
@@ -1961,6 +1966,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-llm-reasoning-technique",
+        "path": "skills/engineering/ai/skills/apply-llm-reasoning-technique/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-llm-resource-limits",
         "path": "skills/engineering/ai/skills/apply-llm-resource-limits/SKILL.md",
         "enabledDefault": true
@@ -2801,6 +2811,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-self-refine-loop",
+        "path": "skills/engineering/ai/skills/apply-self-refine-loop/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-sender-constrained-tokens",
         "path": "skills/engineering/security/skills/apply-sender-constrained-tokens/SKILL.md",
         "enabledDefault": true
@@ -3406,6 +3421,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-verbalized-sampling",
+        "path": "skills/engineering/ai/skills/apply-verbalized-sampling/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-verification-status-reporting",
         "path": "skills/engineering/testing/skills/apply-verification-status-reporting/SKILL.md",
         "enabledDefault": true
@@ -3703,6 +3723,11 @@
       {
         "id": "audit-llm-output",
         "path": "skills/engineering/ai/skills/audit-llm-output/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "audit-llm-task-fit",
+        "path": "skills/engineering/ai/skills/audit-llm-task-fit/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -4216,6 +4241,11 @@
         "enabledDefault": true
       },
       {
+        "id": "calculate-vector-database-capacity",
+        "path": "skills/engineering/ai/skills/calculate-vector-database-capacity/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "calculate-vo2-max-training-zones",
         "path": "skills/sports/training/skills/calculate-vo2-max-training-zones/SKILL.md",
         "enabledDefault": true
@@ -4248,6 +4278,11 @@
       {
         "id": "configure-grimoire",
         "path": "skills/meta/skills/configure-grimoire/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "configure-hnsw-vector-index",
+        "path": "skills/engineering/ai/skills/configure-hnsw-vector-index/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -4321,8 +4356,23 @@
         "enabledDefault": true
       },
       {
+        "id": "design-agent-context-compaction",
+        "path": "skills/engineering/ai/skills/design-agent-context-compaction/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-agent-filesystem-context",
+        "path": "skills/engineering/ai/skills/design-agent-filesystem-context/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-agent-memory",
         "path": "skills/engineering/ai/skills/design-agent-memory/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-agent-tool-interface",
+        "path": "skills/engineering/ai/skills/design-agent-tool-interface/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -4398,6 +4448,11 @@
       {
         "id": "design-auth-flow",
         "path": "skills/engineering/security/skills/design-auth-flow/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-autonomous-improvement-loop",
+        "path": "skills/engineering/ai/skills/design-autonomous-improvement-loop/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -4986,6 +5041,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-durable-agent-execution",
+        "path": "skills/engineering/ai/skills/design-durable-agent-execution/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-editing-workflow",
         "path": "skills/photography/editing/skills/design-editing-workflow/SKILL.md",
         "enabledDefault": true
@@ -5311,6 +5371,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-hosted-agent-sandbox",
+        "path": "skills/engineering/ai/skills/design-hosted-agent-sandbox/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-house-hacking-strategy",
         "path": "skills/finance/real-estate/skills/design-house-hacking-strategy/SKILL.md",
         "enabledDefault": true
@@ -5511,6 +5576,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-llm-judge-evaluator",
+        "path": "skills/engineering/ai/skills/design-llm-judge-evaluator/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-llm-plugin-security",
         "path": "skills/engineering/ai/skills/design-llm-plugin-security/SKILL.md",
         "enabledDefault": true
@@ -5623,6 +5693,11 @@
       {
         "id": "design-morning-routine",
         "path": "skills/productivity/habits/skills/design-morning-routine/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-multi-agent-architecture",
+        "path": "skills/engineering/ai/skills/design-multi-agent-architecture/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -6096,6 +6171,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-remote-mcp-server",
+        "path": "skills/engineering/ai/skills/design-remote-mcp-server/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-remote-work-policy",
         "path": "skills/law/employment/skills/design-remote-work-policy/SKILL.md",
         "enabledDefault": true
@@ -6218,6 +6298,16 @@
       {
         "id": "design-seismic-hazard-assessment",
         "path": "skills/science/earth-science/skills/design-seismic-hazard-assessment/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-semantic-intent-router",
+        "path": "skills/engineering/ai/skills/design-semantic-intent-router/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-semantic-llm-cache",
+        "path": "skills/engineering/ai/skills/design-semantic-llm-cache/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -6596,6 +6686,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-vector-multitenancy",
+        "path": "skills/engineering/ai/skills/design-vector-multitenancy/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-vendor-agreement-template",
         "path": "skills/law/contracts/skills/design-vendor-agreement-template/SKILL.md",
         "enabledDefault": true
@@ -6701,6 +6796,16 @@
         "enabledDefault": true
       },
       {
+        "id": "diagnose-agent-context-degradation",
+        "path": "skills/engineering/ai/skills/diagnose-agent-context-degradation/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "diagnose-agent-failure-from-traces",
+        "path": "skills/engineering/ai/skills/diagnose-agent-failure-from-traces/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "diagnose-battery-charging-problem",
         "path": "skills/automotive/maintenance/skills/diagnose-battery-charging-problem/SKILL.md",
         "enabledDefault": true
@@ -6776,6 +6881,11 @@
         "enabledDefault": true
       },
       {
+        "id": "diagnose-slow-vector-search",
+        "path": "skills/engineering/ai/skills/diagnose-slow-vector-search/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "diagnose-software-bug",
         "path": "skills/engineering/development/skills/diagnose-software-bug/SKILL.md",
         "enabledDefault": true
@@ -6783,6 +6893,11 @@
       {
         "id": "diagnose-suspension-problem",
         "path": "skills/automotive/troubleshooting/skills/diagnose-suspension-problem/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "diagnose-vector-search-quality",
+        "path": "skills/engineering/ai/skills/diagnose-vector-search-quality/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -6906,6 +7021,16 @@
         "enabledDefault": true
       },
       {
+        "id": "optimize-hybrid-search-fusion",
+        "path": "skills/engineering/ai/skills/optimize-hybrid-search-fusion/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "optimize-llm-prompt-caching",
+        "path": "skills/engineering/ai/skills/optimize-llm-prompt-caching/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "optimize-marketplace-listing",
         "path": "skills/marketing/seo/skills/optimize-marketplace-listing/SKILL.md",
         "enabledDefault": true
@@ -6916,8 +7041,18 @@
         "enabledDefault": true
       },
       {
+        "id": "optimize-skill-trigger-description",
+        "path": "skills/engineering/ai/skills/optimize-skill-trigger-description/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "optimize-social-post-keywords",
         "path": "skills/marketing/social-media/skills/optimize-social-post-keywords/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "optimize-vector-memory-with-quantization",
+        "path": "skills/engineering/ai/skills/optimize-vector-memory-with-quantization/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -6951,6 +7086,11 @@
         "enabledDefault": true
       },
       {
+        "id": "plan-embedding-model-migration",
+        "path": "skills/engineering/ai/skills/plan-embedding-model-migration/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "plan-incident-response",
         "path": "skills/engineering/devops/skills/plan-incident-response/SKILL.md",
         "enabledDefault": true
@@ -6958,6 +7098,11 @@
       {
         "id": "plan-manager-transition",
         "path": "skills/business/leadership/skills/plan-manager-transition/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "plan-preregistered-model-eval",
+        "path": "skills/engineering/ai/skills/plan-preregistered-model-eval/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -6988,6 +7133,11 @@
       {
         "id": "plan-team-succession",
         "path": "skills/business/leadership/skills/plan-team-succession/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "plan-vector-database-scaling",
+        "path": "skills/engineering/ai/skills/plan-vector-database-scaling/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -7053,6 +7203,11 @@
       {
         "id": "prevent-path-traversal",
         "path": "skills/engineering/security/skills/prevent-path-traversal/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "prevent-persistent-prompt-injection",
+        "path": "skills/engineering/ai/skills/prevent-persistent-prompt-injection/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -7328,6 +7483,11 @@
       {
         "id": "run-after-action-review",
         "path": "skills/business/leadership/skills/run-after-action-review/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "run-agent-skill-eval-loop",
+        "path": "skills/engineering/ai/skills/run-agent-skill-eval-loop/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -7836,6 +7996,11 @@
         "enabledDefault": true
       },
       {
+        "id": "write-agent-tool-evaluation",
+        "path": "skills/engineering/ai/skills/write-agent-tool-evaluation/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "write-api-docs",
         "path": "skills/writing/technical/skills/write-api-docs/SKILL.md",
         "enabledDefault": true
@@ -7998,6 +8163,11 @@
       {
         "id": "write-literature-review",
         "path": "skills/writing/academic/skills/write-literature-review/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "write-long-horizon-agent-brief",
+        "path": "skills/engineering/ai/skills/write-long-horizon-agent-brief/SKILL.md",
         "enabledDefault": true
       },
       {
