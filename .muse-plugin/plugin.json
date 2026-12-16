@@ -4886,6 +4886,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-display-banner",
+        "path": "skills/design/graphic/skills/design-display-banner/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-distraction-free-environment",
         "path": "skills/productivity/focus/skills/design-distraction-free-environment/SKILL.md",
         "enabledDefault": true
@@ -5863,6 +5868,11 @@
       {
         "id": "design-prenatal-visit-schedule",
         "path": "skills/health/pregnancy/skills/design-prenatal-visit-schedule/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-presentation-deck",
+        "path": "skills/design/graphic/skills/design-presentation-deck/SKILL.md",
         "enabledDefault": true
       },
       {

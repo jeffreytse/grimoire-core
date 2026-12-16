@@ -1,6 +1,6 @@
 # Skills Directory
 
-1453 skills across 27 domains.
+1455 skills across 27 domains.
 
 [Install](./README.md#%EF%B8%8F-install) · [Contribute](./CONTRIBUTING.md) · [Standard](./STANDARD.md)
 
@@ -12,7 +12,7 @@
 - [Automotive (16)](#automotive)
 - [Business (266)](#business)
 - [Cooking (24)](#cooking)
-- [Design (86)](#design)
+- [Design (88)](#design)
 - [Education (30)](#education)
 - [Engineering (342)](#engineering)
 - [Environment (17)](#environment)
@@ -435,7 +435,7 @@
 
 ---
 
-## Design (86) <a name="design"></a>
+## Design (88) <a name="design"></a>
 
 ### branding
 
@@ -450,7 +450,9 @@
 
 - [`apply-typography-hierarchy`](./skills/design/graphic/skills/apply-typography-hierarchy/) — Use when designing a typographic system for a document, website, or brand that needs clear visual hierarchy and readable body text
 - [`design-color-system`](./skills/design/graphic/skills/design-color-system/) — Use when building a brand or product color system with semantic roles, accessible palette, and usage rules
+- [`design-display-banner`](./skills/design/graphic/skills/design-display-banner/) — Use when designing banners — social media covers and posts, display ads, website hero banners, email headers, event or print banners — and they get cropped on some placements, carry too much text, have weak contrast or several competing calls to action, or must be produced in many sizes consistently.
 - [`design-grid-system`](./skills/design/graphic/skills/design-grid-system/) — Use when establishing a grid system for print, web, or mobile layouts to create visual order, alignment, and scalable composition rules
+- [`design-presentation-deck`](./skills/design/graphic/skills/design-presentation-deck/) — Use when creating a slide deck — investor pitch, sales pitch, product demo, quarterly business review, all-hands, conference talk, workshop — and slides are dense with bullets, follow no clear story structure, use charts that don't make a point, or look inconsistent.
 
 ### motion
 
