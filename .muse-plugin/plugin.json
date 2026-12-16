@@ -3816,6 +3816,11 @@
         "enabledDefault": true
       },
       {
+        "id": "audit-backlink-source-quality",
+        "path": "skills/marketing/seo/skills/audit-backlink-source-quality/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "audit-balance-sheet-debt-risk",
         "path": "skills/finance/investing/skills/audit-balance-sheet-debt-risk/SKILL.md",
         "enabledDefault": true
@@ -3928,6 +3933,16 @@
       {
         "id": "audit-documentation-drift",
         "path": "skills/engineering/documentation/skills/audit-documentation-drift/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "audit-ecommerce-product-page",
+        "path": "skills/marketing/growth/skills/audit-ecommerce-product-page/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "audit-email-deliverability",
+        "path": "skills/marketing/content/skills/audit-email-deliverability/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -5376,6 +5391,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-creative-campaign-concept",
+        "path": "skills/marketing/content/skills/design-creative-campaign-concept/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-creator-persona",
         "path": "skills/marketing/social-media/skills/design-creator-persona/SKILL.md",
         "enabledDefault": true
@@ -5553,6 +5573,11 @@
       {
         "id": "design-discipline-specific-critical-thinking-task",
         "path": "skills/education/teaching/skills/design-discipline-specific-critical-thinking-task/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-discount-price-display",
+        "path": "skills/marketing/growth/skills/design-discount-price-display/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -8021,6 +8046,11 @@
         "enabledDefault": true
       },
       {
+        "id": "optimize-ecommerce-checkout",
+        "path": "skills/marketing/growth/skills/optimize-ecommerce-checkout/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "optimize-frontend-asset-loading",
         "path": "skills/engineering/frontend/skills/optimize-frontend-asset-loading/SKILL.md",
         "enabledDefault": true
@@ -8153,6 +8183,11 @@
       {
         "id": "plan-deload",
         "path": "skills/health/fitness/skills/plan-deload/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "plan-developer-community-launch",
+        "path": "skills/marketing/growth/skills/plan-developer-community-launch/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -8293,6 +8328,11 @@
       {
         "id": "plan-vertical-slice-tasks",
         "path": "skills/engineering/project-management/skills/plan-vertical-slice-tasks/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "plan-web-analytics-migration",
+        "path": "skills/marketing/analytics/skills/plan-web-analytics-migration/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -8986,6 +9026,11 @@
         "enabledDefault": true
       },
       {
+        "id": "run-founder-led-sales",
+        "path": "skills/business/entrepreneurship/skills/run-founder-led-sales/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "run-game-day",
         "path": "skills/engineering/reliability/skills/run-game-day/SKILL.md",
         "enabledDefault": true
@@ -9193,6 +9238,11 @@
       {
         "id": "run-smoke-test",
         "path": "skills/engineering/testing/skills/run-smoke-test/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "run-social-outlier-post-analysis",
+        "path": "skills/marketing/social-media/skills/run-social-outlier-post-analysis/SKILL.md",
         "enabledDefault": true
       },
       {

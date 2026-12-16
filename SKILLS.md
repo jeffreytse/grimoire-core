@@ -1,6 +1,6 @@
 # Skills Directory
 
-1850 skills across 27 domains.
+1860 skills across 27 domains.
 
 [Install](./README.md#%EF%B8%8F-install) · [Contribute](./CONTRIBUTING.md) · [Standard](./STANDARD.md)
 
@@ -10,7 +10,7 @@
 
 - [Art (19)](#art)
 - [Automotive (16)](#automotive)
-- [Business (286)](#business)
+- [Business (287)](#business)
 - [Cooking (24)](#cooking)
 - [Design (137)](#design)
 - [Education (74)](#education)
@@ -23,7 +23,7 @@
 - [Home (16)](#home)
 - [Language (102)](#language)
 - [Law (53)](#law)
-- [Marketing (75)](#marketing)
+- [Marketing (84)](#marketing)
 - [Grimoire (29)](#grimoire)
 - [Music (26)](#music)
 - [Parenting (16)](#parenting)
@@ -108,7 +108,7 @@
 
 ---
 
-## Business (286) <a name="business"></a>
+## Business (287) <a name="business"></a>
 
 ### entrepreneurship
 
@@ -127,6 +127,7 @@
 - [`calculate-startup-unit-economics`](./skills/business/entrepreneurship/skills/calculate-startup-unit-economics/) — Use when computing or auditing a business's unit-level profitability including CAC, LTV, payback period, and contribution margin
 - [`design-go-to-market-strategy`](./skills/business/entrepreneurship/skills/design-go-to-market-strategy/) — Use when launching a new product, entering a new market, or planning the commercialization approach for a startup or new business unit
 - [`run-customer-discovery`](./skills/business/entrepreneurship/skills/run-customer-discovery/) — Use when validating a startup idea, product hypothesis, or new feature by conducting structured interviews with target customers before building
+- [`run-founder-led-sales`](./skills/business/entrepreneurship/skills/run-founder-led-sales/) — Use when an early-stage founder must close the first paying customers personally — free users or developers love the product but nobody pays, the founder freezes or pitches too much on sales calls, deals stall on "let me think about it," or the team is about to hire a salesperson before any repeatable sales motion exists.
 - [`write-business-plan`](./skills/business/entrepreneurship/skills/write-business-plan/) — Use when creating a business plan for a startup, new venture, loan application, or investor pitch requiring a formal written document
 
 ### hr
@@ -1899,7 +1900,7 @@
 
 ---
 
-## Marketing (75) <a name="marketing"></a>
+## Marketing (84) <a name="marketing"></a>
 
 ### analytics
 
@@ -1908,12 +1909,15 @@
 - [`design-event-tracking-plan`](./skills/marketing/analytics/skills/design-event-tracking-plan/) — Use when setting up or cleaning up product and marketing analytics — deciding which events and properties to track, naming them consistently, defining UTM conventions, or fixing a setup where event names are inconsistent, dashboards disagree, the same source appears under several spellings, or nobody trusts the numbers enough to make decisions.
 - [`design-marketing-attribution-model`](./skills/marketing/analytics/skills/design-marketing-attribution-model/) — Use when selecting and implementing a marketing attribution model to understand which channels and touchpoints drive conversions
 - [`diagnose-ecommerce-sales-decline`](./skills/marketing/analytics/skills/diagnose-ecommerce-sales-decline/) — Use when online store sales (GMV or revenue) dropped or missed target and the team is about to react — discounting, buying ads, redesigning — before knowing whether the cause is fewer visitors, a lower conversion rate, or smaller orders, and in which channel, device, or category.
+- [`plan-web-analytics-migration`](./skills/marketing/analytics/skills/plan-web-analytics-migration/) — Use when replacing or consolidating a website's analytics tool — moving off Universal Analytics, GA4, Plausible, Matomo, PostHog or similar — or when several analytics scripts have piled up and the team needs to remove some without losing historical data, breaking conversion tracking, or distorting bounce and engagement metrics.
 - [`run-cohort-retention-analysis`](./skills/marketing/analytics/skills/run-cohort-retention-analysis/) — Use when a product's active-user or engagement numbers look healthy in aggregate but nobody knows whether newer users stick as well as older ones — growth may be masking churn, a launch or onboarding change needs evaluating over time, or someone asks whether retention "flattens" — and user activity data must be grouped into cohorts and read as retention curves and a cohort triangle.
 
 ### content
 
+- [`audit-email-deliverability`](./skills/marketing/content/skills/audit-email-deliverability/) — Use when marketing or lifecycle email lands in spam, opens or clicks drop suddenly, Gmail, Yahoo or Outlook start deferring or rejecting mail, bounce or complaint rates climb, or before a DNS change, new sending domain, warm-up, or switch of email service provider.
 - [`design-content-calendar`](./skills/marketing/content/skills/design-content-calendar/) — Use when planning a content publishing schedule across channels for a quarter or longer
 - [`design-content-marketing-strategy`](./skills/marketing/content/skills/design-content-marketing-strategy/) — Use when a brand publishes content without a clear plan — posts and articles go out but don't build authority, borrowed reach from ads and partners isn't connected to the brand's own content, and customers rarely create or share content about the brand — and the team needs one strategy linking expert, partner, and user content.
+- [`design-creative-campaign-concept`](./skills/marketing/content/skills/design-creative-campaign-concept/) — Use when developing or judging the central creative idea for an advertising or brand campaign — a brief needs a big idea, the team's concepts feel generic or interchangeable with competitors, ideas are really executions ("let's do an AR filter"), or several concepts must be compared and strengthened before presenting.
 - [`design-email-marketing-campaign`](./skills/marketing/content/skills/design-email-marketing-campaign/) — Use when planning or building an email marketing campaign including segmentation, sequencing, copy strategy, and performance measurement
 - [`design-lead-magnet`](./skills/marketing/content/skills/design-lead-magnet/) — Use when choosing or improving what to give away in exchange for contact details or attention — a checklist, template, guide, email course, quiz, or a free interactive tool such as a calculator, grader, or generator — or when an existing lead magnet collects emails that never turn into customers, or the team debates how hard to gate it and which form fields to ask for.
 - [`design-message-house`](./skills/marketing/content/skills/design-message-house/) — Use when marketing, sales, partners, and executives each describe the same product differently, when a launch needs one messaging source that web, deck, and partner copy can be written from, or when existing messaging reads like a feature list and customers do not see why it matters.
@@ -1929,6 +1933,7 @@
 - [`apply-stepps-word-of-mouth`](./skills/marketing/growth/skills/apply-stepps-word-of-mouth/) — Use when you want customers to talk about and share a product, campaign, content, or event — word of mouth, social sharing, referrals, buzz — and current efforts rely on ad spend or hoping something "goes viral," without designing the reasons people would actually share.
 - [`apply-stp-segmentation`](./skills/marketing/growth/skills/apply-stp-segmentation/) — Use when a product or campaign is aimed at "everyone," marketing spend is spread thin, or messages fail to land — and the team needs to split the market into meaningful segments, choose which to serve, and position the offer for them before deciding channels, content, or pricing.
 - [`audit-acquisition-channel`](./skills/marketing/growth/skills/audit-acquisition-channel/) — Use when deciding whether to scale, keep testing, or kill a specific customer acquisition channel (paid search, paid social, outbound sales, partners, events, content, referrals), when a channel looks cheap on CAC but its customers seem to churn, or when budget must be reallocated across channels.
+- [`audit-ecommerce-product-page`](./skills/marketing/growth/skills/audit-ecommerce-product-page/) — Use when reviewing or designing an online store's product detail page — visitors view the product but rarely add to cart, the page lists every variant in one grid, sold-out options are hidden, copy piles up many claims, or the team wants a prioritized, evidence-backed list of merchandising fixes.
 - [`calculate-cac-ltv`](./skills/marketing/growth/skills/calculate-cac-ltv/) — Use when calculating customer acquisition cost and lifetime value to evaluate channel efficiency or business health
 - [`design-buying-journey-enablement`](./skills/marketing/growth/skills/design-buying-journey-enablement/) — Use when B2B deals stall between stages (often after the demo or at finance sign-off), when sales has a large library of assets but nobody knows which to use when, or when partners and resellers sell with material written for the direct sales team.
 - [`design-co-marketing-partnership`](./skills/marketing/growth/skills/design-co-marketing-partnership/) — Use when planning joint marketing with another company — choosing integration, content, webinar, newsletter-swap, or bundle partners; judging whether a much larger or smaller partner is worth it; or agreeing who does what and how leads are shared — especially after past partner campaigns produced uneven effort, disputes over leads, or no measurable result.
@@ -1936,6 +1941,7 @@
 - [`design-customer-loyalty-program`](./skills/marketing/growth/skills/design-customer-loyalty-program/) — Use when designing or fixing a membership, points, or rewards program — customers buy once and disappear, repeat purchase and cross-category buying are low, or an existing program costs a lot in discounts without changing behavior — and the business wants members who buy more often, try more categories, and recommend the brand.
 - [`design-customer-success-program`](./skills/marketing/growth/skills/design-customer-success-program/) — Use when customers sign up or buy but then go quiet, renewals and repeat purchases surprise you, and the team only hears from customers when something breaks — and the business needs to proactively help customers reach their goals, spot risk early, and turn the best customers into advocates.
 - [`design-data-enrichment-waterfall`](./skills/marketing/growth/skills/design-data-enrichment-waterfall/) — Use when enriching or refreshing a list of people or accounts — work emails, titles, firmographics, headcount, funding — from several third-party data providers, or when CRM records have gone stale and you need to fill gaps without paying for duplicate lookups, guessing values, or overwriting good data with bad.
+- [`design-discount-price-display`](./skills/marketing/growth/skills/design-discount-price-display/) — Use when deciding how to word, size or show a sale price, markdown, coupon or "spend X get Y" offer — choosing amount-off versus percent-off, how deep to discount, how to show the was/now price, whether to add a countdown or stock limit, or checking that a "was" price is legally genuine.
 - [`design-experiential-marketing`](./skills/marketing/growth/skills/design-experiential-marketing/) — Use when a brand competes on features and price alone, campaigns are informative but forgettable, and the team wants customers to feel, sense, and remember the brand — through immersive experiences, emotional campaigns, and moments that connect people — rather than through more product claims.
 - [`design-growth-loop`](./skills/marketing/growth/skills/design-growth-loop/) — Use when user growth depends on ever-rising ad spend or one-off pushes and stalls when they stop — and the team needs a growth engine where each cohort of users brings in the next, instead of a linear acquisition funnel.
 - [`design-in-app-paywall`](./skills/marketing/growth/skills/design-in-app-paywall/) — Use when designing or fixing the in-product moments that ask free or trial users to pay — feature-gate screens, usage-limit prompts, trial-expiry screens, upgrade modals, or mobile subscription paywalls — especially when upgrade rates are low, prompts appear before users have seen value, or users complain about nagging.
@@ -1952,7 +1958,9 @@
 - [`design-subscription-cancellation-flow`](./skills/marketing/growth/skills/design-subscription-cancellation-flow/) — Use when building or revising the in-product cancellation path for a subscription — adding an exit survey, deciding which save offer (pause, downgrade, discount, help) to show for which reason, or fixing a flow that either lets avoidable cancellations through with no learning or traps customers in a maze that breeds complaints and chargebacks.
 - [`design-website-popup`](./skills/marketing/growth/skills/design-website-popup/) — Use when adding or fixing website popups, modals, slide-ins, sticky bars, or announcement banners for email capture, discounts, lead magnets, or exit intent — deciding the trigger, timing, frequency, and mobile behavior, or when a popup hurts bounce rate, annoys visitors, or risks search penalties and privacy-law problems.
 - [`diagnose-customer-churn`](./skills/marketing/growth/skills/diagnose-customer-churn/) — Use when churn, cancellations, or renewal rates have worsened and the team is about to launch a retention program, discount, or win-back campaign without knowing why customers leave — or when customers are going quiet and nobody can say whether the cause is onboarding, fit, product value, or something on the customer's side.
+- [`optimize-ecommerce-checkout`](./skills/marketing/growth/skills/optimize-ecommerce-checkout/) — Use when reviewing or redesigning an online store's cart, checkout or payment step — shoppers abandon at checkout, an account is required before paying, the form has many fields, shipping or tax appears only at the last click, a promo-code box is always visible, or mobile payment completion is low.
 - [`optimize-signup-flow`](./skills/marketing/growth/skills/optimize-signup-flow/) — Use when people start but do not finish creating an account or starting a trial — too many fields, required phone or company details, a credit-card requirement, a forced email-verification wall, confusing password rules, missing single sign-on, or a multi-step registration with heavy drop-off — or when designing a new signup or waitlist flow.
+- [`plan-developer-community-launch`](./skills/marketing/growth/skills/plan-developer-community-launch/) — Use when launching a developer tool, open-source project or technical product on Hacker News (Show HN), Product Hunt, Reddit or niche developer communities — especially when the draft post reads like marketing copy, the team hopes to "go viral," is tempted to rally upvotes, or is unsure whether the product is ready for a public launch.
 - [`plan-phased-launch-campaign`](./skills/marketing/growth/skills/plan-phased-launch-campaign/) — Use when planning the marketing side of a product or major feature launch — deciding whether to go through private beta, waitlist, early access, and a public launch day, which owned, rented, and borrowed channels to use at each phase, whether a launch platform such as Product Hunt is worth it, and how to keep momentum after launch day — especially when the plan is one big announcement to an audience that does not exist yet.
 - [`prevent-involuntary-churn`](./skills/marketing/growth/skills/prevent-involuntary-churn/) — Use when subscribers are lost because payments fail rather than because they chose to leave — expired or replaced cards, insufficient funds, issuer declines, or authentication (3-D Secure / SCA) challenges — or when a subscription business has no card-expiry warnings, retry schedule, dunning emails, or grace period.
 - [`run-ab-test`](./skills/marketing/growth/skills/run-ab-test/) — Use when designing and executing an A/B test on a webpage, email, app, or ad to validate a conversion or engagement hypothesis
@@ -1972,6 +1980,7 @@
 
 ### seo
 
+- [`audit-backlink-source-quality`](./skills/marketing/seo/skills/audit-backlink-source-quality/) — Use when deciding whether to submit a site to a directory, awesome list, launch site or guest-post outlet, when someone offers a paid or "high-DA" backlink, when a bought backlink list needs vetting, or when reviewing a site's own backlink profile for patterns that look like link spam.
 - [`audit-on-page-seo`](./skills/marketing/seo/skills/audit-on-page-seo/) — Use when auditing a webpage's on-page SEO factors to identify ranking gaps and technical issues
 - [`design-keyword-strategy`](./skills/marketing/seo/skills/design-keyword-strategy/) — Use when building a keyword strategy for a new site, content campaign, or product launch
 - [`design-link-building-strategy`](./skills/marketing/seo/skills/design-link-building-strategy/) — Use when designing a sustainable link acquisition strategy to improve domain authority and organic search rankings through ethical content-driven outreach.
@@ -1993,6 +2002,7 @@
 - [`design-social-media-strategy`](./skills/marketing/social-media/skills/design-social-media-strategy/) — Use when building or auditing a social media strategy including platform selection, content mix, posting cadence, and KPIs
 - [`optimize-social-post-keywords`](./skills/marketing/social-media/skills/optimize-social-post-keywords/) — Use when posting on a platform where users search inside the app — Xiaohongshu, Douyin, TikTok, YouTube, Pinterest, Instagram — and posts get little search traffic because titles, text, covers, and tags don't contain the words your audience actually types.
 - [`run-influencer-campaign`](./skills/marketing/social-media/skills/run-influencer-campaign/) — Use when planning, executing, or evaluating an influencer marketing campaign including creator selection, brief creation, and performance measurement
+- [`run-social-outlier-post-analysis`](./skills/marketing/social-media/skills/run-social-outlier-post-analysis/) — Use when researching which social posts, videos, reels, shorts or threads from a creator, competitor or your own account actually overperformed, building a swipe file of hooks and formats, or explaining why some content took off — especially when the team is ranking posts by raw views and accounts of different sizes are being compared directly.
 
 ---
 
