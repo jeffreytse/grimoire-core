@@ -1,6 +1,6 @@
 # Skills Directory
 
-1731 skills across 27 domains.
+1748 skills across 27 domains.
 
 [Install](./README.md#%EF%B8%8F-install) · [Contribute](./CONTRIBUTING.md) · [Standard](./STANDARD.md)
 
@@ -8,18 +8,18 @@
 
 ## Domains
 
-- [Art (18)](#art)
+- [Art (19)](#art)
 - [Automotive (16)](#automotive)
 - [Business (286)](#business)
 - [Cooking (24)](#cooking)
-- [Design (88)](#design)
+- [Design (93)](#design)
 - [Education (74)](#education)
 - [Engineering (521)](#engineering)
 - [Environment (17)](#environment)
 - [Fashion (16)](#fashion)
 - [Film (16)](#film)
-- [Finance (49)](#finance)
-- [Health (52)](#health)
+- [Finance (51)](#finance)
+- [Health (53)](#health)
 - [Home (16)](#home)
 - [Language (102)](#language)
 - [Law (53)](#law)
@@ -30,15 +30,15 @@
 - [Pets (16)](#pets)
 - [Photography (27)](#photography)
 - [Productivity (33)](#productivity)
-- [Psychology (78)](#psychology)
+- [Psychology (79)](#psychology)
 - [Science (52)](#science)
 - [Sports (46)](#sports)
 - [Travel (16)](#travel)
-- [Writing (34)](#writing)
+- [Writing (41)](#writing)
 
 ---
 
-## Art (18) <a name="art"></a>
+## Art (19) <a name="art"></a>
 
 ### color-theory
 
@@ -48,6 +48,7 @@
 ### digital-art
 
 - [`design-digital-art-workflow`](./skills/art/digital-art/skills/design-digital-art-workflow/) — Use when establishing or optimizing a professional digital painting or illustration workflow across hardware, software, and file management systems
+- [`design-generative-art-system`](./skills/art/digital-art/skills/design-generative-art-system/) — Use when creating algorithmic or generative art in code (p5.js, Processing, three.js, shaders, Python) and outputs look like random noise, can't be reproduced after you find a good one, have no controls to explore variations, or the code is a pattern from a tutorial rather than an expression of an idea.
 
 ### drawing
 
@@ -455,7 +456,7 @@
 
 ---
 
-## Design (88) <a name="design"></a>
+## Design (93) <a name="design"></a>
 
 ### branding
 
@@ -473,6 +474,7 @@
 - [`design-display-banner`](./skills/design/graphic/skills/design-display-banner/) — Use when designing banners — social media covers and posts, display ads, website hero banners, email headers, event or print banners — and they get cropped on some placements, carry too much text, have weak contrast or several competing calls to action, or must be produced in many sizes consistently.
 - [`design-grid-system`](./skills/design/graphic/skills/design-grid-system/) — Use when establishing a grid system for print, web, or mobile layouts to create visual order, alignment, and scalable composition rules
 - [`design-presentation-deck`](./skills/design/graphic/skills/design-presentation-deck/) — Use when creating a slide deck — investor pitch, sales pitch, product demo, quarterly business review, all-hands, conference talk, workshop — and slides are dense with bullets, follow no clear story structure, use charts that don't make a point, or look inconsistent.
+- [`review-rendered-slide-deck`](./skills/design/graphic/skills/review-rendered-slide-deck/) — Use when a slide deck has been generated or heavily edited — by an AI agent, a script, or from a template — and is about to be sent or presented, but nobody has looked at the rendered slides, so overflowing text, overlapping shapes, leftover placeholder text, inconsistent title positions, low-contrast elements, or substituted fonts may reach the audience.
 
 ### motion
 
@@ -485,6 +487,7 @@
 - [`apply-design-thinking`](./skills/design/product/skills/apply-design-thinking/) — Use when solving a complex, human-centered problem where the right solution is unknown — to move through structured phases of deep user empathy, problem reframing, divergent ideation, and rapid prototype testing before committing to a solution.
 - [`apply-user-needs-triangulation`](./skills/design/product/skills/apply-user-needs-triangulation/) — Use when trying to understand what users really need — for content, a product, or a service — and the team relies on a single source (only analytics, only comments, only a survey, or only internal opinion), so conclusions keep proving wrong or explain what users do but not why.
 - [`audit-accessibility`](./skills/design/product/skills/audit-accessibility/) — Use when auditing a product or component for accessibility compliance or when preparing for WCAG 2.1 AA certification
+- [`design-customer-survey`](./skills/design/product/skills/design-customer-survey/) — Use when someone is about to send a customer or market survey — or has drafted one — and needs to know whether a survey can answer the question at all, who to sample, and how to word and test questions so the results are not biased or unusable.
 - [`run-user-interview`](./skills/design/product/skills/run-user-interview/) — Use when conducting one-on-one sessions with users to understand their goals, behaviors, mental models, and pain points — before designing a solution or after encountering an unexplained usage pattern.
 - [`design-user-persona`](./skills/design/product/skills/design-user-persona/) — Use when distilling user research data into 2–4 archetypal user profiles to give the team a shared, evidence-grounded reference for design and product decisions.
 - [`design-information-architecture-product`](./skills/design/product/skills/design-information-architecture-product/) — Use when structuring content, navigation, or feature hierarchies for a product so users can find information predictably and efficiently
@@ -494,6 +497,8 @@
 - [`run-design-sprint`](./skills/design/product/skills/run-design-sprint/) — Use when a product team needs to answer a critical design or business question through rapid prototyping and user testing in one week
 - [`run-heuristic-evaluation`](./skills/design/product/skills/run-heuristic-evaluation/) — Use when conducting a usability review of an interface to identify usability problems without running user tests, using Nielsen's 10 heuristics as the evaluation framework.
 - [`run-usability-testing`](./skills/design/product/skills/run-usability-testing/) — Use when planning or conducting usability tests to identify UI friction, task completion failures, or navigation problems with real users
+- [`write-concept-storyboard`](./skills/design/product/skills/write-concept-storyboard/) — Use when a product concept needs to be communicated or tested as a user story before anything is built — aligning stakeholders, framing a concept review or pitch, or putting an idea in front of users — and slides of features fail to convey why the user would care.
+- [`write-proto-persona`](./skills/design/product/skills/write-proto-persona/) — Use when a team needs a shared picture of its target user to start designing or prioritizing, but has little or no research yet — and wants to write down its current assumptions about that user explicitly so they can be tested, instead of each person designing for a different imagined customer.
 - [`write-research-synthesis`](./skills/design/product/skills/write-research-synthesis/) — Use after completing user research sessions — to organize raw notes, identify behavioral patterns, and extract actionable insight statements the team can act on.
 - [`write-design-system-token`](./skills/design/product/skills/write-design-system-token/) — Use when defining, naming, or documenting design tokens for a design system to ensure consistent visual decisions across platforms
 - [`apply-peak-end-experience-design`](./skills/design/product/skills/apply-peak-end-experience-design/) — Use when designing a customer, patient, or user experience with multiple sequential moments — a service journey, a medical procedure, a product onboarding flow, an event — to deliberately design the most intense moment and the final moment
@@ -529,6 +534,7 @@
 - [`design-touch-interactions`](./skills/design/ui-ux/skills/design-touch-interactions/) — Use when designing or reviewing touch UI for phones and tablets — buttons, list rows, swipe actions, drag, gestures — and taps are missed, gestures conflict with the system or each other, presses give no feedback, or controls sit under the notch or gesture bar.
 - [`design-visual-hierarchy`](./skills/design/ui-ux/skills/design-visual-hierarchy/) — Use when designing any screen layout — to arrange elements so the eye naturally travels from most to least important, reducing the cognitive effort required to parse the page.
 - [`design-visual-style-direction`](./skills/design/ui-ux/skills/design-visual-style-direction/) — Use when starting the visual design of a product, site, or feature — or when an existing UI mixes styles (flat beside skeuomorphic, glass beside brutalist, random shadows and radii) — and you need to choose one style that fits the product type and audience, then apply it consistently through effects, elevation, and density.
+- [`prevent-generic-ai-ui-aesthetic`](./skills/design/ui-ux/skills/prevent-generic-ai-ui-aesthetic/) — Use when an AI agent (or a rushed designer) is building a new page, landing site, or UI from a brief that leaves the visual direction open, and the result keeps converging on the same templated look — cream background with a serif and terracotta accent, identical rounded cards with soft grey shadows, ALL-CAPS eyebrow labels, gradient washes, 01/02/03 markers, fade-up on every section — so the design reads as generated rather than made for this subject.
 - [`review-ui-before-delivery`](./skills/design/ui-ux/skills/review-ui-before-delivery/) — Use when a UI screen, component, or app — built by a person or an AI coding agent — is about to be handed off, merged, or shipped, and nobody has run a final pass on small screens, dark mode, large text, reduced motion, touch targets, states, and accessibility, so obvious polish and accessibility defects reach users.
 - [`run-usability-test`](./skills/design/ui-ux/skills/run-usability-test/) — Use when validating a UI design, prototype, or live product with real users to find usability problems before or after launch
 - [`write-design-brief`](./skills/design/ui-ux/skills/write-design-brief/) — Use when starting a design project, commissioning design work, or aligning stakeholders before any visual design begins
@@ -1335,7 +1341,7 @@
 
 ---
 
-## Finance (135) <a name="finance"></a>
+## Finance (137) <a name="finance"></a>
 
 ### accounting
 
@@ -1348,6 +1354,7 @@
 
 ### corporate
 
+- [`apply-spreadsheet-modeling-standards`](./skills/finance/corporate/skills/apply-spreadsheet-modeling-standards/) — Use when building or editing any spreadsheet that calculates — budget, forecast, pricing model, capacity plan, commission calculator, operating model — especially when an AI agent or script generates it, and the workbook has hardcoded results pasted where formulas belong, numbers typed inside formulas, unlabeled assumptions, inconsistent formulas across periods, #REF! or #DIV/0! errors, or no way to tell inputs from calculations.
 - [`apply-zero-based-budgeting`](./skills/finance/corporate/skills/apply-zero-based-budgeting/) — Use when restructuring a business's cost base during a turnaround, margin-improvement initiative, or annual budget cycle — building every expense line from a zero baseline and requiring explicit justification, rather than incrementally adjusting last year's budget forward.
 - [`calculate-corporate-unit-economics`](./skills/finance/corporate/skills/calculate-corporate-unit-economics/) — Use when evaluating the profitability and scalability of a business model at the per-customer or per-transaction level
 - [`calculate-customer-lifetime-value`](./skills/finance/corporate/skills/calculate-customer-lifetime-value/) — Use when calculating how much a customer is worth, pricing acquisition costs, or evaluating unit economics — e.g., "what's our LTV?", "how much can we spend to acquire a customer?", "LTV:CAC ratio?", "what's our payback period?"
@@ -1459,6 +1466,7 @@
 - [`design-risk-parity-portfolio`](./skills/finance/investing/skills/design-risk-parity-portfolio/) — Use when constructing a portfolio intended to perform reasonably across different economic environments — allocating by balanced risk contribution across asset classes suited to growth-up, growth-down, inflation-up, and inflation-down regimes, rather than by capital allocation alone or a single static stock-bond split.
 - [`design-tax-loss-harvesting-plan`](./skills/finance/investing/skills/design-tax-loss-harvesting-plan/) — Use when reducing capital gains taxes in a taxable brokerage account — e.g., "what is tax-loss harvesting?", "how do I harvest losses?", "when should I TLH?", "wash sale rule?"
 - [`audit-alternative-investments`](./skills/finance/investing/skills/audit-alternative-investments/) — Use when considering investments outside stocks and bonds — e.g., "should I invest in private equity?", "is crypto a good portfolio diversifier?", "how do REITs compare to direct real estate?", "what about commodities?"
+- [`review-economic-release-surprise`](./skills/finance/investing/skills/review-economic-release-surprise/) — Use when a macroeconomic data release — payrolls, GDP, retail sales, CPI, PMI — comes in above or below consensus and you need to judge whether the surprise is real signal or within normal revision and sampling noise before changing a forecast, position, or narrative.
 
 ### personal-finance
 
@@ -1489,7 +1497,7 @@
 
 ---
 
-## Health (52) <a name="health"></a>
+## Health (53) <a name="health"></a>
 
 ### fitness
 
@@ -1510,6 +1518,7 @@
 ### medicine
 
 - [`design-differential-diagnosis`](./skills/health/medicine/skills/design-differential-diagnosis/) — Use when generating and systematically ranking the possible diagnoses for a patient's presenting symptoms and clinical findings
+- [`triage-drug-safety-signal`](./skills/health/medicine/skills/triage-drug-safety-signal/) — Use when a suspected adverse reaction to a marketed drug, device, or supplement surfaces — from case reports, spontaneous-report databases such as FAERS, social media, or a clinician's observation — and someone must decide whether it is a new signal worth escalating, an already-labelled effect, or noise.
 - [`write-clinical-note-soap`](./skills/health/medicine/skills/write-clinical-note-soap/) — Use when documenting a patient encounter in a structured clinical note format for medical records, communication, or billing
 
 ### mental-health
@@ -2128,7 +2137,7 @@
 
 ---
 
-## Psychology (78) <a name="psychology"></a>
+## Psychology (79) <a name="psychology"></a>
 
 ### behavioral
 
@@ -2175,6 +2184,7 @@
 - [`apply-illusory-correlation-correction`](./skills/psychology/cognitive/skills/apply-illusory-correlation-correction/) — Use when a claimed pattern linking two variables — a minority group and rare bad behavior, a distinctive event and an outcome, a superstition and a result — rests on memorable anecdotes rather than counted base rates; check the actual joint frequency of both variables across all four combinations (present/present, present/absent, absent/present, absent/absent) before accepting the correlation, since distinctive co-occurrences are disproportionately memorable and produce a perceived correlation stronger than, or absent from, the real data.
 - [`apply-integrative-thinking`](./skills/psychology/cognitive/skills/apply-integrative-thinking/) — Use when a decision or disagreement has been framed as either/or — right versus wrong, option A versus option B, my way versus yours — and you need to hold both sides, see what each gets right, accept the gray area, and build a better option or a workable balance.
 - [`apply-internal-cause-analysis`](./skills/psychology/cognitive/skills/apply-internal-cause-analysis/) — Use when a person, team, or organization explains a setback mainly by outside factors — the market, the boss, bad luck, competitors — and needs to separate external conditions from the internal causes it controls, so effort goes into changes it can actually make.
+- [`apply-ladder-of-inference`](./skills/psychology/cognitive/skills/apply-ladder-of-inference/) — Use when you or someone else has jumped from a small observation to a strong conclusion and action — "she ignored my email so she doesn't respect me", "the team missed the deadline so they're not committed", a heated disagreement where each side is sure of the other's motives — and you need to slow down and trace the reasoning back to the observable data before acting.
 - [`apply-lateral-reading`](./skills/psychology/cognitive/skills/apply-lateral-reading/) — Use when deciding whether to trust an unfamiliar website, article, social media post, report, or expert — especially one that looks official or confirms what you already think — and you would otherwise judge it by reading the page itself, its design, logo, or "About" section.
 - [`apply-logotherapy`](./skills/psychology/cognitive/skills/apply-logotherapy/) — Use when someone is struggling to find meaning or purpose — especially when facing difficult circumstances, loss, or suffering that can't be removed or fixed directly — to help them identify meaning through one of three routes (work/achievement, love/relationships, or the attitude chosen toward unavoidable suffering) rather than assuming meaning can only come from pleasure or from removing the difficulty itself.
 - [`apply-mental-models-framework`](./skills/psychology/cognitive/skills/apply-mental-models-framework/) — Use when applying mental models (first principles, inversion, second-order thinking, probabilistic thinking) to improve decision-making and avoid cognitive bias
@@ -2396,7 +2406,7 @@
 
 ---
 
-## Writing (34) <a name="writing"></a>
+## Writing (41) <a name="writing"></a>
 
 ### academic
 
@@ -2413,9 +2423,12 @@
 - [`apply-aida`](./skills/writing/copywriting/skills/apply-aida/) — Use when structuring persuasive copy for emails, ads, sales pages, or any communication designed to move a reader to action
 - [`apply-benefit-laddering`](./skills/writing/copywriting/skills/apply-benefit-laddering/) — Use when writing selling points for a product page, live-stream script, ad, or sales pitch and the copy either lists dry specs ("seedless, 12% sugar") or makes empty claims ("the best melon") — and you need to climb from concrete facts to benefits, advantages, proof, and emotional meaning so buyers both believe it and want it.
 - [`apply-needs-hierarchy-diagnostic`](./skills/writing/copywriting/skills/apply-needs-hierarchy-diagnostic/) — Use when crafting a message, product appeal, or pitch aimed at an aspirational need level — esteem, status, self-actualization — to check whether the target audience's more basic needs (financial security, safety, belonging) are actually met in this context right now, since an unmet basic need makes a higher-level appeal underperform regardless of craft quality.
+- [`apply-schwartz-awareness-levels`](./skills/writing/copywriting/skills/apply-schwartz-awareness-levels/) — Use when deciding how to open an ad, landing page, email, or sales letter for a particular audience — cold versus warm traffic, a new category nobody searches for, or a crowded market where every competitor makes the same claim — and copy that works for one audience falls flat for another because it sells too early or explains too much.
 - [`design-landing-page-copy`](./skills/writing/copywriting/skills/design-landing-page-copy/) — Use when writing or critiquing copy for a marketing landing page, product page, or conversion-focused web page
+- [`review-copy-with-seven-sweeps`](./skills/writing/copywriting/skills/review-copy-with-seven-sweeps/) — Use when editing existing persuasive copy — a landing page, sales page, ad, email, or pricing page — that is grammatically fine but vague, generic, feature-heavy, unproven, or full of corporate or AI-sounding filler, and it needs to be sharpened without rewriting it from scratch or losing the author's voice.
 - [`write-case-study`](./skills/writing/copywriting/skills/write-case-study/) — Use when writing a B2B case study to demonstrate customer success, build social proof, or support sales enablement with a compelling narrative.
 - [`write-email-subject-line`](./skills/writing/copywriting/skills/write-email-subject-line/) — Use when writing email subject lines for marketing campaigns, newsletters, or transactional emails where open rate and deliverability matter.
+- [`write-unique-mechanism`](./skills/writing/copywriting/skills/write-unique-mechanism/) — Use when buyers have already tried other solutions and stopped believing claims in the category, competitors make the same promise in the same words, or copy needs to explain why this product or method works when earlier attempts failed — in ads, landing pages, sales letters, or sales narratives.
 - [`write-value-proposition`](./skills/writing/copywriting/skills/write-value-proposition/) — Use when crafting a positioning statement, product tagline, or core value proposition for a product or service
 
 ### creative
@@ -2443,6 +2456,10 @@
 - [`design-documentation-architecture`](./skills/writing/technical/skills/design-documentation-architecture/) — Use when planning the overall structure and information architecture of a documentation system for a product, API, or software project
 - [`apply-ai-writing-tell-removal`](./skills/writing/technical/skills/apply-ai-writing-tell-removal/) — Use when editing AI-generated or AI-assisted prose before it's published — check for and remove recurring stylistic tells (false-contrast constructions, compulsive rule-of-three listing, excessive em-dashes, hedge-stacking, unearned grandiosity) that read as generated rather than written.
 - [`design-documentation-structure`](./skills/writing/technical/skills/design-documentation-structure/) — Use when organizing or reorganizing documentation for a project, product, or knowledge base
+- [`review-draft-copyedit`](./skills/writing/technical/skills/review-draft-copyedit/) — Use when asked to proofread, check grammar, or "polish" someone's draft (email, memo, doc, post, proposal) and the temptation is to rewrite it wholesale — the author needs specific, located fixes for grammar, logic, and flow errors that keep their voice, ranked so the few changes that matter most come first.
+- [`run-document-coauthoring-session`](./skills/writing/technical/skills/run-document-coauthoring-session/) — Use when helping someone draft a substantial document — design doc, decision doc, proposal, PRD, RFC, spec — with an AI assistant or a writing partner, and the usual approach of asking for a full draft up front produces generic filler, misses context only the author has, and needs to be rewritten section by section anyway.
+- [`run-document-fresh-reader-test`](./skills/writing/technical/skills/run-document-fresh-reader-test/) — Use when a design doc, proposal, spec, runbook, or announcement is about to be shared and its authors (human or AI) have so much shared context that they can no longer see what a newcomer would misread — undefined terms, missing rationale, contradictions, or answers that exist only in the authors' heads.
 - [`write-api-docs`](./skills/writing/technical/skills/write-api-docs/) — Use when writing or improving API reference documentation, endpoint descriptions, or OpenAPI specifications
 - [`write-api-documentation`](./skills/writing/technical/skills/write-api-documentation/) — Use when writing or reviewing API reference documentation, endpoint descriptions, or developer-facing SDK documentation
+- [`write-knowledge-base-entry`](./skills/writing/technical/skills/write-knowledge-base-entry/) — Use when a useful answer, decision, fix, or procedure has just emerged in a chat thread, call, support ticket, or AI session and will otherwise be lost — so it needs to be captured as a findable, typed, linked page (how-to, FAQ, decision record, reference, or learning) in the team wiki or docs.
 - [`write-readme`](./skills/writing/technical/skills/write-readme/) — Use when creating or improving a README file for a software project or open-source repository

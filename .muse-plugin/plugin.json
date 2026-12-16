@@ -1956,6 +1956,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-ladder-of-inference",
+        "path": "skills/psychology/cognitive/skills/apply-ladder-of-inference/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-laminated-dough-technique",
         "path": "skills/cooking/baking/skills/apply-laminated-dough-technique/SKILL.md",
         "enabledDefault": true
@@ -2886,6 +2891,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-schwartz-awareness-levels",
+        "path": "skills/writing/copywriting/skills/apply-schwartz-awareness-levels/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-scuttlebutt-research",
         "path": "skills/finance/investing/skills/apply-scuttlebutt-research/SKILL.md",
         "enabledDefault": true
@@ -3138,6 +3148,11 @@
       {
         "id": "apply-sport-specific-conditioning",
         "path": "skills/sports/training/skills/apply-sport-specific-conditioning/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-spreadsheet-modeling-standards",
+        "path": "skills/finance/corporate/skills/apply-spreadsheet-modeling-standards/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -5196,6 +5211,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-customer-survey",
+        "path": "skills/design/product/skills/design-customer-survey/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-cybersecurity-governance-program",
         "path": "skills/engineering/security/skills/design-cybersecurity-governance-program/SKILL.md",
         "enabledDefault": true
@@ -5653,6 +5673,11 @@
       {
         "id": "design-gdpr-compliance-program",
         "path": "skills/law/privacy/skills/design-gdpr-compliance-program/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-generative-art-system",
+        "path": "skills/art/digital-art/skills/design-generative-art-system/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -7916,6 +7941,11 @@
         "enabledDefault": true
       },
       {
+        "id": "prevent-generic-ai-ui-aesthetic",
+        "path": "skills/design/ui-ux/skills/prevent-generic-ai-ui-aesthetic/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "prevent-gestational-diabetes",
         "path": "skills/health/pregnancy/skills/prevent-gestational-diabetes/SKILL.md",
         "enabledDefault": true
@@ -8096,6 +8126,21 @@
         "enabledDefault": true
       },
       {
+        "id": "review-copy-with-seven-sweeps",
+        "path": "skills/writing/copywriting/skills/review-copy-with-seven-sweeps/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "review-draft-copyedit",
+        "path": "skills/writing/technical/skills/review-draft-copyedit/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "review-economic-release-surprise",
+        "path": "skills/finance/investing/skills/review-economic-release-surprise/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "review-employment-contract",
         "path": "skills/law/contracts/skills/review-employment-contract/SKILL.md",
         "enabledDefault": true
@@ -8183,6 +8228,11 @@
       {
         "id": "review-recorded-speech",
         "path": "skills/language/communication/skills/review-recorded-speech/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "review-rendered-slide-deck",
+        "path": "skills/design/graphic/skills/review-rendered-slide-deck/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -8413,6 +8463,16 @@
       {
         "id": "run-direct-report-onboarding",
         "path": "skills/business/leadership/skills/run-direct-report-onboarding/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "run-document-coauthoring-session",
+        "path": "skills/writing/technical/skills/run-document-coauthoring-session/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "run-document-fresh-reader-test",
+        "path": "skills/writing/technical/skills/run-document-fresh-reader-test/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -8821,6 +8881,11 @@
         "enabledDefault": true
       },
       {
+        "id": "triage-drug-safety-signal",
+        "path": "skills/health/medicine/skills/triage-drug-safety-signal/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "triage-feature-requests",
         "path": "skills/engineering/product/skills/triage-feature-requests/SKILL.md",
         "enabledDefault": true
@@ -9011,6 +9076,11 @@
         "enabledDefault": true
       },
       {
+        "id": "write-concept-storyboard",
+        "path": "skills/design/product/skills/write-concept-storyboard/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "write-contemporaneous-workplace-record",
         "path": "skills/law/employment/skills/write-contemporaneous-workplace-record/SKILL.md",
         "enabledDefault": true
@@ -9123,6 +9193,11 @@
       {
         "id": "write-job-story",
         "path": "skills/engineering/product/skills/write-job-story/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "write-knowledge-base-entry",
+        "path": "skills/writing/technical/skills/write-knowledge-base-entry/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -9263,6 +9338,11 @@
       {
         "id": "write-progress-plans-problems-update",
         "path": "skills/business/operations/skills/write-progress-plans-problems-update/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "write-proto-persona",
+        "path": "skills/design/product/skills/write-proto-persona/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -9413,6 +9493,11 @@
       {
         "id": "write-trademark-application",
         "path": "skills/law/ip/skills/write-trademark-application/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "write-unique-mechanism",
+        "path": "skills/writing/copywriting/skills/write-unique-mechanism/SKILL.md",
         "enabledDefault": true
       },
       {
