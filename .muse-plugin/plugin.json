@@ -246,6 +246,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-audit-context-building",
+        "path": "skills/engineering/security/skills/apply-audit-context-building/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-authorization-control",
         "path": "skills/engineering/security/skills/apply-authorization-control/SKILL.md",
         "enabledDefault": true
@@ -2796,6 +2801,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-sender-constrained-tokens",
+        "path": "skills/engineering/security/skills/apply-sender-constrained-tokens/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-sensory-independence",
         "path": "skills/design/ui-ux/skills/apply-sensory-independence/SKILL.md",
         "enabledDefault": true
@@ -3381,6 +3391,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-variant-analysis",
+        "path": "skills/engineering/security/skills/apply-variant-analysis/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-variant-perception-strategy",
         "path": "skills/finance/investing/skills/apply-variant-perception-strategy/SKILL.md",
         "enabledDefault": true
@@ -3491,6 +3506,11 @@
         "enabledDefault": true
       },
       {
+        "id": "audit-ai-agent-ci-workflows",
+        "path": "skills/engineering/security/skills/audit-ai-agent-ci-workflows/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "audit-alternative-investments",
         "path": "skills/finance/investing/skills/audit-alternative-investments/SKILL.md",
         "enabledDefault": true
@@ -3531,6 +3551,11 @@
         "enabledDefault": true
       },
       {
+        "id": "audit-code-ownership-risk",
+        "path": "skills/engineering/security/skills/audit-code-ownership-risk/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "audit-cognitive-tendency-checklist",
         "path": "skills/finance/investing/skills/audit-cognitive-tendency-checklist/SKILL.md",
         "enabledDefault": true
@@ -3543,6 +3568,11 @@
       {
         "id": "audit-counterparty-credit-risk",
         "path": "skills/finance/investing/skills/audit-counterparty-credit-risk/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "audit-credential-lifecycle-enforcement",
+        "path": "skills/engineering/security/skills/audit-credential-lifecycle-enforcement/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -3573,6 +3603,11 @@
       {
         "id": "audit-energy-consumption",
         "path": "skills/environment/energy/skills/audit-energy-consumption/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "audit-entry-point-control-parity",
+        "path": "skills/engineering/security/skills/audit-entry-point-control-parity/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -3701,6 +3736,11 @@
         "enabledDefault": true
       },
       {
+        "id": "audit-numeric-unit-consistency",
+        "path": "skills/engineering/security/skills/audit-numeric-unit-consistency/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "audit-on-page-seo",
         "path": "skills/marketing/seo/skills/audit-on-page-seo/SKILL.md",
         "enabledDefault": true
@@ -3751,8 +3791,18 @@
         "enabledDefault": true
       },
       {
+        "id": "audit-secret-zeroization",
+        "path": "skills/engineering/security/skills/audit-secret-zeroization/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "audit-single-points-of-failure",
         "path": "skills/business/operations/skills/audit-single-points-of-failure/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "audit-spec-to-code-compliance",
+        "path": "skills/engineering/security/skills/audit-spec-to-code-compliance/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -3928,6 +3978,11 @@
       {
         "id": "calculate-customer-lifetime-value",
         "path": "skills/finance/corporate/skills/calculate-customer-lifetime-value/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "calculate-cvss-v4-vector",
+        "path": "skills/engineering/security/skills/calculate-cvss-v4-vector/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -5366,6 +5421,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-just-in-time-privileged-access",
+        "path": "skills/engineering/security/skills/design-just-in-time-privileged-access/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-keyword-strategy",
         "path": "skills/marketing/seo/skills/design-keyword-strategy/SKILL.md",
         "enabledDefault": true
@@ -6746,6 +6806,11 @@
         "enabledDefault": true
       },
       {
+        "id": "fix-security-vulnerability",
+        "path": "skills/engineering/security/skills/fix-security-vulnerability/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "give-considerate-refusal",
         "path": "skills/language/communication/skills/give-considerate-refusal/SKILL.md",
         "enabledDefault": true
@@ -6911,6 +6976,11 @@
         "enabledDefault": true
       },
       {
+        "id": "plan-security-audit-preparation",
+        "path": "skills/engineering/security/skills/plan-security-audit-preparation/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "plan-sprint",
         "path": "skills/engineering/project-management/skills/plan-sprint/SKILL.md",
         "enabledDefault": true
@@ -6986,6 +7056,11 @@
         "enabledDefault": true
       },
       {
+        "id": "prevent-redis-unauthorized-access",
+        "path": "skills/engineering/security/skills/prevent-redis-unauthorized-access/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "prevent-redos",
         "path": "skills/engineering/security/skills/prevent-redos/SKILL.md",
         "enabledDefault": true
@@ -7003,6 +7078,11 @@
       {
         "id": "prevent-ssrf",
         "path": "skills/engineering/security/skills/prevent-ssrf/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "prevent-timing-side-channels",
+        "path": "skills/engineering/security/skills/prevent-timing-side-channels/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -7061,6 +7141,11 @@
         "enabledDefault": true
       },
       {
+        "id": "review-api-sharp-edges",
+        "path": "skills/engineering/security/skills/review-api-sharp-edges/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "review-argument-soundness",
         "path": "skills/psychology/cognitive/skills/review-argument-soundness/SKILL.md",
         "enabledDefault": true
@@ -7083,6 +7168,11 @@
       {
         "id": "review-best-practice-skill",
         "path": "skills/meta/skills/review-best-practice-skill/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "review-c-cpp-memory-safety",
+        "path": "skills/engineering/security/skills/review-c-cpp-memory-safety/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -7181,6 +7271,11 @@
         "enabledDefault": true
       },
       {
+        "id": "review-security-diff",
+        "path": "skills/engineering/security/skills/review-security-diff/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "review-session-management-security",
         "path": "skills/engineering/security/skills/review-session-management-security/SKILL.md",
         "enabledDefault": true
@@ -7193,6 +7288,11 @@
       {
         "id": "review-ui-before-delivery",
         "path": "skills/design/ui-ux/skills/review-ui-before-delivery/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "review-unsafe-rust-code",
+        "path": "skills/engineering/security/skills/review-unsafe-rust-code/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -7441,6 +7541,11 @@
         "enabledDefault": true
       },
       {
+        "id": "run-multi-phase-security-audit",
+        "path": "skills/engineering/security/skills/run-multi-phase-security-audit/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "run-one-on-one",
         "path": "skills/business/leadership/skills/run-one-on-one/SKILL.md",
         "enabledDefault": true
@@ -7596,6 +7701,11 @@
         "enabledDefault": true
       },
       {
+        "id": "run-threat-hunt",
+        "path": "skills/engineering/security/skills/run-threat-hunt/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "run-underperformance-conversation",
         "path": "skills/business/leadership/skills/run-underperformance-conversation/SKILL.md",
         "enabledDefault": true
@@ -7666,6 +7776,26 @@
         "enabledDefault": true
       },
       {
+        "id": "triage-security-alert",
+        "path": "skills/engineering/security/skills/triage-security-alert/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "triage-vulnerability-report",
+        "path": "skills/engineering/security/skills/triage-vulnerability-report/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "validate-crypto-protocol-model",
+        "path": "skills/engineering/security/skills/validate-crypto-protocol-model/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "validate-cryptographic-implementation",
+        "path": "skills/engineering/security/skills/validate-cryptographic-implementation/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "validate-external-input",
         "path": "skills/engineering/security/skills/validate-external-input/SKILL.md",
         "enabledDefault": true
@@ -7673,6 +7803,16 @@
       {
         "id": "validate-llm-output",
         "path": "skills/engineering/ai/skills/validate-llm-output/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "validate-security-finding",
+        "path": "skills/engineering/security/skills/validate-security-finding/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "validate-security-patch",
+        "path": "skills/engineering/security/skills/validate-security-patch/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -7763,6 +7903,11 @@
       {
         "id": "write-code-review-comments",
         "path": "skills/engineering/development/skills/write-code-review-comments/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "write-codebase-threat-model",
+        "path": "skills/engineering/security/skills/write-codebase-threat-model/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -7971,6 +8116,11 @@
         "enabledDefault": true
       },
       {
+        "id": "write-repository-threat-model",
+        "path": "skills/engineering/security/skills/write-repository-threat-model/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "write-research-synthesis",
         "path": "skills/design/product/skills/write-research-synthesis/SKILL.md",
         "enabledDefault": true
@@ -8016,6 +8166,11 @@
         "enabledDefault": true
       },
       {
+        "id": "write-siem-detection-rule",
+        "path": "skills/engineering/security/skills/write-siem-detection-rule/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "write-software-license-agreement",
         "path": "skills/law/contracts/skills/write-software-license-agreement/SKILL.md",
         "enabledDefault": true
@@ -8028,6 +8183,11 @@
       {
         "id": "write-sre-runbook",
         "path": "skills/engineering/reliability/skills/write-sre-runbook/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "write-static-analysis-rule",
+        "path": "skills/engineering/security/skills/write-static-analysis-rule/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -8068,6 +8228,11 @@
       {
         "id": "write-value-proposition",
         "path": "skills/writing/copywriting/skills/write-value-proposition/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "write-yara-rule",
+        "path": "skills/engineering/security/skills/write-yara-rule/SKILL.md",
         "enabledDefault": true
       }
     ]
