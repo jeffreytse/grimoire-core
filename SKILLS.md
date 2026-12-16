@@ -1,6 +1,6 @@
 # Skills Directory
 
-1455 skills across 27 domains.
+1458 skills across 27 domains.
 
 [Install](./README.md#%EF%B8%8F-install) · [Contribute](./CONTRIBUTING.md) · [Standard](./STANDARD.md)
 
@@ -14,7 +14,7 @@
 - [Cooking (24)](#cooking)
 - [Design (88)](#design)
 - [Education (30)](#education)
-- [Engineering (342)](#engineering)
+- [Engineering (345)](#engineering)
 - [Environment (17)](#environment)
 - [Fashion (16)](#fashion)
 - [Film (16)](#film)
@@ -592,7 +592,7 @@
 
 ---
 
-## Engineering (342) <a name="engineering"></a>
+## Engineering (345) <a name="engineering"></a>
 
 ### ai
 
@@ -823,10 +823,13 @@
 ### frontend
 
 - [`apply-feature-sliced-design`](./skills/engineering/frontend/skills/apply-feature-sliced-design/) — Use when a medium-to-large frontend (React, Vue, Angular, Svelte) needs a formal, team-wide architecture standard — features keep importing each other, nobody agrees where code belongs, or onboarding is slow — and simple feature folders are no longer enough.
+- [`apply-ime-composition-handling`](./skills/engineering/frontend/skills/apply-ime-composition-handling/) — Use when a web app adds custom keyboard handling to text input — Enter to send a chat message, Enter to search, Enter to add a tag, autocomplete selection — and users typing Chinese, Japanese, Korean, or other languages with an input method editor (IME) get unfinished text submitted when they press Enter to confirm a character.
 - [`design-component`](./skills/engineering/frontend/skills/design-component/) — Use when creating a new UI component, refactoring an existing one into something reusable, or reviewing a component design for composability, accessibility, and maintainability before implementation.
 - [`design-component-api`](./skills/engineering/frontend/skills/design-component-api/) — Use when designing the props interface, composition model, or public API for a reusable React or UI component
 - [`design-frontend-project-structure`](./skills/engineering/frontend/skills/design-frontend-project-structure/) — Use when starting a frontend app (React, Next.js, Vue/Nuxt, Angular, Svelte) or when an existing one has become hard to navigate — huge flat components/ and hooks/ folders, features scattered across type-based directories, unclear where API calls or state live, or barrel files slowing builds.
 - [`diagnose-frontend-bug-with-devtools`](./skills/engineering/frontend/skills/diagnose-frontend-bug-with-devtools/) — Use when a web page or front-end feature misbehaves — broken layout, JavaScript errors, failed or slow network requests, wrong state, poor performance — and debugging is happening by reading code and guessing instead of inspecting the running page in the browser's developer tools (by hand or through an AI agent with browser access).
+- [`optimize-frontend-asset-loading`](./skills/engineering/frontend/skills/optimize-frontend-asset-loading/) — Use when a web page or app shell is slow to show content or shifts while loading — large images, invisible or swapping fonts, render-blocking CSS and JavaScript, heavy third-party scripts, long lists — and Core Web Vitals (LCP, CLS, INP) need to improve through how assets are delivered.
+- [`optimize-react-performance`](./skills/engineering/frontend/skills/optimize-react-performance/) — Use when a React or Next.js app is slow — data fetched in sequential waterfalls, large client bundles from barrel imports, components re-rendering on every keystroke, hydration flicker, or heavy work blocking input — and you need to fix the highest-impact causes in order rather than sprinkling memo everywhere.
 
 ### mobile
 

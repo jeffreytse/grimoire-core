@@ -1666,6 +1666,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-ime-composition-handling",
+        "path": "skills/engineering/frontend/skills/apply-ime-composition-handling/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-immersion-technique",
         "path": "skills/language/learning/skills/apply-immersion-technique/SKILL.md",
         "enabledDefault": true
@@ -6831,8 +6836,18 @@
         "enabledDefault": true
       },
       {
+        "id": "optimize-frontend-asset-loading",
+        "path": "skills/engineering/frontend/skills/optimize-frontend-asset-loading/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "optimize-marketplace-listing",
         "path": "skills/marketing/seo/skills/optimize-marketplace-listing/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "optimize-react-performance",
+        "path": "skills/engineering/frontend/skills/optimize-react-performance/SKILL.md",
         "enabledDefault": true
       },
       {
