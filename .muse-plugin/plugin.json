@@ -4481,6 +4481,11 @@
         "enabledDefault": true
       },
       {
+        "id": "calculate-loan-amortization-schedule",
+        "path": "skills/finance/accounting/skills/calculate-loan-amortization-schedule/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "calculate-macronutrient-targets",
         "path": "skills/health/nutrition/skills/calculate-macronutrient-targets/SKILL.md",
         "enabledDefault": true
@@ -4703,6 +4708,11 @@
       {
         "id": "configure-hnsw-vector-index",
         "path": "skills/engineering/ai/skills/configure-hnsw-vector-index/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "configure-iterative-linear-solver",
+        "path": "skills/science/mathematics/skills/configure-iterative-linear-solver/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -7541,6 +7551,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-translation-termbase",
+        "path": "skills/language/translation/skills/design-translation-termbase/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-travel-emergency-fund",
         "path": "skills/travel/budgeting/skills/design-travel-emergency-fund/SKILL.md",
         "enabledDefault": true
@@ -7858,6 +7873,11 @@
       {
         "id": "diagnose-redis-latency-and-memory",
         "path": "skills/engineering/reliability/skills/diagnose-redis-latency-and-memory/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "diagnose-simulation-failure",
+        "path": "skills/science/mathematics/skills/diagnose-simulation-failure/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -8303,6 +8323,11 @@
       {
         "id": "plan-sprint",
         "path": "skills/engineering/project-management/skills/plan-sprint/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "plan-stable-simulation-time-step",
+        "path": "skills/science/mathematics/skills/plan-stable-simulation-time-step/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -9041,6 +9066,11 @@
         "enabledDefault": true
       },
       {
+        "id": "run-grid-convergence-study",
+        "path": "skills/science/mathematics/skills/run-grid-convergence-study/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "run-growth-experiment",
         "path": "skills/marketing/growth/skills/run-growth-experiment/SKILL.md",
         "enabledDefault": true
@@ -9418,6 +9448,11 @@
       {
         "id": "triage-vulnerability-report",
         "path": "skills/engineering/security/skills/triage-vulnerability-report/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "validate-code-with-manufactured-solutions",
+        "path": "skills/science/mathematics/skills/validate-code-with-manufactured-solutions/SKILL.md",
         "enabledDefault": true
       },
       {

@@ -1,6 +1,6 @@
 # Skills Directory
 
-1860 skills across 27 domains.
+1867 skills across 27 domains.
 
 [Install](./README.md#%EF%B8%8F-install) · [Contribute](./CONTRIBUTING.md) · [Standard](./STANDARD.md)
 
@@ -18,10 +18,10 @@
 - [Environment (17)](#environment)
 - [Fashion (16)](#fashion)
 - [Film (16)](#film)
-- [Finance (50)](#finance)
+- [Finance (51)](#finance)
 - [Health (53)](#health)
 - [Home (16)](#home)
-- [Language (102)](#language)
+- [Language (103)](#language)
 - [Law (53)](#law)
 - [Marketing (84)](#marketing)
 - [Grimoire (29)](#grimoire)
@@ -31,7 +31,7 @@
 - [Photography (27)](#photography)
 - [Productivity (33)](#productivity)
 - [Psychology (79)](#psychology)
-- [Science (52)](#science)
+- [Science (57)](#science)
 - [Sports (46)](#sports)
 - [Travel (16)](#travel)
 - [Writing (41)](#writing)
@@ -1444,13 +1444,14 @@
 
 ---
 
-## Finance (137) <a name="finance"></a>
+## Finance (138) <a name="finance"></a>
 
 ### accounting
 
 - [`audit-financial-statements`](./skills/finance/accounting/skills/audit-financial-statements/) — Use when planning or executing a financial statement audit or audit preparation process for an organization
 - [`audit-internal-controls`](./skills/finance/accounting/skills/audit-internal-controls/) — Use when reviewing, designing, or stress-testing internal financial controls — e.g., "how do I prevent fraud?", "what internal controls should we have?", "SOX compliance", "reviewing controls before audit", "segregation of duties"
 - [`calculate-break-even-analysis`](./skills/finance/accounting/skills/calculate-break-even-analysis/) — Use when calculating the break-even point for a product, service, or business to determine the sales volume needed to cover all costs
+- [`calculate-loan-amortization-schedule`](./skills/finance/accounting/skills/calculate-loan-amortization-schedule/) — Use when building or checking a loan, installment, BNPL, or lease schedule — computing payments, interest per period, and remaining principal — especially when the schedule does not end at exactly zero, interest disagrees with a lender's statement by cents, or nobody can say which day-count convention or rate basis the code uses.
 - [`calculate-profitability-ratios`](./skills/finance/accounting/skills/calculate-profitability-ratios/) — Use when evaluating a company's financial performance, comparing competitors, or assessing investment quality — e.g., "what's a good profit margin?", "how do I calculate ROIC?", "what does ROE tell me?", "interpreting gross vs. operating margin"
 - [`design-cost-allocation-system`](./skills/finance/accounting/skills/design-cost-allocation-system/) — Use when assigning overhead or shared costs to products, services, departments, or customers — e.g., "how do I allocate overhead?", "activity-based costing vs. traditional?", "which products are actually profitable?", "cost per customer segment?"
 - [`design-financial-reporting-system`](./skills/finance/accounting/skills/design-financial-reporting-system/) — Use when designing or overhauling a financial reporting system for a company, including chart of accounts, reporting cadence, and management reporting structure
@@ -1710,7 +1711,7 @@
 
 ---
 
-## Language (102) <a name="language"></a>
+## Language (103) <a name="language"></a>
 
 ### learning
 
@@ -1825,6 +1826,7 @@
 
 - [`apply-localization-principles`](./skills/language/translation/skills/apply-localization-principles/) — Use when applying localization principles for culturally adapted content — adapting idioms, formats, examples, and cultural references beyond literal translation
 - [`design-translation-quality-review`](./skills/language/translation/skills/design-translation-quality-review/) — Use when establishing a quality review process for translated content to ensure accuracy, fluency, and cultural appropriateness before publication.
+- [`design-translation-termbase`](./skills/language/translation/skills/design-translation-termbase/) — Use when translating a long or technical text — a book, course handouts, documentation, a paper — across many sessions, translators, or parallel AI sub-agents, and the same names and terms are coming out rendered differently from chapter to chapter.
 
 ---
 
@@ -2347,7 +2349,7 @@
 
 ---
 
-## Science (52) <a name="science"></a>
+## Science (57) <a name="science"></a>
 
 ### astronomy
 
@@ -2402,9 +2404,14 @@
 - [`apply-small-sample-skepticism`](./skills/science/mathematics/skills/apply-small-sample-skepticism/) — Use when drawing a conclusion, trend, or explanation from a small number of observations — a short streak, a handful of test results, a few data points on a dashboard — before treating the pattern as reliable, because small samples produce extreme, memorable-looking results by chance far more often than intuition expects
 - [`calculate-confidence-interval`](./skills/science/mathematics/skills/calculate-confidence-interval/) — Use when reporting statistical estimates that require quantified uncertainty bounds for scientific, clinical, or policy decision-making
 - [`calculate-probability-distribution`](./skills/science/mathematics/skills/calculate-probability-distribution/) — Use when working with probability distributions — identifying the correct distribution for a phenomenon, computing probabilities and quantiles, fitting distributions to data, and checking distributional assumptions statistically
+- [`configure-iterative-linear-solver`](./skills/science/mathematics/skills/configure-iterative-linear-solver/) — Use when a simulation or optimization spends most of its time solving sparse linear systems `Ax = b`, when a Krylov solver stagnates or needs thousands of iterations, when a direct solver runs out of memory, or when picking solver and preconditioner settings in PETSc, Trilinos, hypre, SciPy, or a commercial FEM/CFD code.
 - [`design-numerical-simulation`](./skills/science/mathematics/skills/design-numerical-simulation/) — Use when designing a numerical simulation — including Monte Carlo, finite difference, finite element, or agent-based models — specifying convergence criteria, uncertainty quantification, and validation strategy
 - [`design-optimization-problem`](./skills/science/mathematics/skills/design-optimization-problem/) — Use when formulating and solving an optimization problem — defining the objective function, constraints, variable types, and selecting an appropriate solver for linear, nonlinear, integer, or stochastic programming
 - [`design-proof-strategy`](./skills/science/mathematics/skills/design-proof-strategy/) — Use when selecting an approach for constructing a mathematical proof or verifying a conjecture
+- [`diagnose-simulation-failure`](./skills/science/mathematics/skills/diagnose-simulation-failure/) — Use when a scientific or engineering simulation crashes, diverges to NaN, stalls, is killed by the scheduler, or finishes with nonsense — CFD, FEM, molecular dynamics, DFT, phase-field, or any HPC solver run — and the tempting move is to change several settings at once and resubmit.
+- [`plan-stable-simulation-time-step`](./skills/science/mathematics/skills/plan-stable-simulation-time-step/) — Use when setting the time step or time integrator for a transient simulation — explicit or implicit, CFD, heat transfer, structural dynamics, molecular dynamics, phase-field, or ODE systems — especially when a run blows up to NaN, oscillates, or is so slow that someone wants to "just raise dt".
+- [`run-grid-convergence-study`](./skills/science/mathematics/skills/run-grid-convergence-study/) — Use when reporting a result from a CFD, FEM, finite-difference, or other discretized simulation and you need to know how much of the answer is discretization error — when a reviewer asks for mesh independence, when refining the mesh or time step changes the result, or when "it looked converged" is the only evidence.
+- [`validate-code-with-manufactured-solutions`](./skills/science/mathematics/skills/validate-code-with-manufactured-solutions/) — Use when writing or changing a PDE solver, discretization, boundary condition, or physics module and you need evidence that the code actually solves the stated equations at the designed order of accuracy — when there is no analytical solution for the real problem, or when a refactor may have broken a term that regression tests would not catch.
 
 ### physics
 
