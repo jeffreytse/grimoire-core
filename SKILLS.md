@@ -1,6 +1,6 @@
 # Skills Directory
 
-1792 skills across 27 domains.
+1803 skills across 27 domains.
 
 [Install](./README.md#%EF%B8%8F-install) · [Contribute](./CONTRIBUTING.md) · [Standard](./STANDARD.md)
 
@@ -14,7 +14,7 @@
 - [Cooking (24)](#cooking)
 - [Design (137)](#design)
 - [Education (74)](#education)
-- [Engineering (521)](#engineering)
+- [Engineering (532)](#engineering)
 - [Environment (17)](#environment)
 - [Fashion (16)](#fashion)
 - [Film (16)](#film)
@@ -706,7 +706,7 @@
 
 ---
 
-## Engineering (521) <a name="engineering"></a>
+## Engineering (532) <a name="engineering"></a>
 
 ### ai
 
@@ -1238,11 +1238,22 @@
 
 ### hardware
 
+- [`apply-can-signal-reverse-engineering`](./skills/engineering/hardware/skills/apply-can-signal-reverse-engineering/) — Use when you need to decode an undocumented CAN bus signal — vehicle speed, RPM, state of charge, door or gear state, a machine sensor — into a DBC definition (ID, start bit, length, byte order, scale, offset) from logged traffic, and the current approach is staring at hex dumps or guessing from forum posts.
 - [`apply-iot-device-hardening`](./skills/engineering/hardware/skills/apply-iot-device-hardening/) — Use when preparing IoT devices for production deployment — removing default credentials, disabling debug interfaces, encrypting stored data, and implementing physical tamper detection.
 - [`apply-iot-network-hardening`](./skills/engineering/hardware/skills/apply-iot-network-hardening/) — Use when designing IoT device network interfaces — disabling unnecessary services, enforcing TLS for all communication, segmenting devices on isolated VLANs, and securing management APIs.
+- [`calculate-analog-front-end-error-budget`](./skills/engineering/hardware/skills/calculate-analog-front-end-error-budget/) — Use when designing or reviewing the analog chain between a sensor and an ADC — bridge, RTD, thermocouple, shunt, photodiode — choosing amplifiers, references, and ADC resolution, or when a design misses its accuracy target and the proposed fix is "use a higher-resolution ADC".
+- [`calculate-battery-power-budget`](./skills/engineering/hardware/skills/calculate-battery-power-budget/) — Use when sizing a battery or estimating runtime for a battery-powered or energy-harvesting device — IoT sensor, wearable, tracker, remote logger — or when a device dies far sooner than predicted, sleep current is well above the datasheet, or it works on USB but resets on battery.
+- [`design-hardware-safe-state`](./skills/engineering/hardware/skills/design-hardware-safe-state/) — Use when firmware controls something that can hurt people or damage property — motors, heaters, valves, relays, chargers, lasers — and you need to define what happens on a fault, design the watchdog and supervisor chain, or review a claim that "the watchdog makes it safe" or that a product meets a SIL, PL, or Class B software requirement.
 - [`design-iot-device-management`](./skills/engineering/hardware/skills/design-iot-device-management/) — Use when building IoT fleet management infrastructure — designing secure device provisioning, certificate lifecycle, remote management, and decommissioning processes.
 - [`design-iot-secure-boot`](./skills/engineering/hardware/skills/design-iot-secure-boot/) — Use when designing firmware update mechanisms for IoT devices — implementing code signing, secure boot chains, and rollback protection to prevent malicious firmware from running on deployed hardware.
+- [`design-power-rail`](./skills/engineering/hardware/skills/design-power-rail/) — Use when choosing and sizing a regulator for a board rail — LDO, buck, boost, buck-boost, or power ORing — or when a rail overheats, drops out under load, resets the MCU during radio or motor bursts, or rings on hot-plug.
+- [`design-sensor-calibration`](./skills/engineering/hardware/skills/design-sensor-calibration/) — Use when an embedded or IoT product turns sensor readings into measurements someone will act on — temperature, pressure, load, current, humidity, gas — designing calibration, filtering, and sampling, or when readings are noisy, drift, disagree between units, or change after a firmware update.
+- [`diagnose-embedded-bus-failure`](./skills/engineering/hardware/skills/diagnose-embedded-bus-failure/) — Use when an I2C, SPI, UART, CAN, or USB device on an embedded board does not respond, returns garbage, works on the breadboard but not the PCB, works at one speed but not another, or an I2C bus hangs with SDA held low — and the temptation is to swap libraries or reinstall drivers.
+- [`diagnose-mcu-hard-fault`](./skills/engineering/hardware/skills/diagnose-mcu-hard-fault/) — Use when a microcontroller crashes with a HardFault, panic, or exception, reset-loops, resets after hours in the field, will not boot after flashing, or a debug probe cannot attach — on ARM Cortex-M, ESP32, RISC-V, or similar — and the tempting fix is to reflash, mass-erase, or add delays.
+- [`plan-board-bring-up`](./skills/engineering/hardware/skills/plan-board-bring-up/) — Use when first powering a new or revised PCB, writing a first-article checklist, or preparing a board for manufacturing test — designing test points, programming and serialization, and end-of-line tests — especially when the current plan is "plug it into USB and see if the LED blinks".
+- [`plan-emc-precompliance`](./skills/engineering/hardware/skills/plan-emc-precompliance/) — Use when an electronic product is heading for EMC certification (FCC Part 15, CE/UKCA, CISPR 32, IEC 61000-4-x immunity) — planning emissions and immunity readiness, choosing connector protection and filters, or running in-house pre-scans — especially when the plan is to "add ferrites at the lab if it fails".
 - [`review-iot-security`](./skills/engineering/hardware/skills/review-iot-security/) — Use when auditing an IoT product or deployment — systematically checking all 10 OWASP IoT Top 10 vulnerability classes with test procedures, firmware analysis commands, and network scanning.
+- [`review-pcb-signal-integrity`](./skills/engineering/hardware/skills/review-pcb-signal-integrity/) — Use when reviewing a PCB layout or schematic for fast digital nets — SPI, SDRAM, Ethernet, USB, MIPI, high-speed clocks — deciding whether a trace needs termination, checking crosstalk, return paths, plane splits, differential pairs, and decoupling placement, or when a bus works on short wires but fails on the board.
 
 ### testing
 

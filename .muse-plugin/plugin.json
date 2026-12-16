@@ -446,6 +446,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-can-signal-reverse-engineering",
+        "path": "skills/engineering/hardware/skills/apply-can-signal-reverse-engineering/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-canslim-method",
         "path": "skills/finance/investing/skills/apply-canslim-method/SKILL.md",
         "enabledDefault": true
@@ -4251,6 +4256,11 @@
         "enabledDefault": true
       },
       {
+        "id": "calculate-analog-front-end-error-budget",
+        "path": "skills/engineering/hardware/skills/calculate-analog-front-end-error-budget/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "calculate-athlete-macronutrient-targets",
         "path": "skills/sports/nutrition/skills/calculate-athlete-macronutrient-targets/SKILL.md",
         "enabledDefault": true
@@ -4258,6 +4268,11 @@
       {
         "id": "calculate-baker-percentage",
         "path": "skills/cooking/baking/skills/calculate-baker-percentage/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "calculate-battery-power-budget",
+        "path": "skills/engineering/hardware/skills/calculate-battery-power-budget/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -5871,6 +5886,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-hardware-safe-state",
+        "path": "skills/engineering/hardware/skills/design-hardware-safe-state/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-hiring-process",
         "path": "skills/business/leadership/skills/design-hiring-process/SKILL.md",
         "enabledDefault": true
@@ -6551,6 +6571,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-power-rail",
+        "path": "skills/engineering/hardware/skills/design-power-rail/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-ppc-campaign",
         "path": "skills/marketing/paid-ads/skills/design-ppc-campaign/SKILL.md",
         "enabledDefault": true
@@ -6948,6 +6973,11 @@
       {
         "id": "design-semantic-llm-cache",
         "path": "skills/engineering/ai/skills/design-semantic-llm-cache/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-sensor-calibration",
+        "path": "skills/engineering/hardware/skills/design-sensor-calibration/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -7586,8 +7616,18 @@
         "enabledDefault": true
       },
       {
+        "id": "diagnose-embedded-bus-failure",
+        "path": "skills/engineering/hardware/skills/diagnose-embedded-bus-failure/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "diagnose-frontend-bug-with-devtools",
         "path": "skills/engineering/frontend/skills/diagnose-frontend-bug-with-devtools/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "diagnose-mcu-hard-fault",
+        "path": "skills/engineering/hardware/skills/diagnose-mcu-hard-fault/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -7921,6 +7961,11 @@
         "enabledDefault": true
       },
       {
+        "id": "plan-board-bring-up",
+        "path": "skills/engineering/hardware/skills/plan-board-bring-up/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "plan-business-learning-agenda",
         "path": "skills/business/strategy/skills/plan-business-learning-agenda/SKILL.md",
         "enabledDefault": true
@@ -7943,6 +7988,11 @@
       {
         "id": "plan-embedding-model-migration",
         "path": "skills/engineering/ai/skills/plan-embedding-model-migration/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "plan-emc-precompliance",
+        "path": "skills/engineering/hardware/skills/plan-emc-precompliance/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -8378,6 +8428,11 @@
       {
         "id": "review-owasp-checklist",
         "path": "skills/engineering/security/skills/review-owasp-checklist/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "review-pcb-signal-integrity",
+        "path": "skills/engineering/hardware/skills/review-pcb-signal-integrity/SKILL.md",
         "enabledDefault": true
       },
       {
