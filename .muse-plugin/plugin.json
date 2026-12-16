@@ -211,8 +211,18 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-aspnet-core-best-practices",
+        "path": "skills/engineering/development/skills/apply-aspnet-core-best-practices/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-assertive-boundary-setting",
         "path": "skills/language/communication/skills/apply-assertive-boundary-setting/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-assumption-surfacing",
+        "path": "skills/engineering/development/skills/apply-assumption-surfacing/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -1441,6 +1451,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-goal-driven-execution",
+        "path": "skills/engineering/development/skills/apply-goal-driven-execution/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-golden-circle",
         "path": "skills/business/strategy/skills/apply-golden-circle/SKILL.md",
         "enabledDefault": true
@@ -1703,6 +1718,11 @@
       {
         "id": "apply-incremental-annotation-workflow",
         "path": "skills/engineering/security/skills/apply-incremental-annotation-workflow/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-incremental-implementation",
+        "path": "skills/engineering/development/skills/apply-incremental-implementation/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -3191,6 +3211,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-surgical-code-changes",
+        "path": "skills/engineering/development/skills/apply-surgical-code-changes/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-surplus-reallocation",
         "path": "skills/business/strategy/skills/apply-surplus-reallocation/SKILL.md",
         "enabledDefault": true
@@ -3591,6 +3616,11 @@
         "enabledDefault": true
       },
       {
+        "id": "audit-code-health-trend",
+        "path": "skills/engineering/development/skills/audit-code-health-trend/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "audit-code-ownership-risk",
         "path": "skills/engineering/security/skills/audit-code-ownership-risk/SKILL.md",
         "enabledDefault": true
@@ -3638,6 +3668,11 @@
       {
         "id": "audit-diworsification-risk",
         "path": "skills/finance/investing/skills/audit-diworsification-risk/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "audit-documentation-drift",
+        "path": "skills/engineering/documentation/skills/audit-documentation-drift/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -4691,6 +4726,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-cli-command-surface",
+        "path": "skills/engineering/development/skills/design-cli-command-surface/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-climate-risk-assessment",
         "path": "skills/science/earth-science/skills/design-climate-risk-assessment/SKILL.md",
         "enabledDefault": true
@@ -5118,6 +5158,11 @@
       {
         "id": "design-enterprise-risk-management-committee",
         "path": "skills/law/corporate/skills/design-enterprise-risk-management-committee/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-entity-actor-coordination",
+        "path": "skills/engineering/architecture/skills/design-entity-actor-coordination/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -7146,8 +7191,18 @@
         "enabledDefault": true
       },
       {
+        "id": "plan-incremental-codebase-port",
+        "path": "skills/engineering/architecture/skills/plan-incremental-codebase-port/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "plan-manager-transition",
         "path": "skills/business/leadership/skills/plan-manager-transition/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "plan-open-source-release",
+        "path": "skills/engineering/development/skills/plan-open-source-release/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -7181,6 +7236,11 @@
         "enabledDefault": true
       },
       {
+        "id": "plan-pull-request-landing-order",
+        "path": "skills/engineering/development/skills/plan-pull-request-landing-order/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "plan-retrospective",
         "path": "skills/engineering/project-management/skills/plan-retrospective/SKILL.md",
         "enabledDefault": true
@@ -7193,6 +7253,11 @@
       {
         "id": "plan-sprint",
         "path": "skills/engineering/project-management/skills/plan-sprint/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "plan-stakeholder-engagement",
+        "path": "skills/engineering/project-management/skills/plan-stakeholder-engagement/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -7421,6 +7486,11 @@
         "enabledDefault": true
       },
       {
+        "id": "review-engineering-plan",
+        "path": "skills/engineering/architecture/skills/review-engineering-plan/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "review-feature-investment",
         "path": "skills/engineering/product/skills/review-feature-investment/SKILL.md",
         "enabledDefault": true
@@ -7518,6 +7588,11 @@
       {
         "id": "review-smart-contract-security",
         "path": "skills/engineering/blockchain/skills/review-smart-contract-security/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "review-stale-pull-request",
+        "path": "skills/engineering/development/skills/review-stale-pull-request/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -8051,6 +8126,11 @@
         "enabledDefault": true
       },
       {
+        "id": "triage-large-diff-review",
+        "path": "skills/engineering/development/skills/triage-large-diff-review/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "triage-security-alert",
         "path": "skills/engineering/security/skills/triage-security-alert/SKILL.md",
         "enabledDefault": true
@@ -8413,6 +8493,11 @@
       {
         "id": "write-push-notification",
         "path": "skills/engineering/mobile/skills/write-push-notification/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "write-quality-constraints-contract",
+        "path": "skills/engineering/development/skills/write-quality-constraints-contract/SKILL.md",
         "enabledDefault": true
       },
       {
