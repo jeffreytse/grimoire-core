@@ -3656,6 +3656,16 @@
         "enabledDefault": true
       },
       {
+        "id": "audit-acquisition-channel",
+        "path": "skills/marketing/growth/skills/audit-acquisition-channel/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "audit-ad-conversion-tracking",
+        "path": "skills/marketing/analytics/skills/audit-ad-conversion-tracking/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "audit-ai-agent-ci-workflows",
         "path": "skills/engineering/security/skills/audit-ai-agent-ci-workflows/SKILL.md",
         "enabledDefault": true
@@ -4826,6 +4836,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-buying-journey-enablement",
+        "path": "skills/marketing/growth/skills/design-buying-journey-enablement/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-caching-strategy",
         "path": "skills/engineering/performance/skills/design-caching-strategy/SKILL.md",
         "enabledDefault": true
@@ -4938,6 +4953,11 @@
       {
         "id": "design-cloud-workload-identity",
         "path": "skills/engineering/cloud/skills/design-cloud-workload-identity/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-co-marketing-partnership",
+        "path": "skills/marketing/growth/skills/design-co-marketing-partnership/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -5153,6 +5173,11 @@
       {
         "id": "design-dark-mode-theme",
         "path": "skills/design/ui-ux/skills/design-dark-mode-theme/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-data-enrichment-waterfall",
+        "path": "skills/marketing/growth/skills/design-data-enrichment-waterfall/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -5436,6 +5461,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-event-tracking-plan",
+        "path": "skills/marketing/analytics/skills/design-event-tracking-plan/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-exit-strategy",
         "path": "skills/finance/corporate/skills/design-exit-strategy/SKILL.md",
         "enabledDefault": true
@@ -5696,6 +5726,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-in-app-paywall",
+        "path": "skills/marketing/growth/skills/design-in-app-paywall/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-incentive-systems",
         "path": "skills/business/strategy/skills/design-incentive-systems/SKILL.md",
         "enabledDefault": true
@@ -5851,6 +5886,21 @@
         "enabledDefault": true
       },
       {
+        "id": "design-lead-lifecycle-handoff",
+        "path": "skills/marketing/growth/skills/design-lead-lifecycle-handoff/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-lead-magnet",
+        "path": "skills/marketing/content/skills/design-lead-magnet/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-lead-scoring-model",
+        "path": "skills/marketing/growth/skills/design-lead-scoring-model/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-learning-objective",
         "path": "skills/education/curriculum/skills/design-learning-objective/SKILL.md",
         "enabledDefault": true
@@ -5958,6 +6008,11 @@
       {
         "id": "design-menu-planning",
         "path": "skills/cooking/nutrition/skills/design-menu-planning/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-message-house",
+        "path": "skills/marketing/content/skills/design-message-house/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -6088,6 +6143,16 @@
       {
         "id": "design-observational-campaign",
         "path": "skills/science/astronomy/skills/design-observational-campaign/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-offer-value-stack",
+        "path": "skills/marketing/growth/skills/design-offer-value-stack/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-offline-conversion-import",
+        "path": "skills/marketing/paid-ads/skills/design-offline-conversion-import/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -6413,6 +6478,11 @@
       {
         "id": "design-professional-dress-code-policy",
         "path": "skills/fashion/styling/skills/design-professional-dress-code-policy/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-programmatic-seo-pages",
+        "path": "skills/marketing/seo/skills/design-programmatic-seo-pages/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -6761,6 +6831,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-sms-marketing-program",
+        "path": "skills/marketing/growth/skills/design-sms-marketing-program/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-social-account-matrix",
         "path": "skills/marketing/social-media/skills/design-social-account-matrix/SKILL.md",
         "enabledDefault": true
@@ -6888,6 +6963,11 @@
       {
         "id": "design-subagent-output-contracts",
         "path": "skills/engineering/ai/skills/design-subagent-output-contracts/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-subscription-cancellation-flow",
+        "path": "skills/marketing/growth/skills/design-subscription-cancellation-flow/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -7176,6 +7256,16 @@
         "enabledDefault": true
       },
       {
+        "id": "design-website-popup",
+        "path": "skills/marketing/growth/skills/design-website-popup/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-website-url-hierarchy",
+        "path": "skills/marketing/seo/skills/design-website-url-hierarchy/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-weekly-review",
         "path": "skills/productivity/goals/skills/design-weekly-review/SKILL.md",
         "enabledDefault": true
@@ -7276,6 +7366,11 @@
         "enabledDefault": true
       },
       {
+        "id": "diagnose-customer-churn",
+        "path": "skills/marketing/growth/skills/diagnose-customer-churn/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "diagnose-dog-behavioral-problem",
         "path": "skills/pets/dogs/skills/diagnose-dog-behavioral-problem/SKILL.md",
         "enabledDefault": true
@@ -7308,6 +7403,16 @@
       {
         "id": "diagnose-organizational-culture",
         "path": "skills/business/leadership/skills/diagnose-organizational-culture/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "diagnose-paid-campaign-performance",
+        "path": "skills/marketing/paid-ads/skills/diagnose-paid-campaign-performance/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "diagnose-paid-search-performance-drop",
+        "path": "skills/marketing/paid-ads/skills/diagnose-paid-search-performance-drop/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -7461,6 +7566,11 @@
         "enabledDefault": true
       },
       {
+        "id": "optimize-app-store-listing",
+        "path": "skills/marketing/seo/skills/optimize-app-store-listing/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "optimize-cash-conversion-cycle",
         "path": "skills/finance/corporate/skills/optimize-cash-conversion-cycle/SKILL.md",
         "enabledDefault": true
@@ -7483,6 +7593,11 @@
       {
         "id": "optimize-cloud-spend",
         "path": "skills/engineering/cloud/skills/optimize-cloud-spend/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "optimize-content-for-ai-search-citation",
+        "path": "skills/marketing/seo/skills/optimize-content-for-ai-search-citation/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -7548,6 +7663,11 @@
       {
         "id": "optimize-react-server-components",
         "path": "skills/engineering/frontend/skills/optimize-react-server-components/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "optimize-signup-flow",
+        "path": "skills/marketing/growth/skills/optimize-signup-flow/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -7638,6 +7758,11 @@
       {
         "id": "plan-pedagogical-content-knowledge-for-topic",
         "path": "skills/education/teaching/skills/plan-pedagogical-content-knowledge-for-topic/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "plan-phased-launch-campaign",
+        "path": "skills/marketing/growth/skills/plan-phased-launch-campaign/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -7768,6 +7893,11 @@
       {
         "id": "prevent-insecure-deserialization",
         "path": "skills/engineering/security/skills/prevent-insecure-deserialization/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "prevent-involuntary-churn",
+        "path": "skills/marketing/growth/skills/prevent-involuntary-churn/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -8168,6 +8298,11 @@
       {
         "id": "run-chaos-engineering",
         "path": "skills/engineering/reliability/skills/run-chaos-engineering/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "run-cohort-retention-analysis",
+        "path": "skills/marketing/analytics/skills/run-cohort-retention-analysis/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -8696,6 +8831,11 @@
         "enabledDefault": true
       },
       {
+        "id": "write-ad-angle-variations",
+        "path": "skills/marketing/paid-ads/skills/write-ad-angle-variations/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "write-adr",
         "path": "skills/engineering/architecture/skills/write-adr/SKILL.md",
         "enabledDefault": true
@@ -8788,6 +8928,16 @@
       {
         "id": "write-codebase-threat-model",
         "path": "skills/engineering/security/skills/write-codebase-threat-model/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "write-cold-outbound-email",
+        "path": "skills/marketing/growth/skills/write-cold-outbound-email/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "write-competitor-comparison-page",
+        "path": "skills/marketing/content/skills/write-competitor-comparison-page/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -8918,6 +9068,11 @@
       {
         "id": "write-market-analysis-report",
         "path": "skills/business/strategy/skills/write-market-analysis-report/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "write-media-pitch",
+        "path": "skills/marketing/content/skills/write-media-pitch/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -9076,6 +9231,11 @@
         "enabledDefault": true
       },
       {
+        "id": "write-sales-value-narrative",
+        "path": "skills/marketing/content/skills/write-sales-value-narrative/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "write-scientific-abstract",
         "path": "skills/science/biology/skills/write-scientific-abstract/SKILL.md",
         "enabledDefault": true
@@ -9128,6 +9288,11 @@
       {
         "id": "write-story-opening",
         "path": "skills/writing/creative/skills/write-story-opening/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "write-structured-data-markup",
+        "path": "skills/marketing/seo/skills/write-structured-data-markup/SKILL.md",
         "enabledDefault": true
       },
       {
