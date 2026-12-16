@@ -971,6 +971,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-dialogic-talk-moves",
+        "path": "skills/education/teaching/skills/apply-dialogic-talk-moves/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-differential-equations",
         "path": "skills/science/mathematics/skills/apply-differential-equations/SKILL.md",
         "enabledDefault": true
@@ -1068,6 +1073,11 @@
       {
         "id": "apply-dry-principle",
         "path": "skills/engineering/development/skills/apply-dry-principle/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-dual-coding",
+        "path": "skills/education/learning-science/skills/apply-dual-coding/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -3426,6 +3436,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-trauma-informed-classroom-practices",
+        "path": "skills/education/teaching/skills/apply-trauma-informed-classroom-practices/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-travel-safety-principles",
         "path": "skills/travel/adventure/skills/apply-travel-safety-principles/SKILL.md",
         "enabledDefault": true
@@ -3463,6 +3478,11 @@
       {
         "id": "apply-typography-hierarchy",
         "path": "skills/design/graphic/skills/apply-typography-hierarchy/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-universal-design-for-learning",
+        "path": "skills/education/teaching/skills/apply-universal-design-for-learning/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -3566,6 +3586,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-vocabulary-tiering",
+        "path": "skills/education/teaching/skills/apply-vocabulary-tiering/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-voice-leading",
         "path": "skills/music/composition/skills/apply-voice-leading/SKILL.md",
         "enabledDefault": true
@@ -3646,6 +3671,11 @@
         "enabledDefault": true
       },
       {
+        "id": "audit-assessment-validity",
+        "path": "skills/education/assessment/skills/audit-assessment-validity/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "audit-balance-sheet-debt-risk",
         "path": "skills/finance/investing/skills/audit-balance-sheet-debt-risk/SKILL.md",
         "enabledDefault": true
@@ -3708,6 +3738,11 @@
       {
         "id": "audit-credential-lifecycle-enforcement",
         "path": "skills/engineering/security/skills/audit-credential-lifecycle-enforcement/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "audit-curriculum-coverage",
+        "path": "skills/education/curriculum/skills/audit-curriculum-coverage/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -4003,6 +4038,11 @@
       {
         "id": "audit-test-suite-value",
         "path": "skills/engineering/testing/skills/audit-test-suite-value/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "audit-text-complexity",
+        "path": "skills/education/teaching/skills/audit-text-complexity/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -4566,6 +4606,21 @@
         "enabledDefault": true
       },
       {
+        "id": "design-ai-output-critique-activity",
+        "path": "skills/education/teaching/skills/design-ai-output-critique-activity/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-ai-tutor-learning-guardrails",
+        "path": "skills/education/e-learning/skills/design-ai-tutor-learning-guardrails/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-ai-use-boundaries-for-assignments",
+        "path": "skills/education/assessment/skills/design-ai-use-boundaries-for-assignments/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-alliance-strategy",
         "path": "skills/business/strategy/skills/design-alliance-strategy/SKILL.md",
         "enabledDefault": true
@@ -4851,6 +4906,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-classroom-belonging-intervention",
+        "path": "skills/education/teaching/skills/design-classroom-belonging-intervention/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-cli-command-surface",
         "path": "skills/engineering/development/skills/design-cli-command-surface/SKILL.md",
         "enabledDefault": true
@@ -4986,6 +5046,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-concrete-pictorial-abstract-sequence",
+        "path": "skills/education/teaching/skills/design-concrete-pictorial-abstract-sequence/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-conflict-de-escalation-plan",
         "path": "skills/psychology/social/skills/design-conflict-de-escalation-plan/SKILL.md",
         "enabledDefault": true
@@ -5058,6 +5123,11 @@
       {
         "id": "design-culling-workflow",
         "path": "skills/photography/editing/skills/design-culling-workflow/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-culturally-responsive-lesson",
+        "path": "skills/education/teaching/skills/design-culturally-responsive-lesson/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -5201,6 +5271,16 @@
         "enabledDefault": true
       },
       {
+        "id": "design-disciplinary-writing-scaffold",
+        "path": "skills/education/teaching/skills/design-disciplinary-writing-scaffold/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-discipline-specific-critical-thinking-task",
+        "path": "skills/education/teaching/skills/design-discipline-specific-critical-thinking-task/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-display-banner",
         "path": "skills/design/graphic/skills/design-display-banner/SKILL.md",
         "enabledDefault": true
@@ -5213,6 +5293,11 @@
       {
         "id": "design-dividend-investing-strategy",
         "path": "skills/finance/investing/skills/design-dividend-investing-strategy/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-document-based-history-lesson",
+        "path": "skills/education/teaching/skills/design-document-based-history-lesson/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -5316,6 +5401,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-erroneous-example-task",
+        "path": "skills/education/learning-science/skills/design-erroneous-example-task/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-error-handling",
         "path": "skills/engineering/security/skills/design-error-handling/SKILL.md",
         "enabledDefault": true
@@ -5363,6 +5453,11 @@
       {
         "id": "design-experiment-protocol",
         "path": "skills/science/physics/skills/design-experiment-protocol/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-explicit-instruction-sequence",
+        "path": "skills/education/teaching/skills/design-explicit-instruction-sequence/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -5766,6 +5861,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-learning-progression",
+        "path": "skills/education/curriculum/skills/design-learning-progression/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-library-project-structure",
         "path": "skills/engineering/development/skills/design-library-project-structure/SKILL.md",
         "enabledDefault": true
@@ -5843,6 +5943,11 @@
       {
         "id": "design-meal-prep-system",
         "path": "skills/cooking/nutrition/skills/design-meal-prep-system/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-media-deconstruction-lesson",
+        "path": "skills/education/teaching/skills/design-media-deconstruction-lesson/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -5933,6 +6038,11 @@
       {
         "id": "design-multi-region-architecture",
         "path": "skills/engineering/cloud/skills/design-multi-region-architecture/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-multilingual-learner-language-scaffolds",
+        "path": "skills/education/teaching/skills/design-multilingual-learner-language-scaffolds/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -6306,6 +6416,16 @@
         "enabledDefault": true
       },
       {
+        "id": "design-progressive-hint-ladder",
+        "path": "skills/education/e-learning/skills/design-progressive-hint-ladder/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-project-based-learning-unit",
+        "path": "skills/education/curriculum/skills/design-project-based-learning-unit/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-promotional-campaign",
         "path": "skills/marketing/growth/skills/design-promotional-campaign/SKILL.md",
         "enabledDefault": true
@@ -6516,6 +6636,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-scope-and-sequence",
+        "path": "skills/education/curriculum/skills/design-scope-and-sequence/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-screen-time-policy",
         "path": "skills/parenting/school-age/skills/design-screen-time-policy/SKILL.md",
         "enabledDefault": true
@@ -6543,6 +6668,21 @@
       {
         "id": "design-seismic-hazard-assessment",
         "path": "skills/science/earth-science/skills/design-seismic-hazard-assessment/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-self-efficacy-mastery-sequence",
+        "path": "skills/education/teaching/skills/design-self-efficacy-mastery-sequence/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-self-explanation-prompts",
+        "path": "skills/education/learning-science/skills/design-self-explanation-prompts/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-self-regulated-learning-scaffolds",
+        "path": "skills/education/teaching/skills/design-self-regulated-learning-scaffolds/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -6583,6 +6723,11 @@
       {
         "id": "design-signal-chain",
         "path": "skills/music/production/skills/design-signal-chain/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-single-point-rubric",
+        "path": "skills/education/assessment/skills/design-single-point-rubric/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -6796,6 +6941,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-teacher-professional-development",
+        "path": "skills/education/teaching/skills/design-teacher-professional-development/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-team-cohesion-program",
         "path": "skills/sports/coaching/skills/design-team-cohesion-program/SKILL.md",
         "enabledDefault": true
@@ -6891,6 +7041,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-transfer-tasks",
+        "path": "skills/education/learning-science/skills/design-transfer-tasks/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-transition-play",
         "path": "skills/sports/tactics/skills/design-transition-play/SKILL.md",
         "enabledDefault": true
@@ -6938,6 +7093,11 @@
       {
         "id": "design-user-story-map",
         "path": "skills/engineering/product/skills/design-user-story-map/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-variation-theory-task",
+        "path": "skills/education/teaching/skills/design-variation-theory-task/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -7043,6 +7203,11 @@
       {
         "id": "design-work-breakdown-structure",
         "path": "skills/business/operations/skills/design-work-breakdown-structure/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-worked-example-fading-sequence",
+        "path": "skills/education/learning-science/skills/design-worked-example-fading-sequence/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -7176,8 +7341,18 @@
         "enabledDefault": true
       },
       {
+        "id": "diagnose-student-error-patterns",
+        "path": "skills/education/assessment/skills/diagnose-student-error-patterns/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "diagnose-suspension-problem",
         "path": "skills/automotive/troubleshooting/skills/diagnose-suspension-problem/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "diagnose-task-motivation-problems",
+        "path": "skills/education/teaching/skills/diagnose-task-motivation-problems/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -7406,6 +7581,11 @@
         "enabledDefault": true
       },
       {
+        "id": "plan-backward-design-unit",
+        "path": "skills/education/curriculum/skills/plan-backward-design-unit/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "plan-best-practice-solution",
         "path": "skills/meta/skills/plan-best-practice-solution/SKILL.md",
         "enabledDefault": true
@@ -7453,6 +7633,11 @@
       {
         "id": "plan-open-source-release",
         "path": "skills/engineering/development/skills/plan-open-source-release/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "plan-pedagogical-content-knowledge-for-topic",
+        "path": "skills/education/teaching/skills/plan-pedagogical-content-knowledge-for-topic/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -7866,6 +8051,11 @@
         "enabledDefault": true
       },
       {
+        "id": "review-student-feedback-quality",
+        "path": "skills/education/assessment/skills/review-student-feedback-quality/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "review-token-integration",
         "path": "skills/engineering/blockchain/skills/review-token-integration/SKILL.md",
         "enabledDefault": true
@@ -8126,6 +8316,11 @@
         "enabledDefault": true
       },
       {
+        "id": "run-instructional-coaching-cycle",
+        "path": "skills/education/teaching/skills/run-instructional-coaching-cycle/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "run-intent-discovery-interview",
         "path": "skills/engineering/product/skills/run-intent-discovery-interview/SKILL.md",
         "enabledDefault": true
@@ -8133,6 +8328,11 @@
       {
         "id": "run-landscape-photography",
         "path": "skills/photography/genres/skills/run-landscape-photography/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "run-lesson-study-cycle",
+        "path": "skills/education/teaching/skills/run-lesson-study-cycle/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -8231,8 +8431,18 @@
         "enabledDefault": true
       },
       {
+        "id": "run-reciprocal-teaching",
+        "path": "skills/education/teaching/skills/run-reciprocal-teaching/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "run-reference-check",
         "path": "skills/business/leadership/skills/run-reference-check/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "run-restorative-conversation",
+        "path": "skills/education/teaching/skills/run-restorative-conversation/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -8308,6 +8518,11 @@
       {
         "id": "run-table-read",
         "path": "skills/film/directing/skills/run-table-read/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "run-teacher-inquiry-cycle",
+        "path": "skills/education/teaching/skills/run-teacher-inquiry-cycle/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -8673,6 +8888,11 @@
       {
         "id": "write-job-story",
         "path": "skills/engineering/product/skills/write-job-story/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "write-kud-learning-targets",
+        "path": "skills/education/curriculum/skills/write-kud-learning-targets/SKILL.md",
         "enabledDefault": true
       },
       {
