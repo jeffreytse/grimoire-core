@@ -1,6 +1,6 @@
 # Skills Directory
 
-1450 skills across 27 domains.
+1451 skills across 27 domains.
 
 [Install](./README.md#%EF%B8%8F-install) · [Contribute](./CONTRIBUTING.md) · [Standard](./STANDARD.md)
 
@@ -12,7 +12,7 @@
 - [Automotive (16)](#automotive)
 - [Business (266)](#business)
 - [Cooking (24)](#cooking)
-- [Design (83)](#design)
+- [Design (84)](#design)
 - [Education (30)](#education)
 - [Engineering (342)](#engineering)
 - [Environment (17)](#environment)
@@ -435,7 +435,7 @@
 
 ---
 
-## Design (83) <a name="design"></a>
+## Design (84) <a name="design"></a>
 
 ### branding
 
@@ -454,6 +454,7 @@
 
 - [`apply-easing-and-timing`](./skills/design/motion/skills/apply-easing-and-timing/) — Use when choosing easing curves and durations for specific UI animations, transitions, or motion design decisions
 - [`design-animation-system`](./skills/design/motion/skills/design-animation-system/) — Use when creating or auditing a motion design system for a digital product, defining reusable animation tokens, principles, and component-level motion patterns
+- [`design-screen-transitions`](./skills/design/motion/skills/design-screen-transitions/) — Use when designing how screens, sheets, modals, and content change — navigation pushes, tab switches, expanding cards, list updates — and transitions snap, disorient, block input, go in inconsistent directions, or ignore where the user came from.
 
 ### product
 

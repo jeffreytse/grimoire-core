@@ -6116,6 +6116,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-screen-transitions",
+        "path": "skills/design/motion/skills/design-screen-transitions/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-search-ux",
         "path": "skills/design/ui-ux/skills/design-search-ux/SKILL.md",
         "enabledDefault": true
