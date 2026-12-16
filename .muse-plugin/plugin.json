@@ -1926,6 +1926,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-lean-ux-canvas",
+        "path": "skills/engineering/product/skills/apply-lean-ux-canvas/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-legitimacy-control",
         "path": "skills/business/strategy/skills/apply-legitimacy-control/SKILL.md",
         "enabledDefault": true
@@ -2301,6 +2306,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-opportunity-solution-tree",
+        "path": "skills/engineering/product/skills/apply-opportunity-solution-tree/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-package-by-feature",
         "path": "skills/engineering/architecture/skills/apply-package-by-feature/SKILL.md",
         "enabledDefault": true
@@ -2523,6 +2533,11 @@
       {
         "id": "apply-principal-contradiction-analysis",
         "path": "skills/business/strategy/skills/apply-principal-contradiction-analysis/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "apply-prioritization-framework",
+        "path": "skills/engineering/product/skills/apply-prioritization-framework/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -3081,6 +3096,11 @@
         "enabledDefault": true
       },
       {
+        "id": "apply-story-splitting-patterns",
+        "path": "skills/engineering/product/skills/apply-story-splitting-patterns/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "apply-stp-segmentation",
         "path": "skills/marketing/growth/skills/apply-stp-segmentation/SKILL.md",
         "enabledDefault": true
@@ -3606,6 +3626,11 @@
         "enabledDefault": true
       },
       {
+        "id": "audit-developer-experience",
+        "path": "skills/engineering/product/skills/audit-developer-experience/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "audit-diff-coverage",
         "path": "skills/engineering/testing/skills/audit-diff-coverage/SKILL.md",
         "enabledDefault": true
@@ -3883,6 +3908,11 @@
       {
         "id": "bisect-regression",
         "path": "skills/engineering/development/skills/bisect-regression/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "build-continuous-discovery-habit",
+        "path": "skills/engineering/product/skills/build-continuous-discovery-habit/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -5536,6 +5566,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-launch-success-metrics",
+        "path": "skills/engineering/product/skills/design-launch-success-metrics/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-learning-objective",
         "path": "skills/education/curriculum/skills/design-learning-objective/SKILL.md",
         "enabledDefault": true
@@ -5743,6 +5778,11 @@
       {
         "id": "design-north-star-metric",
         "path": "skills/marketing/growth/skills/design-north-star-metric/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-now-next-later-roadmap",
+        "path": "skills/engineering/product/skills/design-now-next-later-roadmap/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -6023,6 +6063,11 @@
       {
         "id": "design-preterm-labor-prevention-plan",
         "path": "skills/health/pregnancy/skills/design-preterm-labor-prevention-plan/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "design-pretotype-experiment",
+        "path": "skills/engineering/product/skills/design-pretotype-experiment/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -6686,6 +6731,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-user-story-map",
+        "path": "skills/engineering/product/skills/design-user-story-map/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-vector-multitenancy",
         "path": "skills/engineering/ai/skills/design-vector-multitenancy/SKILL.md",
         "enabledDefault": true
@@ -7106,6 +7156,21 @@
         "enabledDefault": true
       },
       {
+        "id": "plan-product-lifecycle-play",
+        "path": "skills/engineering/product/skills/plan-product-lifecycle-play/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "plan-product-sense-interview-answer",
+        "path": "skills/engineering/product/skills/plan-product-sense-interview-answer/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "plan-product-sunset",
+        "path": "skills/engineering/product/skills/plan-product-sunset/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "plan-production-launch",
         "path": "skills/engineering/reliability/skills/plan-production-launch/SKILL.md",
         "enabledDefault": true
@@ -7133,6 +7198,11 @@
       {
         "id": "plan-team-succession",
         "path": "skills/business/leadership/skills/plan-team-succession/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "plan-tiered-product-launch",
+        "path": "skills/engineering/product/skills/plan-tiered-product-launch/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -7351,6 +7421,11 @@
         "enabledDefault": true
       },
       {
+        "id": "review-feature-investment",
+        "path": "skills/engineering/product/skills/review-feature-investment/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "review-gel-electrophoresis",
         "path": "skills/science/biology/skills/review-gel-electrophoresis/SKILL.md",
         "enabledDefault": true
@@ -7403,6 +7478,11 @@
       {
         "id": "review-owasp-checklist",
         "path": "skills/engineering/security/skills/review-owasp-checklist/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "review-plan-scope-ambition",
+        "path": "skills/engineering/product/skills/review-plan-scope-ambition/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -7496,6 +7576,16 @@
         "enabledDefault": true
       },
       {
+        "id": "run-assumption-mapping",
+        "path": "skills/engineering/product/skills/run-assumption-mapping/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "run-backlog-refinement",
+        "path": "skills/engineering/product/skills/run-backlog-refinement/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "run-behavioral-assessment",
         "path": "skills/pets/training/skills/run-behavioral-assessment/SKILL.md",
         "enabledDefault": true
@@ -7573,6 +7663,11 @@
       {
         "id": "run-customer-discovery",
         "path": "skills/business/entrepreneurship/skills/run-customer-discovery/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "run-customer-review-mining",
+        "path": "skills/engineering/product/skills/run-customer-review-mining/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -7671,8 +7766,18 @@
         "enabledDefault": true
       },
       {
+        "id": "run-idea-refinement",
+        "path": "skills/engineering/product/skills/run-idea-refinement/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "run-influencer-campaign",
         "path": "skills/marketing/social-media/skills/run-influencer-campaign/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "run-intent-discovery-interview",
+        "path": "skills/engineering/product/skills/run-intent-discovery-interview/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -7753,6 +7858,11 @@
       {
         "id": "run-pre-purchase-inspection",
         "path": "skills/automotive/buying/skills/run-pre-purchase-inspection/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "run-product-analytics-investigation",
+        "path": "skills/engineering/product/skills/run-product-analytics-investigation/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -7936,8 +8046,18 @@
         "enabledDefault": true
       },
       {
+        "id": "triage-feature-requests",
+        "path": "skills/engineering/product/skills/triage-feature-requests/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "triage-security-alert",
         "path": "skills/engineering/security/skills/triage-security-alert/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "triage-stakeholder-request",
+        "path": "skills/engineering/product/skills/triage-stakeholder-request/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -8121,6 +8241,11 @@
         "enabledDefault": true
       },
       {
+        "id": "write-epic-hypothesis",
+        "path": "skills/engineering/product/skills/write-epic-hypothesis/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "write-eval-suite",
         "path": "skills/engineering/ai/skills/write-eval-suite/SKILL.md",
         "enabledDefault": true
@@ -8153,6 +8278,11 @@
       {
         "id": "write-job-description",
         "path": "skills/business/hr/skills/write-job-description/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "write-job-story",
+        "path": "skills/engineering/product/skills/write-job-story/SKILL.md",
         "enabledDefault": true
       },
       {
@@ -8253,6 +8383,21 @@
       {
         "id": "write-privacy-policy",
         "path": "skills/law/privacy/skills/write-privacy-policy/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "write-problem-statement",
+        "path": "skills/engineering/product/skills/write-problem-statement/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "write-product-sunset-announcement",
+        "path": "skills/engineering/product/skills/write-product-sunset-announcement/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "write-product-vision",
+        "path": "skills/engineering/product/skills/write-product-vision/SKILL.md",
         "enabledDefault": true
       },
       {
