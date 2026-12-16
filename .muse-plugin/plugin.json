@@ -4716,6 +4716,11 @@
         "enabledDefault": true
       },
       {
+        "id": "design-corporate-identity-program",
+        "path": "skills/design/branding/skills/design-corporate-identity-program/SKILL.md",
+        "enabledDefault": true
+      },
+      {
         "id": "design-cost-allocation-system",
         "path": "skills/finance/accounting/skills/design-cost-allocation-system/SKILL.md",
         "enabledDefault": true
@@ -7688,6 +7693,11 @@
       {
         "id": "write-board-resolution",
         "path": "skills/law/corporate/skills/write-board-resolution/SKILL.md",
+        "enabledDefault": true
+      },
+      {
+        "id": "write-brand-guidelines",
+        "path": "skills/design/branding/skills/write-brand-guidelines/SKILL.md",
         "enabledDefault": true
       },
       {

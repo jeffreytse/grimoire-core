@@ -1,6 +1,6 @@
 # Skills Directory
 
-1451 skills across 27 domains.
+1453 skills across 27 domains.
 
 [Install](./README.md#%EF%B8%8F-install) · [Contribute](./CONTRIBUTING.md) · [Standard](./STANDARD.md)
 
@@ -12,7 +12,7 @@
 - [Automotive (16)](#automotive)
 - [Business (266)](#business)
 - [Cooking (24)](#cooking)
-- [Design (84)](#design)
+- [Design (86)](#design)
 - [Education (30)](#education)
 - [Engineering (342)](#engineering)
 - [Environment (17)](#environment)
@@ -435,14 +435,16 @@
 
 ---
 
-## Design (84) <a name="design"></a>
+## Design (86) <a name="design"></a>
 
 ### branding
 
 - [`audit-brand-equity`](./skills/design/branding/skills/audit-brand-equity/) — Use when analyzing a brand — your own, a competitor's, or an acquisition target — to judge how strong it really is in customers' minds, whether its name, visuals, story, and communication work together, and where to invest, rather than judging it by logo appeal or ad spend.
 - [`design-brand-identity`](./skills/design/branding/skills/design-brand-identity/) — Use when creating or repositioning a brand identity system from strategy through visual execution for a company, product, or organization
 - [`design-brand-voice-guidelines`](./skills/design/branding/skills/design-brand-voice-guidelines/) — Use when defining or documenting a brand's tone, vocabulary, and communication style for use across marketing, product, and customer touchpoints
+- [`design-corporate-identity-program`](./skills/design/branding/skills/design-corporate-identity-program/) — Use when a company has a logo and brand basics but needs them applied across every touchpoint — stationery, signage, wayfinding, uniforms, vehicles, packaging, events, digital templates — and items are produced ad hoc by different vendors with inconsistent results.
 - [`design-logo-system`](./skills/design/branding/skills/design-logo-system/) — Use when designing a logo and its variants, usage rules, and application system across print, digital, and environmental contexts
+- [`write-brand-guidelines`](./skills/design/branding/skills/write-brand-guidelines/) — Use when a brand identity exists but people inside and outside the company apply it inconsistently — stretched or recolored logos, off-palette colors, random fonts, mismatched tone, outdated files — and you need a usable brand guideline with clear rules, approved assets, and a review process.
 
 ### graphic
 
